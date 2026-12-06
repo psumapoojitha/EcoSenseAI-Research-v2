@@ -1,0 +1,50 @@
+EcoSense-AI v2 - STEP 47
+STATISTICAL SIGNIFICANCE AND CONFIDENCE ANALYSIS
+
+Primary paired comparison:
+Step 46 final ATAF-NET vs Step 38 ATAF-NET v1
+
+Test recordings: 260
+Step 38 v1 accuracy: 0.938462
+Step 46 final accuracy: 0.938462
+Accuracy delta: 0.000000
+Step 38 v1 Macro-F1: 0.938406
+Step 46 final Macro-F1: 0.938291
+Macro-F1 delta: -0.000115
+
+McNemar exact test:
+Both correct: 243
+v1 correct/final wrong: 1
+v1 wrong/final correct: 1
+Both wrong: 15
+McNemar p-value: 1
+McNemar significant at alpha=0.05: False
+
+Paired bootstrap:
+Replicates: 10000
+Accuracy delta 95% CI: [-0.011538, 0.011538]
+Accuracy bootstrap p-value: 1
+Macro-F1 delta 95% CI: [-0.011273, 0.011110]
+Macro-F1 bootstrap p-value: 0.818218178182
+
+Final ATAF-NET confidence intervals:
+Accuracy 95% CI: [0.907692, 0.965385]
+Macro-F1 95% CI: [0.905285, 0.964356]
+
+Exact binomial test against random chance:
+Chance accuracy: 0.076923
+Correct: 244/260
+P-value: 5.73325966934e-248
+
+AST descriptive reference:
+AST test accuracy: 0.953846
+AST test Macro-F1: 0.953862
+No AST paired significance test was performed because
+Step 27 did not persist per-recording AST predictions.
+
+Test data policy:
+No new inference was performed.
+No retraining was performed.
+No tuning was performed.
+No model selection was performed.
+Only already-saved test predictions were statistically analyzed.

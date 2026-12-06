@@ -1,0 +1,10 @@
+property,value
+python,3.11.4
+numpy,1.26.3
+pandas,2.3.3
+torch,2.13.0+cpu
+transformers,5.16.1
+librosa,0.11.0
+soundfile,0.13.1
+platform,Windows-10-10.0.26200-SP0
+device,cpu

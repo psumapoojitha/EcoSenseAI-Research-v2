@@ -1,0 +1,7 @@
+Model,Step,Representation,Fusion strategy,Temporal modeling,Parameters,Validation Accuracy (%),Validation Macro-F1 (%),Test Accuracy (%),Test Macro-F1 (%),Test evaluation step
+YAMNet baseline,23,YAMNet embedding,,,,,,88.4615,88.5075,23.0
+AST baseline,27,AST 768-D mean-pooled embedding,,,,,,95.3846,95.3862,27.0
+YAMNet + AST static fusion,29,YAMNet 1024-D + AST 768-D,Static concatenation,,,,96.7652,94.6154,94.6051,29.0
+ATAF-NET v1,37,YAMNet 1024-D + AST 768-D + 52-D acoustic descriptors,Acoustic-guided adaptive gating,Temporal attention,879758.0,,95.9003,93.8462,93.8406,38.0
+ATAF-NET v2 temporal interaction,43,YAMNet 1024-D + AST 768-D + 52-D acoustic descriptors,Acoustic-guided adaptive gating,Residual depthwise-separable temporal Conv1D,946830.0,95.5466,95.5532,,,
+ATAF-NET v2 final selected,45,YAMNet 1024-D + AST 768-D + 52-D acoustic descriptors,Acoustic-guided adaptive gating,No temporal interaction block,879758.0,95.9514,95.9157,93.8462,93.8291,46.0

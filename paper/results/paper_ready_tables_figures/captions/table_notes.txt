@@ -1,0 +1,44 @@
+EcoSense-AI v2 - Step 51 Table Notes
+
+Table 1.
+All values are consolidated from previously frozen experimental steps.
+The 260-recording test partition was used only in the corresponding final
+held-out evaluations.
+
+Table 2.
+Precision, recall, F1-score, and support are taken from the frozen Step 46
+classification report for the final selected ATAF-NET configuration.
+
+Table 3.
+Raw confusion-matrix counts for the final selected ATAF-NET configuration.
+
+Table 4.
+Each row of the raw confusion matrix is normalized independently.
+Values are percentages.
+
+Table 5.
+Error concentration is derived from the frozen Step 48 robustness and
+error-analysis outputs.
+
+Table 6.
+Error-transition frequencies are taken from the frozen Step 48 error
+analysis.
+
+Table 7.
+Temporal attention statistics are taken from the frozen Step 48 analysis.
+
+Table 8.
+Modality-gate statistics are taken from the frozen Step 48 analysis.
+
+Table 9.
+ATAF-NET efficiency values are taken from the frozen Step 49 analysis.
+
+Table 10.
+Statistical significance values are taken from the frozen Step 47/Step 50
+analysis and do not represent new statistical testing in Step 51.
+
+Table 11.
+Resource values are taken from the frozen Step 49 resource analysis.
+
+Table 12.
+Experimental protocol summary for manuscript reproducibility.

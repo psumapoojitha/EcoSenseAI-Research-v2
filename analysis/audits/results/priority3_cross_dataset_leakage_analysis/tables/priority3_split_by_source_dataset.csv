@@ -1,0 +1,7 @@
+split,resolved_dataset,count
+test,ESC-50,104
+test,FSC22,156
+train,ESC-50,312
+train,FSC22,676
+validation,ESC-50,104
+validation,FSC22,143

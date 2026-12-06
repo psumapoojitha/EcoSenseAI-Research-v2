@@ -1,0 +1,14 @@
+class,test_samples,errors,correct,error_rate
+footsteps,20,4,16,0.2
+frog,20,2,18,0.1
+insects,20,2,18,0.1
+thunderstorm,20,2,18,0.1
+wind,20,2,18,0.1
+chirping_birds,20,1,19,0.05
+clapping,20,1,19,0.05
+fireworks,20,1,19,0.05
+rain,20,1,19,0.05
+chainsaw,20,0,20,0.0
+hand_saw,20,0,20,0.0
+helicopter,20,0,20,0.0
+water_drops,20,0,20,0.0

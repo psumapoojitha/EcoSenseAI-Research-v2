@@ -1,0 +1,59 @@
+EcoSense-AI v2 - STEP 41
+CLASS-WISE CROSS-MODEL PERFORMANCE COMPARISON
+
+Step 41 is an evaluation and comparison step.
+No model is retrained.
+No model parameters are modified.
+No test recording is used for model selection.
+
+OVERALL TEST PERFORMANCE
+-------------------------
+AST accuracy      : 95.3846%
+ATAF-NET accuracy : 93.8462%
+Accuracy gap      : -1.5385 percentage points
+
+AST Macro F1      : 95.3862%
+ATAF-NET Macro F1 : 93.8406%
+Macro F1 gap      : -1.5456 percentage points
+
+CLASS-WISE COMPARISON
+----------------------
+Classes where AST is better      : 4
+Classes where ATAF-NET is better : 1
+Classes with equal accuracy      : 8
+
+CLASSES WHERE AST IS BETTER
+---------------------------
+chirping_birds: AST=100.00%, ATAF-NET=95.00%, gap=-5.00 pp
+clapping: AST=100.00%, ATAF-NET=95.00%, gap=-5.00 pp
+footsteps: AST=85.00%, ATAF-NET=80.00%, gap=-5.00 pp
+thunderstorm: AST=100.00%, ATAF-NET=90.00%, gap=-10.00 pp
+
+CLASSES WHERE ATAF-NET IS BETTER
+--------------------------------
+frog: AST=85.00%, ATAF-NET=90.00%, gap=5.00 pp
+
+CLASSES WITH EQUAL ACCURACY
+---------------------------
+chainsaw: 100.00%
+fireworks: 95.00%
+hand_saw: 100.00%
+helicopter: 100.00%
+insects: 90.00%
+rain: 95.00%
+water_drops: 100.00%
+wind: 90.00%
+
+PRIMARY CLASS-WISE FINDINGS
+----------------------------
+ATAF-NET weakest relative class: thunderstorm
+Accuracy difference: -10.00 percentage points
+ATAF-NET strongest relative class: frog
+Accuracy difference: 5.00 percentage points
+
+INTERPRETATION
+--------------
+ATAF-NET is below AST in overall test accuracy.
+ATAF-NET is below AST in macro F1.
+
+This step compares previously generated test results and does not perform model training, retraining, parameter optimization, or model selection.

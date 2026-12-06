@@ -1,0 +1,9 @@
+parameter,required_value,status
+dataset_audio_duration,5.0 seconds,frozen EcoSense input
+sample_rate,16000 Hz,frozen EcoSense input
+channels,mono,frozen EcoSense input
+input_samples,80000,frozen EcoSense input
+resampling,must be documented if BEATs implementation requires another rate,verify before extraction
+normalization,must use the chosen BEATs implementation's documented preprocessing,verify before extraction
+feature_layer,must be fixed before training,verify before extraction
+pooling,must be fixed before training,verify before extraction

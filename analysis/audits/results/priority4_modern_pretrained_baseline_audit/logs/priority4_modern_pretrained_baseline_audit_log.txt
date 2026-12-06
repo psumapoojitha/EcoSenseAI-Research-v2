@@ -1,0 +1,124 @@
+================================================================================
+PRIORITY 4A
+MODERN PRETRAINED BASELINE FEASIBILITY & PROTOCOL AUDIT
+================================================================================
+
+Project root: C:\Users\sumap\Desktop\EcoSense-AI_Research
+Analysis root: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis
+Exact Step 27 directory: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step27_ast_baseline
+Output directory: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit
+
+PASS: Project root exists.
+PASS: Analysis root exists.
+PASS: Frozen Step 27 directory exists.
+
+================================================================================
+LOCATING FROZEN STEP 27 AST ARTIFACTS
+================================================================================
+
+CSV files found: 7
+JSON files found: 1
+NPY files found: 1495
+
+AST manifest: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step27_ast_baseline\results\step27_ast_feature_manifest.csv
+PASS: Frozen Step 27 AST manifest located.
+
+AST config: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step27_ast_baseline\config\step27_ast_baseline_config.json
+PASS: Frozen Step 27 AST config located.
+
+================================================================================
+FROZEN STEP 27 MANIFEST VERIFICATION
+================================================================================
+
+Recording column: recording_id
+Split column: split
+Class column: unified_class
+
+Manifest rows: 1495
+Unique recording IDs: 1495
+PASS: Manifest contains exactly 1495 recordings.
+PASS: Recording IDs are unique.
+
+Split counts:
+  train: 988
+  test: 260
+  validation: 247
+PASS: train split contains 988 recordings.
+PASS: validation split contains 247 recordings.
+PASS: test split contains 260 recordings.
+
+Unique classes: 13
+
+  chainsaw
+  chirping_birds
+  clapping
+  fireworks
+  footsteps
+  frog
+  hand_saw
+  helicopter
+  insects
+  rain
+  thunderstorm
+  water_drops
+  wind
+PASS: Frozen 13-class protocol verified exactly.
+
+================================================================================
+STEP 27 AST FEATURE ARTIFACT DISCOVERY
+================================================================================
+
+Potential AST feature/embedding files: 0
+
+WARNING: No directly loadable AST NPY feature artifact was resolved from Step 27.
+
+================================================================================
+FROZEN AST CHECKPOINT AUDIT
+================================================================================
+
+PASS: Frozen AST checkpoint MIT/ast-finetuned-audioset-10-10-0.4593 is recorded in Step 27 configuration.
+
+================================================================================
+MODERN PRETRAINED BASELINE PROTOCOL
+================================================================================
+
+PASS: Modern pretrained baseline protocol table saved.
+Output: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\tables\priority4_modern_pretrained_protocol.csv
+PASS: Fair-comparison requirements saved.
+Output: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\tables\priority4_fair_comparison_requirements.csv
+PASS: Modern pretrained model feasibility matrix saved.
+PASS: Frozen baseline context table saved.
+
+================================================================================
+SOURCE ARTIFACT HASHING
+================================================================================
+
+PASS: Source artifact hashes saved.
+PASS: Audit configuration saved.
+
+================================================================================
+PRIORITY 4A COMPLETE
+================================================================================
+
+No model was trained.
+No new held-out test inference was performed.
+No frozen result was modified.
+No model-selection decision was changed.
+
+Output directory: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit
+
+Key outputs:
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\tables\priority4_modern_pretrained_protocol.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\tables\priority4_fair_comparison_requirements.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\tables\priority4_model_feasibility_matrix.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\tables\priority4_frozen_baseline_context.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\config\priority4_source_artifact_hashes.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\config\priority4_modern_pretrained_baseline_audit_config.json
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4_modern_pretrained_baseline_audit\reports\priority4_modern_pretrained_baseline_audit_report.txt
+
+Next step, only after this audit is verified:
+Priority 4B — select and verify the first modern pretrained baseline implementation.
+
+================================================================================
+DONE
+================================================================================

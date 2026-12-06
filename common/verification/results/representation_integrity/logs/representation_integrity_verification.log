@@ -1,0 +1,285 @@
+
+======================================================================
+EcoSense-AI v2 - STEP 28
+======================================================================
+PRETRAINED REPRESENTATION INTEGRITY VERIFICATION
+
+Project root:
+C:\Users\sumap\Desktop\EcoSense-AI_Research
+
+Step 22 directory:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings
+
+Step 27 directory:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step27_ast_baseline
+
+Step 28 output directory:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity
+
+======================================================================
+DIRECTORY VERIFICATION
+======================================================================
+PASS: Project root exists.
+PASS: Step 22 directory exists.
+PASS: Step 27 directory exists.
+PASS: Step 28 output directories are ready.
+
+======================================================================
+DEPENDENCY VERIFICATION
+======================================================================
+Python version: 3.11.4
+NumPy version: 1.26.3
+Pandas version: 2.3.3
+PASS: Required representation-integrity dependencies are available.
+
+======================================================================
+LOCATING REPRESENTATION MANIFESTS
+======================================================================
+YAMNet manifest:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+
+AST manifest:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step27_ast_baseline\results\step27_ast_feature_manifest.csv
+PASS: Both representation manifests located.
+
+======================================================================
+LOADING REPRESENTATION MANIFESTS
+======================================================================
+YAMNet manifest rows: 1495
+AST manifest rows: 1495
+PASS: YAMNet manifest contains exactly 1495 recordings.
+PASS: AST manifest contains exactly 1495 recordings.
+
+======================================================================
+IDENTIFYING MANIFEST COLUMNS
+======================================================================
+YAMNet recording ID column: recording_id
+YAMNet class column: unified_class
+YAMNet split column: split
+YAMNet feature path column: embedding_path
+
+AST recording ID column: recording_id
+AST class column: unified_class
+AST split column: split
+AST feature path column: ast_embedding_path
+PASS: Required manifest columns identified.
+
+======================================================================
+RECORDING ID VERIFICATION
+======================================================================
+YAMNet unique recording identities: 1495
+AST unique recording identities: 1495
+PASS: All YAMNet recording identities are unique.
+PASS: All AST recording identities are unique.
+
+======================================================================
+CLASS CONFIGURATION VERIFICATION
+======================================================================
+YAMNet number of classes: 13
+YAMNet classes: ['chainsaw', 'chirping_birds', 'clapping', 'fireworks', 'footsteps', 'frog', 'hand_saw', 'helicopter', 'insects', 'rain', 'thunderstorm', 'water_drops', 'wind']
+
+AST number of classes: 13
+AST classes: ['chainsaw', 'chirping_birds', 'clapping', 'fireworks', 'footsteps', 'frog', 'hand_saw', 'helicopter', 'insects', 'rain', 'thunderstorm', 'water_drops', 'wind']
+PASS: Both representations use exactly the expected 13 classes.
+PASS: YAMNet and AST class configurations match.
+
+======================================================================
+SPLIT INTEGRITY VERIFICATION
+======================================================================
+YAMNet split counts: {'train': 988, 'test': 260, 'validation': 247}
+YAMNet train: actual=988, expected=988
+YAMNet validation: actual=247, expected=247
+YAMNet test: actual=260, expected=260
+AST split counts: {'train': 988, 'test': 260, 'validation': 247}
+AST train: actual=988, expected=988
+AST validation: actual=247, expected=247
+AST test: actual=260, expected=260
+PASS: YAMNet fixed split verified.
+PASS: AST fixed split verified.
+
+======================================================================
+CROSS-REPRESENTATION RECORDING ALIGNMENT
+======================================================================
+YAMNet recording IDs: 1495
+AST recording IDs: 1495
+Common recording IDs: 1495
+YAMNet-only IDs: 0
+AST-only IDs: 0
+PASS: YAMNet and AST contain exactly the same recording identities.
+PASS: Class labels match for all 1495 recordings.
+PASS: Split assignments match for all 1495 recordings.
+
+======================================================================
+FEATURE PATH VERIFICATION
+======================================================================
+YAMNet path verification progress: 250/1495
+YAMNet path verification progress: 500/1495
+YAMNet path verification progress: 750/1495
+YAMNet path verification progress: 1000/1495
+YAMNet path verification progress: 1250/1495
+YAMNet path verification progress: 1495/1495
+PASS: All 1495 YAMNet feature files exist.
+PASS: YAMNet feature paths are unique.
+AST path verification progress: 250/1495
+AST path verification progress: 500/1495
+AST path verification progress: 750/1495
+AST path verification progress: 1000/1495
+AST path verification progress: 1250/1495
+AST path verification progress: 1495/1495
+PASS: All 1495 AST feature files exist.
+PASS: AST feature paths are unique.
+
+======================================================================
+FEATURE SHAPE AND NUMERICAL VERIFICATION
+======================================================================
+YAMNet feature verification progress: 250/1495
+YAMNet feature verification progress: 500/1495
+YAMNet feature verification progress: 750/1495
+YAMNet feature verification progress: 1000/1495
+YAMNet feature verification progress: 1250/1495
+YAMNet feature verification progress: 1495/1495
+YAMNet minimum value: 0.000000
+YAMNet maximum value: 8.343039
+PASS: All 1495 YAMNet feature vectors have dimension 1024.
+PASS: All YAMNet feature values are finite.
+PASS: All YAMNet feature arrays use float32.
+AST feature verification progress: 250/1495
+AST feature verification progress: 500/1495
+AST feature verification progress: 750/1495
+AST feature verification progress: 1000/1495
+AST feature verification progress: 1250/1495
+AST feature verification progress: 1495/1495
+AST minimum value: -7.738998
+AST maximum value: 11.766681
+PASS: All 1495 AST feature vectors have dimension 768.
+PASS: All AST feature values are finite.
+PASS: All AST feature arrays use float32.
+
+======================================================================
+REPRESENTATION DIMENSION SUMMARY
+======================================================================
+YAMNet dimensions found: [1024]
+AST dimensions found: [768]
+PASS: YAMNet representation dimension verified: 1024.
+PASS: AST representation dimension verified: 768.
+
+======================================================================
+SPLIT-WISE REPRESENTATION VERIFICATION
+======================================================================
+PASS: YAMNet and AST split-wise recording counts match.
+
+======================================================================
+WITHIN-REPRESENTATION SPLIT ISOLATION
+======================================================================
+YAMNet train/validation overlap: 0
+YAMNet train/test overlap: 0
+YAMNet validation/test overlap: 0
+PASS: YAMNet has no recording overlap between splits.
+AST train/validation overlap: 0
+AST train/test overlap: 0
+AST validation/test overlap: 0
+PASS: AST has no recording overlap between splits.
+
+======================================================================
+CLASS DISTRIBUTION CONSISTENCY
+======================================================================
+PASS: Class distributions match across YAMNet and AST.
+
+======================================================================
+CROSS-REPRESENTATION FEATURE PAIRING TEST
+======================================================================
+Pairing verification sample size: 10
+PASS: Cross-representation feature pairing sanity test passed.
+
+======================================================================
+SOURCE ARTIFACT PROTECTION VERIFICATION
+======================================================================
+PASS: Step 28 performs verification only.
+PASS: No classifier training was performed.
+PASS: No fusion parameters were learned.
+PASS: No validation-based model selection was performed.
+PASS: No test-set performance metric was calculated.
+PASS: YAMNet source representation files were read only.
+PASS: AST source representation files were read only.
+PASS: Original audio files were not modified.
+PASS: Dataset split files were not modified.
+
+======================================================================
+CALCULATING STEP 28 SUMMARY
+======================================================================
+PASS: Step 28 summary saved successfully.
+
+======================================================================
+SAVING STEP 28 CONFIGURATION
+======================================================================
+PASS: Step 28 configuration saved.
+
+======================================================================
+FINAL OUTPUT VERIFICATION
+======================================================================
+PASS: Output file exists: step28_yamnet_integrity_results.csv
+PASS: Output file exists: step28_ast_integrity_results.csv
+PASS: Output file exists: step28_cross_representation_alignment.csv
+PASS: Output file exists: step28_split_integrity.csv
+PASS: Output file exists: step28_numerical_integrity.csv
+PASS: Output file exists: step28_representation_integrity_summary.csv
+PASS: Output file exists: step28_representation_integrity_config.json
+PASS: All Step 28 output files verified.
+PASS: Step 28 summary contains one scalar summary row.
+PASS: Cross-representation alignment contains all 1495 recordings.
+PASS: Numerical verification contains both representations.
+
+======================================================================
+STEP 28 FINAL RESULT
+======================================================================
+PASS: Step 22 YAMNet representation manifest loaded.
+PASS: Step 27 AST representation manifest loaded.
+PASS: Exactly 1495 recordings verified for both representations.
+PASS: Fixed split verified: 988 train / 247 validation / 260 test.
+PASS: Exactly 13 classes verified.
+PASS: YAMNet recording identities verified.
+PASS: AST recording identities verified.
+PASS: YAMNet and AST recording identities are perfectly aligned.
+PASS: YAMNet and AST class labels are perfectly aligned.
+PASS: YAMNet and AST split assignments are perfectly aligned.
+PASS: No recording overlap between train, validation and test.
+PASS: All YAMNet feature files exist.
+PASS: All AST feature files exist.
+PASS: YAMNet feature dimension verified: 1024.
+PASS: AST feature dimension verified: 768.
+PASS: All YAMNet feature values are finite.
+PASS: All AST feature values are finite.
+PASS: Class distributions match between representations.
+PASS: Cross-representation feature pairing verified.
+PASS: No classifier training performed.
+PASS: No fusion performed.
+PASS: No validation model selection performed.
+PASS: No test-set performance evaluation performed.
+PASS: Test set was not used for training or selection.
+PASS: Existing YAMNet, AST, audio and dataset artifacts were not modified.
+
+Output directory:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity
+
+YAMNet integrity:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity\results\step28_yamnet_integrity_results.csv
+
+AST integrity:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity\results\step28_ast_integrity_results.csv
+
+Cross-representation alignment:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity\results\step28_cross_representation_alignment.csv
+
+Split integrity:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity\results\step28_split_integrity.csv
+
+Numerical integrity:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity\results\step28_numerical_integrity.csv
+
+Summary:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity\results\step28_representation_integrity_summary.csv
+
+Configuration:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step28_representation_integrity\config\step28_representation_integrity_config.json
+
+Step 28 is complete.

@@ -1,0 +1,68 @@
+{
+    "step": 48,
+    "experiment": "Robustness and Error Analysis",
+    "purpose": "Post-hoc analysis of frozen Step 46 final test predictions and diagnostic outputs.",
+    "dataset": {
+        "total_recordings": 1495,
+        "training_recordings": 988,
+        "validation_recordings": 247,
+        "test_recordings": 260,
+        "num_classes": 13,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ]
+    },
+    "protocol": {
+        "training_performed": false,
+        "new_inference_performed": false,
+        "parameter_fitting_performed": false,
+        "model_selection_performed": false,
+        "hyperparameter_tuning_performed": false,
+        "test_labels_used_to_modify_model": false,
+        "primary_input": "Step 46 frozen final test artifacts",
+        "historical_reference": "Step 38 frozen v1 test predictions for descriptive comparison only"
+    },
+    "analyses": [
+        "confidence_vs_correctness",
+        "confidence_bins",
+        "classwise_performance",
+        "error_transition_pairs",
+        "error_concentration",
+        "hard_case_recordings",
+        "temporal_attention_distribution",
+        "classwise_temporal_attention",
+        "modality_gate_behavior",
+        "classwise_modality_gates",
+        "descriptive_v1_vs_final_comparison"
+    ],
+    "source_artifacts": [
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_test_predictions.csv",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_test_errors.csv",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_classification_report.csv",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_test_classwise_performance.csv",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_confusion_matrix.csv",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_test_summary.csv",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_attention_gate_outputs.csv",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\config\\step46_ataf_net_test_config.json",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_artifact_hashes.csv",
+        "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_test_predictions.csv"
+    ],
+    "outputs": {
+        "tables": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step48_robustness_error_analysis\\tables",
+        "figures": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step48_robustness_error_analysis\\figures",
+        "reports": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step48_robustness_error_analysis\\reports",
+        "config": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step48_robustness_error_analysis\\config"
+    }
+}

@@ -1,0 +1,34 @@
+2026-09-28 12:34:45,906 | INFO | ========================================================================
+2026-09-28 12:34:45,906 | INFO | Priority 3B - Cross-Dataset Near-Duplicate Audit
+2026-09-28 12:34:45,906 | INFO | ========================================================================
+2026-09-28 12:34:45,906 | INFO | Python version: 3.11.4
+2026-09-28 12:34:45,906 | INFO | NumPy version: 1.26.3
+2026-09-28 12:34:45,906 | INFO | Pandas version: 2.3.3
+2026-09-28 12:34:45,906 | INFO | ========================================================================
+2026-09-28 12:34:45,906 | INFO | VERIFYING PROJECT ROOT
+2026-09-28 12:34:45,906 | INFO | ========================================================================
+2026-09-28 12:34:45,906 | INFO | PASS | Project root verified: C:\Users\sumap\Desktop\EcoSense-AI_Research
+2026-09-28 12:34:45,906 | INFO | ========================================================================
+2026-09-28 12:34:45,906 | INFO | LOADING FROZEN STEP 22 YAMNET MANIFEST
+2026-09-28 12:34:45,906 | INFO | ========================================================================
+2026-09-28 12:34:45,906 | INFO | Step 22 YAMNet embedding manifest located: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+2026-09-28 12:34:45,906 | INFO | Step 22 rows: 1495
+2026-09-28 12:34:45,921 | INFO | Step 22 split counts: {'train': 988, 'test': 260, 'validation': 247}
+2026-09-28 12:34:45,921 | INFO | PASS | Step 22 manifest validation
+2026-09-28 12:34:45,922 | INFO | ========================================================================
+2026-09-28 12:34:45,922 | INFO | LOADING PRIORITY 3A EXACT SOURCE ATTRIBUTION
+2026-09-28 12:34:45,922 | INFO | ========================================================================
+2026-09-28 12:34:45,922 | INFO | Priority 3A source attribution table located: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\tables\priority3_source_attribution.csv
+2026-09-28 12:34:45,932 | ERROR | Could not resolve required Priority 3A source dataset column. Candidates: ['source_dataset', 'dataset', 'source']. Available columns: ['recording_id', 'source_filename', 'unified_class', 'split', 'resolution_status', 'resolved_dataset', 'resolved_source_path', 'resolved_source_filename', 'identity_match_count', 'source_filename_match', 'cache_identity_rule']
+2026-09-28 12:34:45,933 | ERROR | Priority 3B failed.
+Traceback (most recent call last):
+  File "C:\Users\sumap\Desktop\EcoSense-AI_Research\code\dataset_analysis\priority3_near_duplicate_audit.py", line 3568, in main
+    load_priority3a_source_attribution(
+  File "C:\Users\sumap\Desktop\EcoSense-AI_Research\code\dataset_analysis\priority3_near_duplicate_audit.py", line 813, in load_priority3a_source_attribution
+    source_column = resolve_column(
+                    ^^^^^^^^^^^^^^^
+  File "C:\Users\sumap\Desktop\EcoSense-AI_Research\code\dataset_analysis\priority3_near_duplicate_audit.py", line 454, in resolve_column
+    fail(
+  File "C:\Users\sumap\Desktop\EcoSense-AI_Research\code\dataset_analysis\priority3_near_duplicate_audit.py", line 352, in fail
+    raise RuntimeError(
+RuntimeError: Could not resolve required Priority 3A source dataset column. Candidates: ['source_dataset', 'dataset', 'source']. Available columns: ['recording_id', 'source_filename', 'unified_class', 'split', 'resolution_status', 'resolved_dataset', 'resolved_source_path', 'resolved_source_filename', 'identity_match_count', 'source_filename_match', 'cache_identity_rule']

@@ -1,0 +1,59 @@
+EcoSense-AI v2 - Paper-Ready Results Highlights
+
+Dataset:
+The study uses FSC22 and ESC-50 with a fixed 1,495-recording,
+13-class common protocol. The final split contains 988 training,
+247 validation, and 260 test recordings.
+
+Baseline comparison:
+The frozen YAMNet baseline achieved 88.4615%
+accuracy and 88.5075% Macro-F1.
+
+The frozen AST baseline achieved 95.3846%
+accuracy and 95.3862% Macro-F1.
+
+The frozen YAMNet + AST static-fusion system achieved
+94.6154% accuracy and
+94.6051% Macro-F1.
+
+ATAF-NET:
+ATAF-NET v1 achieved 93.8462% accuracy and
+93.8406% Macro-F1 on its frozen test evaluation.
+
+The final selected ATAF-NET configuration achieved
+95.9514% validation accuracy and
+95.9157% validation Macro-F1.
+
+Its final held-out test performance was
+93.8462% accuracy and
+93.8291% Macro-F1.
+
+Temporal interaction:
+The Step 43 temporal-interaction model achieved
+95.5466% validation accuracy and
+95.5532% validation Macro-F1.
+
+The final Step 45 no-temporal-interaction model achieved
+95.9514% validation accuracy and
+95.9157% validation Macro-F1.
+
+The final model uses 879,758 parameters compared with
+946,830 parameters for the Step 43 temporal-interaction
+version, corresponding to a reduction of
+67,072 parameters.
+
+Held-out test interpretation:
+The AST baseline remains the strongest frozen test-performing system in
+the consolidated comparison. The final ATAF-NET is therefore reported as
+the selected proposed architecture, not as the highest-performing system
+on the held-out test partition.
+
+Statistical significance:
+The frozen Step 47 comparison between ATAF-NET v1 and the final ATAF-NET
+showed no statistically significant difference on the same 260 test
+recordings.
+
+Reproducibility:
+Step 51 performs no model training, parameter fitting, tuning, or new
+inference. It only converts previously frozen outputs into manuscript-ready
+tables and figures.

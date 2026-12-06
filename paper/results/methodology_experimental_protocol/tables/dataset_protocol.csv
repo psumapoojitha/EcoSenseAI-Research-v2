@@ -1,0 +1,11 @@
+item,value,notes
+Dataset sources,FSC22 + ESC-50,Only these two datasets are part of the frozen protocol.
+Excluded dataset,UrbanSound8K,Not used in the experiment.
+Total recordings,1495,Fixed experimental recording count.
+Training recordings,988,Used for training and learned-parameter fitting.
+Validation recordings,247,Used for development decisions/model selection as documented per experiment.
+Held-out test recordings,260,Used only after model decisions were frozen.
+Number of classes,13,Frozen common class protocol.
+Split protocol,988 / 247 / 260,Train / validation / test.
+Split isolation,Recording-level,No recording overlap between splits.
+Test-set role,Final held-out evaluation,"No fitting, tuning, early stopping, or model selection."

@@ -1,0 +1,226 @@
+PRIORITY 3C — CANDIDATE NEAR-DUPLICATE REVIEW
+======================================================================
+
+Purpose:
+Review the frozen candidate pairs produced by Priority 3B without changing the dataset split, model, training, or held-out test evaluation.
+
+Frozen protocol:
+Total recordings: 1495
+Train: 988
+Validation: 247
+Test: 260
+
+Candidate counts:
+Cross-dataset candidates: 6
+Cross-split candidates: 32
+Total candidates: 38
+
+Automatic adjudication:
+REVIEW_REQUIRED_ACOUSTIC_SIMILARITY: 38
+
+Interpretation rule:
+Similarity in YAMNet embeddings or acoustic descriptors is treated only as screening evidence. It is not treated as proof that two recordings are the same source recording.
+
+Automatically confirmed identity cases: 0
+
+Cross-dataset candidate details:
+- 01bc9d0aef5526d72039e7b1edb5aea77e678405 (FSC22, frog) <-> 402bf5c268f41ac93b22c11f06e1b35cae9a44cf (ESC-50, frog)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- e49430bc394b4c99b2a4ca23becbf73826422b2b (FSC22, hand_saw) <-> 04ffa5a55af07614a4e2da93f89c5963396d48d8 (ESC-50, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 849c8151c4121a348a216f8faace4e663dc535f9 (FSC22, frog) <-> 2e13bb1aaaec0ff498d7bc3910fce9d14b592d8e (ESC-50, frog)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 5927cf57f5fbf7e773efbc47eb51283c4f5ab9d3 (FSC22, footsteps) <-> a617609cd01c678d409436229aea9518a8a5bd96 (ESC-50, footsteps)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 598ab9293c112ed02e2b9b39219e65e6c61c9bb4 (FSC22, hand_saw) <-> ce1d0bb7ce501d0a79f8a37d11cccf8a21e8c41a (ESC-50, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 849c8151c4121a348a216f8faace4e663dc535f9 (FSC22, frog) <-> a7d99caf4d06159246098363f14081a47f1c963b (ESC-50, frog)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+
+Cross-split candidate details:
+- 3579ae1157d55b074cf9f8063ea688b0c0ce814b (train, chainsaw) <-> 02ac990f5d7e67fbdbfed1ef801fc4150f0ca2f7 (test, chainsaw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 08330a7a0f0d2975b1d8b879c97cf7de12e1fbfb (validation, clapping) <-> c7a13d772058c4b957eaf90b967abc5f5f1a63c2 (test, clapping)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 08629653e638f12eb30540a29167e12f4f759605 (train, wind) <-> 18281975bcecfb7d7451dc1cec666194d80ee414 (validation, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 095ab8e96caf834b8f9670711648fd2ef67d10fd (train, chirping_birds) <-> ca1ffabed08de8c64e1a148e7bd21d0805f7b712 (test, chirping_birds)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- ce9c31a516aa5f6a5cd15ce048229735f5a46de8 (validation, wind) <-> 0d20b071e8460fdd809d5441ae52b2f5e81eeab0 (test, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 994b349adbbc846d82196ebf7cf791d8ea5e1324 (train, water_drops) <-> 163b0d6bcd83cf3ce722b33e6fa4a531ffcc7436 (test, water_drops)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 1697d2cb9a44244061d210baf3132b313e6cbb3d (train, clapping) <-> 99cd4cfccb3093f70f4e64663ddec60f02a79b4a (test, clapping)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 26f9c630f7d5b7e8c1ad3862d4d329742b88b75d (train, chirping_birds) <-> 939a7eb4da7162093a16d8ee7274b513a7a148e7 (validation, chirping_birds)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 2711daf01d0aa347e7ed307a5d07f5f9839e18b5 (train, wind) <-> ce9c31a516aa5f6a5cd15ce048229735f5a46de8 (validation, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 29857068bda28a2db7285ed79dbf419c3a8aab66 (train, hand_saw) <-> e53d2cbb76cc16b8524cc226ff0f3b2afc07db39 (validation, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 3cecc6d5884edf83ed2e958ba08fb7db9b507f63 (train, hand_saw) <-> e53d2cbb76cc16b8524cc226ff0f3b2afc07db39 (validation, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- f973f51b59a4888a167013d9f92a929c7dd5be45 (validation, chirping_birds) <-> 5c3cecaf7851625d1574b861124ef4d3ff9b1c0b (test, chirping_birds)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 5cb61174134bd3b4a73fdda4e9ffabfa2c614a89 (train, hand_saw) <-> e53d2cbb76cc16b8524cc226ff0f3b2afc07db39 (validation, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 639ec5bd7a6b8b63daa4c2ec7d300d490d895b1d (train, chirping_birds) <-> d08604c1a84f700fdaab71cfb51c22547dfb0a1b (validation, chirping_birds)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 724b5d8e2865d1cc3fbb6464264908e294e9091f (train, chirping_birds) <-> 83d1b02f0c65066ebbd6d77a300c09f7f8c9a0a2 (test, chirping_birds)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 724b5d8e2865d1cc3fbb6464264908e294e9091f (train, chirping_birds) <-> bb66a618013ecc57c5e69cef7688e3d30e6eefdb (test, chirping_birds)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 98b3d5e84aa900b9b80e37d58c3d6a9ce30f439a (train, hand_saw) <-> 738e066a2292f79b74c0f1ed7f453f50e3520f85 (validation, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 9022900ebebe31e9fce06b48c3d815f5d04ca58a (train, hand_saw) <-> 7a2f2fcd3d49e08f5ac5800ac7802a1adf270f3b (validation, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 7ea8a8868c1e0d572391c9007b51594861564f9a (train, water_drops) <-> 7a5c0563e8912bb71e47b5d7efdf130f2056cdee (validation, water_drops)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- d94ab22d8efd47d274b8e1d2578249d61857390a (train, chirping_birds) <-> 7fae01235fce9ab18e83888146855cf23548b6d8 (test, chirping_birds)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 8670a25eb49bee16719b42d89df8579cbe9a3a62 (train, wind) <-> f314afc80c157a4598c7e05e7518559f9dba7de7 (test, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 8749ea5cd28058af2f4223d5a1b24d3e7cacf627 (train, hand_saw) <-> e53d2cbb76cc16b8524cc226ff0f3b2afc07db39 (validation, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- 8d2d98d38eb2c25bfbbf16205c206574a3f8ab2e (train, water_drops) <-> 94fd292d355d7dd002bad8a6614d6c042ce7e62e (validation, water_drops)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- c763d9ef653109d0a7c7835b11cace4c621a2e80 (train, clapping) <-> 9f3d1b610229ceb8b93a1a80ff1a1b072cdcc611 (validation, clapping)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- a2ca8a2bdfaf6bf35cc79ac36196fd0c6be1d91a (train, hand_saw) <-> e53d2cbb76cc16b8524cc226ff0f3b2afc07db39 (validation, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- a3a45fdab2eb146e9a17d152a28571446e553421 (train, wind) <-> ba51d2f65b2f1715b55975453c0d4c3e28d3a751 (test, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- b2705bfdd0c9f15c40c8371e34d674768c1147ad (train, hand_saw) <-> e53d2cbb76cc16b8524cc226ff0f3b2afc07db39 (validation, hand_saw)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- c7aa79642542cbfac338fcede967a7f351c0fdcd (train, wind) <-> ba51d2f65b2f1715b55975453c0d4c3e28d3a751 (test, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- ce9c31a516aa5f6a5cd15ce048229735f5a46de8 (validation, wind) <-> ba51d2f65b2f1715b55975453c0d4c3e28d3a751 (test, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- dfe6f575f6ff78ee7907a775cc094c3ccdfb0069 (train, wind) <-> ba51d2f65b2f1715b55975453c0d4c3e28d3a751 (test, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- d94ab22d8efd47d274b8e1d2578249d61857390a (train, chirping_birds) <-> bb66a618013ecc57c5e69cef7688e3d30e6eefdb (test, chirping_birds)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+- e170ac68dbe4ad04d95b7141bb19e5c67967a919 (train, wind) <-> df7b6d14c93fd5000047a29ecbb410176af5278f (test, wind)
+  adjudication=REVIEW_REQUIRED_ACOUSTIC_SIMILARITY; confidence=low_to_medium
+  YAMNet similarity=1.0
+  acoustic similarity=1.0
+  combined similarity=nan
+
+Conclusion:
+No candidate was automatically confirmed as the same recording or the same source path using the available frozen metadata.
+The candidates remain screening candidates and should not be described as confirmed leakage.
+
+Priority 3C status:
+COMPLETE — candidate evidence aggregation and deterministic adjudication completed.
+Human/audio inspection remains required for candidates classified as review-required.

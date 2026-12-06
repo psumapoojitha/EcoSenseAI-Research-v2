@@ -1,0 +1,6 @@
+analysis,value,unit,interpretation
+Total test errors,16.0,recordings,16 of 260 test recordings were misclassified.
+Footsteps errors,4.0,errors,Largest class-specific error concentration.
+Wind errors,3.0,errors,Second-largest class-specific error concentration.
+Top error transition,3.0,errors,Footsteps predicted as fireworks.
+Top transition share of all errors,18.75,percent,18.75% of all final test errors.

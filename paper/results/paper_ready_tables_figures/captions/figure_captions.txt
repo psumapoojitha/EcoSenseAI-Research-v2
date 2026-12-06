@@ -1,0 +1,53 @@
+EcoSense-AI v2 - Step 51 Figure Captions
+
+Figure 1.
+Held-out test performance comparison of the evaluated environmental sound
+classification systems. Accuracy and Macro-F1 are reported on the fixed
+260-recording test partition.
+
+Figure 2.
+Validation and held-out test performance of the final selected ATAF-NET
+configuration. Model selection was completed before the final held-out
+test evaluation.
+
+Figure 3.
+Class-wise F1-score of the final ATAF-NET configuration across the 13
+environmental sound classes.
+
+Figure 4.
+Confusion matrix of the final ATAF-NET configuration on the fixed
+260-recording held-out test partition. Rows represent true classes and
+columns represent predicted classes.
+
+Figure 5.
+Row-normalized confusion matrix of the final ATAF-NET configuration.
+Values represent the percentage distribution of predictions within each
+true class.
+
+Figure 6.
+Distribution of final ATAF-NET classification errors across environmental
+sound classes.
+
+Figure 7.
+Mean temporal attention weights across the aligned temporal sequence used
+by the final ATAF-NET configuration.
+
+Figure 8.
+Mean modality gate behavior of the acoustic-guided adaptive fusion
+mechanism in the final ATAF-NET configuration.
+
+Figure 9.
+Parameter efficiency comparison among ATAF-NET versions. The final
+no-temporal-interaction configuration retains the lower parameter count
+while achieving the strongest validation Macro-F1 among the compared
+ATAF-NET configurations.
+
+Figure 10.
+Parameter-count versus held-out test Macro-F1 relationship for the
+ATAF-NET configurations whose parameter counts were explicitly recorded.
+
+Figure 11.
+Ranking of the frozen systems by held-out test Macro-F1. The AST baseline
+achieves the strongest recorded held-out test performance, while the final
+ATAF-NET remains the selected proposed architecture from the preceding
+validation/ablation protocol.

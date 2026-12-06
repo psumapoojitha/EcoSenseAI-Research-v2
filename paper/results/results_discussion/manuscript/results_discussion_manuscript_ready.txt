@@ -1,0 +1,268 @@
+4. Results
+
+4.1 Overall Classification Performance
+
+The frozen experiments were evaluated under a common 13-class protocol
+containing 1495 recordings, with 260 recordings
+reserved for final held-out evaluation. The individual pretrained
+baselines established distinct performance levels. The YAMNet baseline
+achieved 88.4615% accuracy and 88.5075% Macro-F1,
+whereas the AST baseline achieved 95.3846% accuracy and
+95.3862% Macro-F1. Thus, AST exceeded YAMNet by
+6.8787 percentage points in Macro-F1.
+
+Static concatenation of YAMNet and AST representations achieved
+96.7652% validation Macro-F1 and
+94.6154% test accuracy with
+94.6051% test Macro-F1. Relative to AST, static fusion
+was lower by 0.7811 percentage points in
+test Macro-F1.
+
+The initial ATAF-NET v1 model achieved 93.8406% test
+Macro-F1 and 93.8462% accuracy. The final selected
+ATAF-NET v2 configuration achieved 93.8291% test Macro-F1
+and 93.8462% accuracy.
+
+Across the frozen held-out test results, AST was the strongest model
+with 95.3862% Macro-F1, followed by static fusion at
+94.6051%, ATAF-NET v1 at
+93.8406%, the final selected ATAF-NET at
+93.8291%, and YAMNet at
+88.5075%.
+
+The final ATAF-NET therefore did not exceed the strongest frozen AST
+baseline on held-out test Macro-F1. Its test Macro-F1 was lower than AST
+by 1.5571 percentage points. At the same time,
+the final ATAF-NET improved substantially over the YAMNet baseline by
+5.3216 percentage points in Macro-F1.
+
+4.2 ATAF-NET Development and Architecture Selection
+
+The development experiments focused on determining whether adding an
+explicit temporal interaction block improved the acoustic-guided fusion
+architecture.
+
+The Step 43 temporal-interaction version achieved
+95.5466% validation accuracy and
+95.5532% validation Macro-F1 with
+946,830 parameters.
+
+The Step 45 final selected configuration, which removes the temporal
+interaction block, achieved 95.9514% validation
+accuracy and 95.9157% validation Macro-F1 with
+879,758 parameters.
+
+Thus, relative to the Step 43 temporal-interaction version, the final
+selected configuration improved validation Macro-F1 by
+0.3625 percentage points
+and validation accuracy by
+0.4048 percentage points.
+It also reduced the parameter count by 67,072,
+corresponding to a 7.0838% reduction relative
+to Step 43.
+
+The final Step 45 model was the frozen model subsequently evaluated on
+the held-out test set in Step 46.
+
+4.3 Class-Wise Performance
+
+The final selected ATAF-NET achieved the strongest classwise F1 values
+for chainsaw, hand_saw, and helicopter, each reaching 1.000. Clapping
+also showed high performance at 0.974, followed by chirping_birds at
+0.950 and water_drops at 0.930.
+
+The lower-performing classes were wind at 0.872, footsteps at 0.889,
+fireworks at 0.905, and thunderstorm at 0.905. These classes therefore
+account for an important portion of the residual classification
+difficulty.
+
+The final held-out test set contained 16 errors out of
+260 recordings. Footsteps contributed 4
+errors and wind contributed 3. The most frequent
+individual error transition was footsteps being predicted as fireworks,
+which accounted for 3 errors or
+18.75% of all errors.
+
+4.4 Temporal Attention and Modality Behavior
+
+The temporal attention analysis showed a non-uniform distribution across
+the ten aligned temporal steps. The highest mean attention occurred at
+time step 1, with a mean weight of
+0.323240. The attention weights
+were normalized across the ten temporal positions.
+
+The mean modality gates were 0.706425 for YAMNet and
+0.946918 for AST. Thus, the learned gating mechanism assigned
+a higher average gate value to the AST representation than to the
+YAMNet representation on the analyzed test recordings.
+
+4.5 Statistical Analysis
+
+The final selected ATAF-NET and ATAF-NET v1 were evaluated on the same
+260 held-out recordings. Their accuracies were identical at
+93.8462%. The exact McNemar test produced
+p = 1.000000, indicating no statistically significant paired
+accuracy difference.
+
+The paired accuracy bootstrap gave a 95% confidence interval of
+[-0.011538, 0.011538] with
+p = 1.000000. The paired Macro-F1 bootstrap gave a 95%
+confidence interval of [-0.011273, 0.011110]
+with p = 0.818218.
+
+For the final selected ATAF-NET, the bootstrap 95% confidence interval
+was [0.907692, 0.965385] for accuracy and
+[0.905285, 0.964356] for Macro-F1.
+
+A paired statistical comparison between AST and ATAF-NET is not reported
+because per-recording AST predictions were not persisted in Step 27.
+The AST comparison is therefore descriptive.
+
+4.6 Computational Efficiency
+
+The final selected ATAF-NET contains 879,758 parameters.
+The Step 43 temporal-interaction version contained 946,830
+parameters. Removing the temporal interaction block therefore reduced
+the parameter count by 67,072, equivalent to
+a 7.0838% reduction relative to Step 43.
+
+The final model requires approximately 3.356010 MB for
+FP32 weights and 1.678005 MB for FP16 weights. The
+analytical dense-layer estimate is 5,449,088 MACs, or approximately
+10,898,176 FLOPs, per recording. These are analytical estimates and
+should not be interpreted as measured hardware latency or throughput.
+
+5. Discussion
+
+5.1 Complementary Representations Do Not Automatically Produce
+    Better Held-Out Performance
+
+The experiments demonstrate that stronger multimodal representation
+capacity does not automatically translate into higher held-out
+classification performance. AST was the strongest frozen baseline,
+achieving 95.3862% Macro-F1, while YAMNet achieved
+88.5075%. Static fusion of the two representations
+achieved 94.6051% Macro-F1, which was
+0.7811 percentage points below AST alone.
+
+This result suggests that concatenating complementary pretrained
+representations is not necessarily sufficient to exploit their
+complementarity effectively. The static-fusion result should therefore
+be interpreted as evidence that representation combination requires an
+appropriate fusion mechanism rather than simply a larger feature vector.
+
+5.2 Interpretation of the ATAF-NET Result
+
+The final ATAF-NET achieved 93.8291% Macro-F1 on the
+held-out test set. This performance was lower than the AST baseline by
+1.5571 percentage points. Therefore, the present
+experiment does not support a claim that ATAF-NET provides a better
+overall held-out classification result than AST on this frozen
+13-class protocol.
+
+At the same time, ATAF-NET substantially exceeded the YAMNet baseline
+by 5.3216 percentage points in Macro-F1. The
+adaptive fusion framework therefore remains useful as an investigated
+multimodal architecture, but the current evidence indicates that the
+strong AST representation alone remains the better-performing frozen
+baseline on this dataset and protocol.
+
+5.3 Temporal Interaction Experiment
+
+The explicit temporal interaction block investigated in Step 43 did not
+improve validation performance relative to the final Step 45
+configuration. The Step 43 version achieved 95.5532%
+validation Macro-F1, whereas the Step 45 configuration achieved
+95.9157%.
+
+Removing the temporal interaction block therefore improved validation
+Macro-F1 by 0.3625 percentage
+points while simultaneously reducing the parameter count by
+67,072. This provides a direct development-set
+basis for retaining the simpler architecture.
+
+The comparison also illustrates that architectural complexity should not
+be added solely because the input representations are temporal. In this
+experiment, the additional temporal interaction mechanism did not provide
+a validation benefit sufficient to justify its additional parameters.
+
+5.4 Class-Specific Difficulty
+
+The final error analysis indicates that classification difficulty is not
+uniform across environmental sound categories. Chainsaw, hand_saw, and
+helicopter were classified with F1 = 1.000, whereas wind and footsteps
+were among the most difficult classes, with F1 values of
+0.872 and 0.889,
+respectively.
+
+Footsteps produced the largest number of individual errors, and the
+dominant confusion was footsteps being classified as fireworks.
+This suggests that transient or structurally similar acoustic events can
+remain difficult even when pretrained semantic representations and
+adaptive fusion are used.
+
+The high-confidence error cases are particularly relevant for discussion:
+the residual errors are not necessarily limited to low-confidence
+predictions. This indicates that the model can remain confidently
+incorrect on acoustically ambiguous examples, which is an important
+consideration for environmental sound classification systems.
+
+5.5 Learned Modality Preference
+
+The modality-gate analysis found a higher average gate value for AST
+(0.946918) than for YAMNet (0.706425). This
+provides evidence that the adaptive mechanism did not treat both
+pretrained representations as equally informative across the analyzed
+recordings.
+
+The result is consistent with the stronger standalone AST baseline,
+but the gate values should not be interpreted as proof of causal
+importance. They indicate the behavior of the learned gating mechanism
+under the evaluated model and test distribution, rather than an
+independent measure of representation quality.
+
+5.6 Attention Behavior
+
+Temporal attention was strongly non-uniform, with the highest average
+weight occurring at time step 1. This suggests
+that the final architecture did not distribute its temporal aggregation
+uniformly across all aligned positions.
+
+However, the attention pattern should be interpreted as an analysis of
+learned weighting rather than as a direct causal explanation of every
+prediction. Attention provides evidence about where the model places
+weight during aggregation, but does not by itself establish that these
+positions contain uniquely decisive acoustic information.
+
+5.7 Statistical Interpretation
+
+The final ATAF-NET and ATAF-NET v1 produced identical test accuracy,
+and the exact McNemar test gave p = 1.0. The paired bootstrap
+analysis likewise found no statistically significant difference in
+accuracy or Macro-F1 between the two versions.
+
+This means that the simpler final architecture is preferred not because
+it demonstrated a statistically significant gain over ATAF-NET v1, but
+because it provided slightly stronger validation performance while
+using fewer parameters and achieved the same held-out accuracy.
+
+The inability to perform a paired significance comparison against AST
+should also be stated explicitly. Because Step 27 did not retain
+per-recording AST predictions, the AST comparison is descriptive rather
+than paired-statistical.
+
+5.8 Practical Implications
+
+The results support several practical conclusions. First, pretrained
+representation choice has a major influence on environmental sound
+classification performance, as demonstrated by the gap between YAMNet
+and AST. Second, static multimodal fusion does not necessarily improve
+over the strongest individual representation. Third, adaptive fusion
+can be investigated meaningfully even when it does not produce the
+highest aggregate test score, particularly when it provides interpretable
+modality gates and temporal attention diagnostics.
+
+Finally, the development experiments demonstrate the value of explicitly
+testing architectural complexity. The final ATAF-NET removes the temporal
+interaction block without sacrificing held-out accuracy relative to
+ATAF-NET v1 and with a lower parameter count than the Step 43 version.

@@ -1,0 +1,5 @@
+check,observed,expected,status
+descriptor_count,52,52,PASS
+fit_samples,988,988,PASS
+fit_split,train,train,PASS
+positive_standard_deviation,0,0,PASS

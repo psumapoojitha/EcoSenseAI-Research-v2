@@ -1,0 +1,52 @@
+{
+    "step": 50,
+    "experiment": "Final Consolidated Comparison",
+    "purpose": "Consolidation of frozen experimental results for publication-ready comparison.",
+    "training_performed": false,
+    "new_inference_performed": false,
+    "parameter_fitting_performed": false,
+    "hyperparameter_tuning_performed": false,
+    "test_set_used_for_new_model_selection": false,
+    "dataset": {
+        "sources": [
+            "FSC22",
+            "ESC-50"
+        ],
+        "urban_sound8k_used": false,
+        "total_recordings": 1495,
+        "train_recordings": 988,
+        "validation_recordings": 247,
+        "test_recordings": 260,
+        "classes": 13
+    },
+    "feature_dimensions": {
+        "yamnet": 1024,
+        "ast": 768,
+        "acoustic": 52,
+        "fused": 1792,
+        "temporal_length": 10
+    },
+    "final_selected_model": {
+        "name": "ATAF-NET v2 final selected",
+        "selection_step": 45,
+        "final_test_step": 46,
+        "parameters": 879758,
+        "validation_accuracy": 0.959514,
+        "validation_macro_f1": 0.959157,
+        "test_accuracy": 0.938462,
+        "test_macro_f1": 0.938291
+    },
+    "source_steps": [
+        23,
+        27,
+        29,
+        37,
+        38,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49
+    ]
+}

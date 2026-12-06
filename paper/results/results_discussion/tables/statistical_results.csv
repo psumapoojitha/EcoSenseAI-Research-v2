@@ -1,0 +1,6 @@
+analysis,value,unit,interpretation
+McNemar exact test: ATAF-NET v1 vs final,1.0,p-value,No statistically significant paired accuracy difference.
+Paired accuracy bootstrap,1.0,p-value,"95% CI [-0.011538, 0.011538]."
+Paired Macro-F1 bootstrap,0.818218178182,p-value,"95% CI [-0.011273, 0.011110]."
+Final accuracy bootstrap CI,0.938462,accuracy,"95% CI [0.907692, 0.965385]."
+Final Macro-F1 bootstrap CI,0.938291,Macro-F1,"95% CI [0.905285, 0.964356]."

@@ -1,0 +1,2 @@
+metric,ast_metric,ataf_metric,delta_ataf_minus_ast,ci_lower_95,ci_upper_95,paired_bootstrap_p_value,bootstrap_iterations
+accuracy,0.9538461538461539,0.9384615384615385,-0.015384615384615441,-0.038461538461538436,0.0038461538461539435,0.48155184481551844,10000

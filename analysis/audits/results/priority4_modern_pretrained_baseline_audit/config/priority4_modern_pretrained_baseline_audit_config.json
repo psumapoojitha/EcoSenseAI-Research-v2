@@ -1,0 +1,93 @@
+{
+  "audit": "Priority 4A",
+  "audit_name": "Modern Pretrained Baseline Feasibility & Protocol Audit",
+  "timestamp": "2026-09-28T13:09:25.396866",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "analysis_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis",
+  "step27_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline",
+  "output_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\priority4_modern_pretrained_baseline_audit",
+  "frozen_protocol": {
+    "datasets": [
+      "FSC22",
+      "ESC-50"
+    ],
+    "excluded_dataset": "UrbanSound8K",
+    "num_classes": 13,
+    "classes": [
+      "chainsaw",
+      "chirping_birds",
+      "clapping",
+      "fireworks",
+      "footsteps",
+      "frog",
+      "hand_saw",
+      "helicopter",
+      "insects",
+      "rain",
+      "thunderstorm",
+      "water_drops",
+      "wind"
+    ],
+    "total_recordings": 1495,
+    "train": 988,
+    "validation": 247,
+    "test": 260,
+    "test_used_for_model_selection": false,
+    "learned_preprocessing_training_only": true,
+    "classifier_training_only": true,
+    "final_test_once": true
+  },
+  "frozen_ast": {
+    "checkpoint": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "feature_dimension": 768,
+    "step27_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_ast_feature_manifest.csv",
+    "step27_config": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\config\\step27_ast_baseline_config.json"
+  },
+  "candidate_models": [
+    {
+      "model": "BEATs",
+      "family": "self-supervised pretrained audio representation",
+      "role": "modern pretrained representation baseline",
+      "evaluation_mode": "feature extraction + frozen representation + train-only classifier",
+      "required_training": "classifier only",
+      "test_policy": "single final held-out evaluation after validation decisions are frozen",
+      "paired_prediction_requirement": true,
+      "priority": "primary candidate"
+    },
+    {
+      "model": "HTS-AT",
+      "family": "hierarchical token-semantic audio transformer",
+      "role": "modern pretrained audio representation baseline",
+      "evaluation_mode": "feature extraction + frozen representation + train-only classifier",
+      "required_training": "classifier only",
+      "test_policy": "single final held-out evaluation after validation decisions are frozen",
+      "paired_prediction_requirement": true,
+      "priority": "secondary candidate"
+    },
+    {
+      "model": "PaSST",
+      "family": "patchout spectrogram transformer",
+      "role": "modern pretrained transformer baseline",
+      "evaluation_mode": "feature extraction + frozen representation + train-only classifier",
+      "required_training": "classifier only",
+      "test_policy": "single final held-out evaluation after validation decisions are frozen",
+      "paired_prediction_requirement": true,
+      "priority": "optional candidate"
+    },
+    {
+      "model": "CLAP",
+      "family": "contrastive language-audio pretrained model",
+      "role": "complementary audio-text pretrained baseline",
+      "evaluation_mode": "representation baseline or explicitly documented zero-shot audio-text evaluation",
+      "required_training": "depends on evaluation mode",
+      "test_policy": "single final held-out evaluation after validation decisions are frozen",
+      "paired_prediction_requirement": true,
+      "priority": "complementary candidate"
+    }
+  ],
+  "audit_only": true,
+  "new_training": false,
+  "new_test_inference": false,
+  "new_model_selection": false,
+  "test_recomputed": false
+}

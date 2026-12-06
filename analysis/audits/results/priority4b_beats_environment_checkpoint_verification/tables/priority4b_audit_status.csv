@@ -1,0 +1,8 @@
+item,status
+BEATs Python implementation detected,False
+BEATs checkpoint detected locally,False
+Frozen EcoSense protocol documented,True
+Training performed,False
+Validation inference performed,False
+Test inference performed,False
+Model selected,False

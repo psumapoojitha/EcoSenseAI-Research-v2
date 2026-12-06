@@ -1,0 +1,3 @@
+model,version,parameter_count,validation_macro_f1,validation_accuracy,parameter_memory_float32_bytes,parameter_memory_float32_mb,parameter_memory_float16_mb,parameter_reduction_vs_step43_percent
+ATAF-NET final selected model,Step 45 no-temporal-interaction ablation,879758,0.959157,0.959514,3519032,3.3560104370117188,1.6780052185058594,7.083848209287834
+ATAF-NET temporal-interaction model,Step 43,946830,0.955532,0.955466,3787320,3.6118698120117188,1.8059349060058594,0.0

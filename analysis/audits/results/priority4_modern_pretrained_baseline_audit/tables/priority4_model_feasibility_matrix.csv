@@ -1,0 +1,5 @@
+model,pretrained_audio_representation,modern_transformer_or_ssl,same_13_class_protocol_possible,frozen_representation_evaluation_possible,train_only_classifier_possible,per_recording_predictions_required,implementation_status
+BEATs,True,True,True,True,True,True,requires environment/checkpoint verification before training
+HTS-AT,True,True,True,True,True,True,requires environment/checkpoint verification before training
+PaSST,True,True,True,True,True,True,requires environment/checkpoint verification before training
+CLAP,True,True,True,True,True,True,requires explicit choice between classifier-based and zero-shot protocol

@@ -1,0 +1,4 @@
+model,step,validation_accuracy,validation_macro_f1,parameters,test_accuracy,test_macro_f1,test_used_for_architecture_selection
+ATAF-NET v1,37,,0.959003,879758,0.938462,0.938406,False
+ATAF-NET v2 temporal interaction,43,0.955466,0.955532,946830,,,False
+ATAF-NET v2 final selected,45,0.959514,0.959157,879758,0.938462,0.938291,False

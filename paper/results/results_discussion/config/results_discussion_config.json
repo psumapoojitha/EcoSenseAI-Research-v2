@@ -1,0 +1,124 @@
+{
+    "step": 53,
+    "experiment": "Results and Discussion Consolidation",
+    "purpose": "Convert frozen experimental results into publication-ready Results and Discussion text.",
+    "operation_policy": {
+        "training_performed": false,
+        "new_inference_performed": false,
+        "test_evaluation_recomputed": false,
+        "parameter_fitting_performed": false,
+        "hyperparameter_tuning_performed": false,
+        "model_selection_performed": false,
+        "existing_experiment_artifacts_modified": false
+    },
+    "dataset": {
+        "total_recordings": 1495,
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "num_classes": 13,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ]
+    },
+    "frozen_results": {
+        "yamnet_test_accuracy": 0.884615,
+        "yamnet_test_macro_f1": 0.885075,
+        "ast_test_accuracy": 0.953846,
+        "ast_test_macro_f1": 0.953862,
+        "static_fusion_test_accuracy": 0.946154,
+        "static_fusion_test_macro_f1": 0.946051,
+        "ataf_v1_test_accuracy": 0.938462,
+        "ataf_v1_test_macro_f1": 0.938406,
+        "final_test_accuracy": 0.938462,
+        "final_test_macro_f1": 0.938291
+    },
+    "final_model": {
+        "name": "ATAF-NET v2 final selected",
+        "step": 45,
+        "parameters": 879758,
+        "validation_accuracy": 0.959514,
+        "validation_macro_f1": 0.959157
+    },
+    "development_comparison": {
+        "step43_parameters": 946830,
+        "step43_validation_accuracy": 0.955466,
+        "step43_validation_macro_f1": 0.955532,
+        "validation_macro_f1_gain_final_minus_step43": 0.0036249999999999893,
+        "validation_accuracy_gain_final_minus_step43": 0.0040479999999999405,
+        "parameter_reduction_vs_step43": 67072,
+        "parameter_reduction_percent_vs_step43": 7.083848209287834
+    },
+    "error_analysis": {
+        "test_correct": 244,
+        "test_incorrect": 16,
+        "largest_error_class": "footsteps",
+        "largest_error_class_count": 4,
+        "top_transition": "footsteps -> fireworks",
+        "top_transition_count": 3
+    },
+    "attention": {
+        "temporal_length": 10,
+        "highest_mean_attention_step": 1,
+        "mean_attention_sum": 1.0
+    },
+    "modality_gates": {
+        "yamnet_mean": 0.706425,
+        "ast_mean": 0.946918
+    },
+    "statistics": {
+        "mcnemar_exact_p": 1.0,
+        "paired_accuracy_bootstrap_p": 1.0,
+        "paired_macro_f1_bootstrap_p": 0.818218178182,
+        "final_accuracy_ci95": [
+            0.907692,
+            0.965385
+        ],
+        "final_macro_f1_ci95": [
+            0.905285,
+            0.964356
+        ],
+        "ast_paired_significance_available": false
+    },
+    "derived_comparisons_percentage_points": {
+        "final_vs_ast_macro_f1": -1.5571000000000002,
+        "final_vs_static_fusion_macro_f1": -0.7759999999999989,
+        "final_vs_yamnet_macro_f1": 5.321600000000004,
+        "ast_vs_yamnet_macro_f1": 6.878700000000004
+    },
+    "outputs": {
+        "overall_results": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_overall_results.csv",
+        "baseline_progression": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_baseline_progression.csv",
+        "ataf_development": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_ataf_net_development.csv",
+        "classwise_f1": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_classwise_final_f1.csv",
+        "error_analysis": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_error_analysis.csv",
+        "attention_analysis": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_attention_analysis.csv",
+        "modality_gate_analysis": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_modality_gate_analysis.csv",
+        "efficiency_analysis": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_efficiency_analysis.csv",
+        "statistical_results": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\tables\\step53_statistical_results.csv",
+        "results_section": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\manuscript\\step53_results_section.txt",
+        "discussion_section": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\manuscript\\step53_discussion_section.txt",
+        "combined_manuscript": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\manuscript\\step53_results_discussion_manuscript_ready.txt",
+        "report": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\reports\\step53_results_discussion_report.txt",
+        "config": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\config\\step53_results_discussion_config.json",
+        "log": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step53_results_discussion\\logs\\step53_results_discussion_log.txt"
+    },
+    "runtime": {
+        "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.26200-SP0",
+        "numpy": "1.26.3",
+        "pandas": "2.3.3"
+    }
+}

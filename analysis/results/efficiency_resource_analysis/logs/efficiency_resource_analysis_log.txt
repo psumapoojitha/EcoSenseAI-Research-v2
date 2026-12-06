@@ -1,0 +1,154 @@
+
+==============================================================================
+EcoSense-AI v2 - STEP 49
+==============================================================================
+EFFICIENCY AND RESOURCE ANALYSIS
+
+This step quantifies the frozen final ATAF-NET configuration without training or new inference.
+
+==============================================================================
+FROZEN SOURCE ARTIFACT VERIFICATION
+==============================================================================
+PASS: Step 46 test summary: step46_ataf_net_test_summary.csv
+PASS: Step 46 test configuration: step46_ataf_net_test_config.json
+PASS: Step 46 frozen test predictions: step46_ataf_net_test_predictions.csv
+PASS: Step 47 statistical-significance report: step47_statistical_significance_report.txt
+PASS: Step 48 robustness/error report: step48_robustness_error_analysis_report.txt
+PASS: historical Step 37 ATAF-NET checkpoint: step37_best_ataf_net_model.pt
+
+==============================================================================
+STEP 46 FROZEN TEST RESULT VERIFICATION
+==============================================================================
+PASS: Step 46 contains exactly 260 unique test recordings.
+PASS: Step 46 prediction schema verified.
+PASS: Frozen Step 46 accuracy matches the established result.
+
+==============================================================================
+STEP 46 CONFIGURATION VERIFICATION
+==============================================================================
+PASS: Step 46 configuration confirms no training.
+PASS: Step 46 configuration confirms no parameter fitting.
+PASS: Step 46 configuration confirms no model selection.
+
+==============================================================================
+FINAL MODEL PARAMETER ANALYSIS
+==============================================================================
+                              model                                  version  parameter_count  validation_macro_f1  validation_accuracy  parameter_memory_float32_bytes  parameter_memory_float32_mb  parameter_memory_float16_mb  parameter_reduction_vs_step43_percent
+      ATAF-NET final selected model Step 45 no-temporal-interaction ablation           879758             0.959157             0.959514                         3519032                      3.35601                     1.678005                               7.083848
+ATAF-NET temporal-interaction model                                  Step 43           946830             0.955532             0.955466                         3787320                      3.61187                     1.805935                               0.000000
+PASS: Final parameter count of 879,758 verified from frozen Step 45 result.
+PASS: Step 43 vs Step 45 parameter difference: 67,072 parameters.
+
+==============================================================================
+ANALYTICAL ARCHITECTURE COMPLEXITY
+==============================================================================
+          component  input_dimension  output_dimension  applications_per_recording  parameters  dense_macs_per_recording  dense_flops_approx
+Acoustic projection               52               128                           1        6784                      6656               13312
+ YAMNet gate hidden              128               128                           1       16512                     16384               32768
+ YAMNet gate output              128              1024                           1      132096                    131072              262144
+    AST gate hidden              128               128                           1       16512                     16384               32768
+    AST gate output              128               768                           1       99072                     98304              196608
+Temporal projection             1792               256                          10      459008                   4587520             9175040
+   Attention hidden              384               128                          10       49280                    491520              983040
+    Attention score              128                 1                          10         129                      1280                2560
+Classifier hidden 1              256               256                           1       65792                     65536              131072
+Classifier hidden 2              256               128                           1       32896                     32768               65536
+  Classifier output              128                13                           1        1677                      1664                3328
+
+Analytical dense MACs per recording: 5,449,088
+Approximate dense FLOPs per recording: 10,898,176
+PASS: Analytical dense-layer complexity calculated.
+
+==============================================================================
+FEATURE STORAGE REQUIREMENTS
+==============================================================================
+ representation   dtype  recordings shape_per_recording  values_per_recording  bytes_per_value  total_bytes_all_1495  total_mb_all_1495  total_gb_all_1495
+YAMNet temporal float32        1495             10x1024                 10240                4              61235200          58.398438           0.057030
+   AST temporal float32        1495              10x768                  7680                4              45926400          43.798828           0.042772
+ Fused temporal float32        1495             10x1792                 17920                4             107161600         102.197266           0.099802
+YAMNet temporal float16        1495             10x1024                 10240                2              30617600          29.199219           0.028515
+   AST temporal float16        1495              10x768                  7680                2              22963200          21.899414           0.021386
+ Fused temporal float16        1495             10x1792                 17920                2              53580800          51.098633           0.049901
+PASS: Temporal feature-storage requirements calculated.
+
+==============================================================================
+MODEL STORAGE REQUIREMENTS
+==============================================================================
+                             artifact  parameters  float32_weight_bytes  float16_weight_bytes                                                                           optimizer_state_note  float32_weight_mb  float16_weight_mb
+        Final selected ATAF-NET model      879758               3519032               1759516 Not part of deployment weight storage; training optimizer state is not required for inference.            3.35601           1.678005
+Step 43 temporal-interaction ATAF-NET      946830               3787320               1893660                                                                                Reference only.            3.61187           1.805935
+PASS: Model weight storage requirements calculated.
+
+==============================================================================
+CHECKPOINT FILE INVENTORY
+==============================================================================
+WARNING: Multiple Step 45 checkpoint files were discovered.
+  Candidate: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step45_ataf_net_v2_ablation_no_temporal_interaction\models\step45_best_ataf_net_model.pt
+  Candidate: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step45_ataf_net_v2_ablation_no_temporal_interaction\models\step45_last_ataf_net_model.pt
+No checkpoint was selected automatically.
+PASS: Checkpoint inventory saved without modifying any checkpoint.
+
+==============================================================================
+RESOURCE SUMMARY
+==============================================================================
+                                      metric        value       unit
+                          dataset_recordings 1.495000e+03 recordings
+                            train_recordings 9.880000e+02 recordings
+                       validation_recordings 2.470000e+02 recordings
+                             test_recordings 2.600000e+02 recordings
+                                 num_classes 1.300000e+01    classes
+                            yamnet_dimension 1.024000e+03   features
+                               ast_dimension 7.680000e+02   features
+                          acoustic_dimension 5.200000e+01   features
+                            fusion_dimension 1.792000e+03   features
+                             temporal_length 1.000000e+01      steps
+                      final_model_parameters 8.797580e+05 parameters
+                 final_model_float32_weights 3.356010e+00         MB
+                 final_model_float16_weights 1.678005e+00         MB
+                           step43_parameters 9.468300e+05 parameters
+        parameter_reduction_step45_vs_step43 6.707200e+04 parameters
+parameter_reduction_percent_step45_vs_step43 7.083848e+00          %
+           dense_macs_per_recording_estimate 5.449088e+06       MACs
+          dense_flops_per_recording_estimate 1.089818e+07      FLOPs
+    all_1495_fused_temporal_features_float32 1.021973e+02         MB
+                         final_test_accuracy 9.384620e-01   fraction
+                         final_test_macro_f1 9.382910e-01   fraction
+PASS: Resource summary generated.
+
+==============================================================================
+ATAF-NET VERSION EFFICIENCY COMPARISON
+==============================================================================
+        version                                                     description  parameters  validation_macro_f1  test_accuracy  test_macro_f1  temporal_interaction_block  validation_accuracy  float32_weight_mb  dense_macs_per_recording_estimate  approx_flops_per_recording  parameter_difference_vs_final  parameter_difference_percent_vs_final
+   Step 37 / v1                                               Original ATAF-NET      879758             0.959003       0.938462       0.938406                       False                  NaN            3.35601                                NaN                         NaN                              0                               0.000000
+   Step 43 / v2 ATAF-NET with residual depthwise-separable temporal interaction      946830             0.955532            NaN            NaN                        True             0.955466            3.61187                          6112128.0                  12224256.0                          67072                               7.623915
+Step 45 / final          No-temporal-interaction ablation; final selected model      879758             0.959157       0.938462       0.938291                       False             0.959514            3.35601                          5449088.0                  10898176.0                              0                               0.000000
+PASS: ATAF-NET version efficiency comparison generated.
+
+==============================================================================
+SOURCE ARTIFACT HASHING
+==============================================================================
+PASS: Source artifact hashes saved.
+
+==============================================================================
+STEP 49 CONFIGURATION
+==============================================================================
+PASS: Step 49 configuration saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step49_efficiency_resource_analysis\config\step49_efficiency_resource_analysis_config.json
+
+==============================================================================
+STEP 49 REPORT
+==============================================================================
+PASS: Step 49 report saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step49_efficiency_resource_analysis\reports\step49_efficiency_resource_analysis_report.txt
+
+==============================================================================
+FINAL STEP 49 OUTPUT VERIFICATION
+==============================================================================
+PASS: Output verified: step49_parameter_summary.csv
+PASS: Output verified: step49_architecture_complexity.csv
+PASS: Output verified: step49_feature_storage_requirements.csv
+PASS: Output verified: step49_model_storage_requirements.csv
+PASS: Output verified: step49_resource_summary.csv
+PASS: Output verified: step49_ataf_net_version_efficiency_comparison.csv
+PASS: Output verified: step49_checkpoint_file_inventory.csv
+PASS: Output verified: step49_source_artifact_hashes.csv
+PASS: Output verified: step49_efficiency_resource_analysis_config.json
+PASS: Output verified: step49_efficiency_resource_analysis_report.txt

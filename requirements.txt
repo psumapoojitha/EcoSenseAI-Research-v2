@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+librosa
+soundfile
+tqdm
+torch
+transformers
+tensorflow
+tensorflow_hub
+flask
+flask-cors
+pytest

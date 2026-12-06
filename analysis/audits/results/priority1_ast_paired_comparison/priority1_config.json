@@ -1,0 +1,27 @@
+{
+  "project": "EcoSense-AI v2",
+  "experiment": "Priority 1 AST frozen-test predictions and paired AST-vs-ATAF comparison",
+  "step27_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline",
+  "step46_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction",
+  "output_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\priority1_ast_paired_comparison",
+  "ast_checkpoint": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "ast_dimension": 768,
+  "ast_pooling": "mean_pool_last_hidden_state",
+  "ast_classifier_selection": "highest validation macro F1",
+  "classifiers_reconstructed": [
+    "logistic_regression",
+    "linear_svm",
+    "rbf_svm",
+    "knn"
+  ],
+  "standardization": "StandardScaler fitted on training data only",
+  "test_recordings": 260,
+  "bootstrap_iterations": 10000,
+  "random_state": 42,
+  "paired_difference_definition": "ATAF minus AST",
+  "test_used_for_model_selection": false,
+  "ast_parameters_trained": false,
+  "new_ast_training": false,
+  "new_ast_finetuning": false,
+  "new_ataf_training": false
+}

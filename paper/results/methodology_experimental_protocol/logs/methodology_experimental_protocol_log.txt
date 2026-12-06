@@ -1,0 +1,157 @@
+
+==============================================================================
+FROZEN SOURCE ARTIFACT VERIFICATION
+==============================================================================
+PASS: Step 46 frozen test summary: step46_ataf_net_test_summary.csv
+PASS: Step 46 frozen configuration: step46_ataf_net_test_config.json
+PASS: Step 46 frozen test predictions: step46_ataf_net_test_predictions.csv
+PASS: Step 47 statistical-significance report: step47_statistical_significance_report.txt
+PASS: Step 48 robustness/error report: step48_robustness_error_analysis_report.txt
+PASS: Step 50 consolidated performance table: step50_consolidated_model_performance.csv
+PASS: Step 50 dataset protocol table: step50_dataset_protocol_summary.csv
+PASS: Step 51 paper-ready master comparison: step51_table01_overall_model_comparison.csv
+PASS: Step 51 paper-ready resource table: step51_table11_resource_summary.csv
+PASS: Step 51 configuration: step51_paper_ready_tables_figures_config.json
+PASS: Step 51 report: step51_paper_ready_tables_figures_report.txt
+PASS: Step 49 resource summary: step49_resource_summary.csv
+
+==============================================================================
+FROZEN TEST PREDICTION INTEGRITY
+==============================================================================
+PASS: Exactly 260 unique held-out test predictions verified.
+PASS: All Step 46 split values are 'test'.
+PASS: Frozen Step 46 accuracy agrees with the established result.
+
+==============================================================================
+STEP 50 / STEP 51 CROSS-CHECKS
+==============================================================================
+PASS: Step 50 consolidated model performance table loaded.
+PASS: Step 51 master model comparison loaded.
+PASS: Step 51 experimental protocol table loaded.
+
+==============================================================================
+DATASET PROTOCOL
+==============================================================================
+PASS: Saved table: step52_dataset_protocol.csv
+
+==============================================================================
+CLASS PROTOCOL
+==============================================================================
+PASS: Saved table: step52_class_protocol.csv
+PASS: Exactly 13 frozen class labels documented.
+
+==============================================================================
+REPRESENTATION PROTOCOL
+==============================================================================
+PASS: Saved table: step52_representation_protocol.csv
+
+==============================================================================
+MODEL PROTOCOL
+==============================================================================
+PASS: Saved table: step52_model_protocol.csv
+
+==============================================================================
+ATAF-NET ARCHITECTURE DETAIL
+==============================================================================
+PASS: ATAF-NET architecture detail saved.
+
+==============================================================================
+TRAINING PROTOCOL
+==============================================================================
+PASS: Saved table: step52_training_protocol.csv
+
+==============================================================================
+EVALUATION PROTOCOL
+==============================================================================
+PASS: Saved table: step52_evaluation_protocol.csv
+
+==============================================================================
+LEAKAGE AND ISOLATION PROTOCOL
+==============================================================================
+PASS: Saved table: step52_leakage_control_protocol.csv
+
+==============================================================================
+STATISTICAL PROTOCOL
+==============================================================================
+PASS: Saved table: step52_statistical_protocol.csv
+
+==============================================================================
+MODEL DECISION HISTORY
+==============================================================================
+PASS: Model decision history saved.
+
+==============================================================================
+GENERATING MANUSCRIPT-READY METHODOLOGY
+==============================================================================
+PASS: Full methodology document saved.
+PASS: Manuscript-ready methodology saved.
+PASS: Experimental protocol text saved.
+
+==============================================================================
+SAVING STEP 52 CONFIGURATION
+==============================================================================
+PASS: Step 52 configuration saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step52_methodology_experimental_protocol\config\step52_methodology_experimental_protocol_config.json
+
+==============================================================================
+STEP 52 SOURCE ARTIFACT HASHING
+==============================================================================
+PASS: Source artifact hashes saved.
+
+==============================================================================
+STEP 52 REPORT
+==============================================================================
+PASS: Step 52 report saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step52_methodology_experimental_protocol\reports\step52_methodology_experimental_protocol_report.txt
+
+==============================================================================
+FINAL STEP 52 OUTPUT VERIFICATION
+==============================================================================
+PASS: Output verified: step52_dataset_protocol.csv
+PASS: Output verified: step52_class_protocol.csv
+PASS: Output verified: step52_representation_protocol.csv
+PASS: Output verified: step52_model_protocol.csv
+PASS: Output verified: step52_training_protocol.csv
+PASS: Output verified: step52_evaluation_protocol.csv
+PASS: Output verified: step52_leakage_control_protocol.csv
+PASS: Output verified: step52_statistical_protocol.csv
+PASS: Output verified: step52_ataf_net_architecture_detail.csv
+PASS: Output verified: step52_model_decision_history.csv
+PASS: Output verified: step52_methodology_full.txt
+PASS: Output verified: step52_methodology_manuscript_ready.txt
+PASS: Output verified: step52_experimental_protocol.txt
+PASS: Output verified: step52_methodology_experimental_protocol_config.json
+PASS: Output verified: step52_source_artifact_hashes.csv
+PASS: Output verified: step52_methodology_experimental_protocol_report.txt
+
+==============================================================================
+FINAL STEP 52 CONTENT VERIFICATION
+==============================================================================
+PASS: Dataset counts verified.
+PASS: Class protocol verified.
+PASS: Representation dimensions verified.
+PASS: Final model result values verified.
+
+==============================================================================
+STEP 52 FINAL RESULT
+==============================================================================
+METHODOLOGY / EXPERIMENTAL PROTOCOL COMPLETE
+
+Final selected model: ATAF-NET v2 final selected
+Final test accuracy: 0.938462
+Final test Macro-F1: 0.938291
+Strongest frozen test baseline: AST
+AST test accuracy: 0.953846
+AST test Macro-F1: 0.953862
+
+PASS: Frozen source artifacts reused.
+PASS: No training performed.
+PASS: No new inference performed.
+PASS: No parameter fitting performed.
+PASS: No hyperparameter tuning performed.
+PASS: No test-set model selection performed.
+PASS: Paper-ready methodology generated.
+PASS: Experimental protocol tables generated.
+PASS: Source artifact hashes generated.
+PASS: Final output verification completed.
+
+Step 52 output directory:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step52_methodology_experimental_protocol

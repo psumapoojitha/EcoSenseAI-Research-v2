@@ -1,0 +1,30 @@
+EcoSense-AI v2 - STEP 49
+EFFICIENCY AND RESOURCE ANALYSIS
+
+Protocol:
+No training was performed.
+No new inference was performed.
+No test evaluation was recomputed.
+No model selection or tuning was performed.
+
+Final selected model parameters: 879,758
+Step 43 temporal-interaction parameters: 946,830
+Parameter reduction from Step 43 to final model: 67,072 (7.0838%)
+
+Final validation Macro-F1: 0.959157
+Final validation accuracy: 0.959514
+Final frozen test accuracy: 0.938462
+Final frozen test Macro-F1: 0.938291
+
+Final model float32 parameter-weight memory: 3.3560 MB
+Final model float16 parameter-weight memory: 1.6780 MB
+Estimated dense MACs per recording: 5,449,088
+Approximate dense FLOPs per recording: 10,898,176
+
+Interpretation:
+The final selected ATAF-NET retains the simpler no-temporal-interaction architecture.
+Removing the Step 43 temporal-interaction block reduces the analytical parameter count by 67,072 parameters.
+The final model therefore provides a simpler computational architecture without requiring the additional temporal interaction block that was not supported by validation performance.
+
+Caution:
+The FLOP/MAC values are analytical estimates for dense/linear layers based on the frozen architecture. They are not a hardware benchmark and should not be reported as measured latency or throughput.

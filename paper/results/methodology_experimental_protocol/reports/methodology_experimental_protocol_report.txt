@@ -1,0 +1,43 @@
+EcoSense-AI v2 - STEP 52
+METHODOLOGY / EXPERIMENTAL PROTOCOL
+
+Purpose:
+Paper-ready consolidation of the frozen experimental methodology.
+
+Operational policy:
+No training was performed.
+No new inference was performed.
+No parameter fitting was performed.
+No hyperparameter tuning was performed.
+No model selection was performed.
+No test evaluation was recomputed.
+
+Dataset recordings: 1495
+Split: 988 train / 247 validation / 260 test
+Classes: 13
+
+YAMNet dimension: 1024
+AST dimension: 768
+Acoustic descriptor dimension: 52
+Fusion dimension: 1792
+Temporal length: 10
+
+Final model: ATAF-NET v2 final selected
+Final model parameters: 879,758
+Validation accuracy: 0.959514
+Validation Macro-F1: 0.959157
+Held-out test accuracy: 0.938462
+Held-out test Macro-F1: 0.938291
+
+Strongest frozen baseline: AST (0.953846 accuracy, 0.953862 Macro-F1)
+
+McNemar exact p-value: 1.000000
+Paired accuracy bootstrap CI: [-0.011538, 0.011538]
+Paired Macro-F1 bootstrap CI: [-0.011273, 0.011110]
+Final accuracy bootstrap CI: [0.907692, 0.965385]
+Final Macro-F1 bootstrap CI: [0.905285, 0.964356]
+
+AST paired significance:
+Not performed because per-recording AST predictions were not persisted in Step 27.
+
+Step 52 completed using frozen source artifacts only.

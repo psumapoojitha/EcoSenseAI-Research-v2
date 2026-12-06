@@ -1,0 +1,12 @@
+﻿check,value,status
+experimental_recordings,1495,PASS
+cached_files,1495,PASS
+valid_cache_files,1495,PASS
+invalid_cache_files,0,PASS
+expected_samples_per_file,80000,PASS
+cache_dtype,float32,PASS
+number_of_classes,13,PASS
+dataset_count_FSC22,975,PASS
+dataset_count_ESC50,520,PASS
+batch_shape,"(8, 80000)",PASS
+model_input_shape,"(8, 80000, 1)",PASS

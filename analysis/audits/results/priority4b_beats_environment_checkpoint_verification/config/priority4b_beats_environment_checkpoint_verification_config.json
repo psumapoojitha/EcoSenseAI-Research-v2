@@ -1,0 +1,44 @@
+{
+  "priority": "4B",
+  "name": "BEATs Environment & Checkpoint Verification",
+  "timestamp": "2026-09-28T13:12:27.886630",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "analysis_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis",
+  "output_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\priority4b_beats_environment_checkpoint_verification",
+  "frozen_protocol": {
+    "datasets": [
+      "FSC22",
+      "ESC-50"
+    ],
+    "excluded_dataset": "UrbanSound8K",
+    "num_classes": 13,
+    "classes": [
+      "chainsaw",
+      "chirping_birds",
+      "clapping",
+      "fireworks",
+      "footsteps",
+      "frog",
+      "hand_saw",
+      "helicopter",
+      "insects",
+      "rain",
+      "thunderstorm",
+      "water_drops",
+      "wind"
+    ],
+    "total": 1495,
+    "train": 988,
+    "validation": 247,
+    "test": 260
+  },
+  "beets_candidate": {
+    "implementation_detected": false,
+    "local_checkpoint_detected": false
+  },
+  "audit_only": true,
+  "training_performed": false,
+  "validation_inference_performed": false,
+  "test_inference_performed": false,
+  "model_selection_performed": false
+}

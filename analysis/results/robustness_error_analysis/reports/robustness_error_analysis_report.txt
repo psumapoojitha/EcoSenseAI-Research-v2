@@ -1,0 +1,45 @@
+EcoSense-AI v2 - STEP 48
+ROBUSTNESS AND ERROR ANALYSIS
+
+Protocol:
+Step 48 is a post-hoc analysis step.
+No training was performed.
+No new inference was performed.
+No model selection was performed.
+No hyperparameter tuning was performed.
+The Step 46 test artifacts remained frozen.
+
+Test recordings: 260
+Overall accuracy: 0.938462
+Overall error rate: 0.061538
+
+Class-wise robustness:
+Highest F1 class: chainsaw (F1=1.000000)
+Lowest F1 class: wind (F1=0.871795)
+
+Confidence analysis:
+Mean confidence, correct: 0.964155
+Mean confidence, incorrect: 0.737423
+
+Error structure:
+Most frequent error transition: footsteps -> fireworks (3 cases)
+
+Temporal attention:
+Most attended temporal step: t1 (mean=0.323240)
+
+Mean modality gates:
+YAMNet gate mean: 0.706425
+AST gate mean: 0.946918
+
+Historical Step 38 v1 reference:
+v1 accuracy: 0.938462
+final accuracy: 0.938462
+accuracy difference (final - v1): 0.000000
+
+Interpretation note:
+Step 48 identifies where the final ATAF-NET model is strong,
+where errors concentrate, whether incorrect predictions are
+high-confidence, and how temporal attention and modality gates
+behave on the frozen test predictions.
+These observations are descriptive and are not used to alter
+the final model.

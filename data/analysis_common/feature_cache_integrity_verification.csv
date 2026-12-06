@@ -1,0 +1,12 @@
+check,expected,actual,status
+manifest_record_count,1495,1495,PASS
+feature_file_count,1495,1495,PASS
+valid_feature_files,1495,1495,PASS
+invalid_feature_files,0,0,PASS
+feature_shape,"(128, 313)","(128, 313)",PASS
+feature_dtype,float32,float32,PASS
+number_of_classes,13,13,PASS
+number_of_splits,3,3,PASS
+batch_size,8,8,PASS
+model_input_shape,"(8, 128, 313, 1)","(8, 128, 313, 1)",PASS
+duplicate_feature_arrays,informational,1,PASS

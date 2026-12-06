@@ -1,0 +1,22 @@
+2026-09-25 13:10:31,490 | INFO | ======================================================================
+2026-09-25 13:10:31,491 | INFO | Priority 3A - Exact Source Identity Resolution
+2026-09-25 13:10:31,491 | INFO | ======================================================================
+2026-09-25 13:10:31,491 | INFO | Project root verified: C:\Users\sumap\Desktop\EcoSense-AI_Research
+2026-09-25 13:10:31,491 | INFO | Verifying FSC22 and ESC-50 dataset roots...
+2026-09-25 13:10:31,492 | INFO | FSC22 root: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\FSC22
+2026-09-25 13:10:31,492 | INFO | ESC-50 root: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50
+2026-09-25 13:10:31,499 | INFO | Step 22 manifest located: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+2026-09-25 13:10:31,505 | INFO | 
+2026-09-25 13:10:31,505 | INFO | Loading frozen Step 22 manifest...
+2026-09-25 13:10:31,506 | INFO | Step 22 manifest: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+2026-09-25 13:10:31,517 | INFO | Step 22 rows: 1495
+2026-09-25 13:10:31,519 | ERROR | Priority 3A failed.
+Traceback (most recent call last):
+  File "C:\Users\sumap\Desktop\EcoSense-AI_Research\code\dataset_analysis\priority3_source_identity_resolution.py", line 2619, in <module>
+    main()
+  File "C:\Users\sumap\Desktop\EcoSense-AI_Research\code\dataset_analysis\priority3_source_identity_resolution.py", line 2062, in main
+    step22 = load_and_validate_step22_manifest(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sumap\Desktop\EcoSense-AI_Research\code\dataset_analysis\priority3_source_identity_resolution.py", line 527, in load_and_validate_step22_manifest
+    raise ValueError(
+ValueError: Step 22 manifest does not contain a class column.

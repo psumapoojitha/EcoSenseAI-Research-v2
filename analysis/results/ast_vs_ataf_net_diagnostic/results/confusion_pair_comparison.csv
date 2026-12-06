@@ -1,0 +1,17 @@
+true_class,predicted_class,ast_count,ataf_net_count,ataf_net_minus_ast,absolute_change
+footsteps,fireworks,1,3,2,2
+wind,thunderstorm,2,0,-2,2
+frog,water_drops,2,1,-1,1
+chirping_birds,wind,0,1,1,1
+clapping,water_drops,0,1,1,1
+thunderstorm,rain,0,1,1,1
+thunderstorm,wind,0,1,1,1
+wind,frog,0,1,1,1
+wind,rain,0,1,1,1
+footsteps,insects,1,0,-1,1
+fireworks,thunderstorm,1,1,0,0
+footsteps,water_drops,1,1,0,0
+frog,insects,1,1,0,0
+insects,chirping_birds,1,1,0,0
+insects,wind,1,1,0,0
+rain,thunderstorm,1,1,0,0

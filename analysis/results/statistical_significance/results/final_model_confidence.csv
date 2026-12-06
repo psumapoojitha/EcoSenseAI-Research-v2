@@ -1,0 +1,2 @@
+model,n_test,correct,accuracy,accuracy_ci95_lower,accuracy_ci95_upper,macro_f1,macro_f1_ci95_lower,macro_f1_ci95_upper,chance_accuracy,exact_binomial_chance_p,bootstrap_replicates
+ATAF-NET final,260,244,0.9384615384615385,0.9076923076923077,0.9653846153846154,0.9382909397809699,0.9052853429284095,0.9643558974316382,0.07692307692307693,5.73325966934043e-248,10000

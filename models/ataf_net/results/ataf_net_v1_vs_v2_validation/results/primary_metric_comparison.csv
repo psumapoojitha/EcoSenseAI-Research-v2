@@ -1,0 +1,2 @@
+primary_metric,v1,v2,delta_v2_minus_v1,winner,v1_accuracy,v2_accuracy,accuracy_delta_v2_minus_v1
+validation_macro_f1,0.959002943415899,0.9555319745603147,-0.003470968855584289,ATAF-NET v1,0.9595141700404858,0.9554655870445344,-0.004048582995951344

@@ -1,0 +1,10 @@
+parameter,value,unit,source
+Input sample rate,16000.0,Hz,Step 31 frozen configuration
+Input duration,5.0,seconds,Step 31 frozen configuration
+Input waveform samples,80000.0,samples,Step 31 frozen configuration
+FFT size,1024.0,samples,Step 31 frozen configuration
+Hop length,160.0,samples,Step 31 frozen configuration
+Analysis window length,400.0,samples,Step 31 frozen configuration
+Spectral rolloff threshold,0.85,fraction of spectral energy,Step 31 extraction implementation
+MFCC coefficient count,13.0,coefficients,Step 31 extraction implementation
+Spectral contrast band count,7.0,bands,Step 31 extraction implementation

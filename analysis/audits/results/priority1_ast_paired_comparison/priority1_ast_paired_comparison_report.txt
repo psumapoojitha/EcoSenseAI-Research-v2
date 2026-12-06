@@ -1,0 +1,52 @@
+EcoSense-AI v2 - Priority 1
+AST frozen-test predictions and paired AST-vs-ATAF comparison
+
+EXPERIMENT STATUS
+-----------------
+The AST representation and classifier-selection protocol were
+reconstructed from the frozen Step 27 artifacts.
+No AST fine-tuning was performed.
+The AST classifier was selected using validation Macro-F1 only.
+The final ATAF predictions were loaded from the frozen Step 46
+held-out test evaluation artifact.
+
+FROZEN AST CONFIGURATION
+-------------------------
+Checkpoint: MIT/ast-finetuned-audioset-10-10-0.4593
+Representation dimension: 768
+Pooling: mean_pool_last_hidden_state
+Test recordings: 260
+
+AST RESULT REPRODUCTION
+-----------------------
+Selected classifier: logistic_regression
+AST test accuracy: 0.953846
+AST test Macro-F1: 0.953862
+
+FINAL ATAF RESULT
+-----------------
+ATAF test accuracy: 0.938462
+ATAF test Macro-F1: 0.938291
+
+PAIRED TEST COMPARISON
+----------------------
+ATAF - AST accuracy delta: -0.015385
+Accuracy 95% CI: [-0.038462, 0.003846]
+Accuracy paired bootstrap p: 0.481552
+
+ATAF - AST Macro-F1 delta: -0.015571
+Macro-F1 95% CI: [-0.039016, 0.005518]
+Macro-F1 paired bootstrap p: 0.494851
+
+Exact McNemar p: 0.289062
+Both correct: 242
+AST correct / ATAF wrong: 6
+AST wrong / ATAF correct: 2
+Both wrong: 10
+Discordant pairs: 8
+
+INTERPRETATION
+--------------
+These paired statistics compare predictions on the same frozen
+260-recording test set. They do not change model selection,
+training, tuning, or the previously reported held-out results.

@@ -1,0 +1,63 @@
+﻿fsc22_class,fsc22_recordings,esc50_class,esc50_recordings,match_type,mapping_confidence,recommended_for_common_class,notes
+Axe,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+BirdChirping,75,chirping_birds,40,SEMANTIC_CANDIDATE,REVIEW_REQUIRED,REVIEW,Potential semantic correspondence. Do not merge automatically.
+Chainsaw,75,chainsaw,40,DIRECT,HIGH,YES,Class labels match after normalization.
+Clapping,75,clapping,40,DIRECT,HIGH,YES,Class labels match after normalization.
+Fire,75,crackling_fire,40,SEMANTIC_CANDIDATE,REVIEW_REQUIRED,REVIEW,Potential semantic correspondence. Do not merge automatically.
+Firework,75,fireworks,40,SEMANTIC_CANDIDATE,REVIEW_REQUIRED,REVIEW,Potential semantic correspondence. Do not merge automatically.
+Footsteps,75,footsteps,40,DIRECT,HIGH,YES,Class labels match after normalization.
+Frog,75,frog,40,DIRECT,HIGH,YES,Class labels match after normalization.
+Generator,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+Gunshot,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+Handsaw,75,hand_saw,40,DIRECT,HIGH,YES,Class labels match after normalization.
+Helicopter,75,helicopter,40,DIRECT,HIGH,YES,Class labels match after normalization.
+Insect,75,insects,40,SEMANTIC_CANDIDATE,REVIEW_REQUIRED,REVIEW,Potential semantic correspondence. Do not merge automatically.
+Lion,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+Rain,75,rain,40,DIRECT,HIGH,YES,Class labels match after normalization.
+Silence,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+Speaking,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+Squirrel,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+Thunderstorm,75,thunderstorm,40,DIRECT,HIGH,YES,Class labels match after normalization.
+TreeFalling,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+VehicleEngine,75,engine,40,SEMANTIC_CANDIDATE,REVIEW_REQUIRED,REVIEW,Potential semantic correspondence. Do not merge automatically.
+WaterDrops,75,water_drops,40,DIRECT,HIGH,YES,Class labels match after normalization.
+Whistling,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+Wind,75,wind,40,DIRECT,HIGH,YES,Class labels match after normalization.
+WingFlaping,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+WolfHowl,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+WoodChop,75,,0,FSC22_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,airplane,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,breathing,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,brushing_teeth,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,can_opening,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,car_horn,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,cat,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,church_bells,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,clock_alarm,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,clock_tick,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,coughing,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,cow,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,crickets,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,crow,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,crying_baby,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,dog,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,door_wood_creaks,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,door_wood_knock,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,drinking_sipping,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,glass_breaking,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,hen,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,keyboard_typing,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,laughing,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,mouse_click,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,pig,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,pouring_water,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,rooster,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,sea_waves,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,sheep,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,siren,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,sneezing,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,snoring,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,toilet_flush,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,train,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,vacuum_cleaner,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.
+,0,washing_machine,40,ESC50_ONLY,NONE,NO,No direct or predefined semantic match.

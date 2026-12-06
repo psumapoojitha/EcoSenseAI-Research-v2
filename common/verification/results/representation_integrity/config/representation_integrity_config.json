@@ -1,0 +1,57 @@
+{
+  "project": "EcoSense-AI v2",
+  "step": 28,
+  "name": "Pretrained Representation Integrity Verification",
+  "expected_dataset": {
+    "total_recordings": 1495,
+    "train": 988,
+    "validation": 247,
+    "test": 260,
+    "number_of_classes": 13,
+    "classes": [
+      "chainsaw",
+      "chirping_birds",
+      "clapping",
+      "fireworks",
+      "footsteps",
+      "frog",
+      "hand_saw",
+      "helicopter",
+      "insects",
+      "rain",
+      "thunderstorm",
+      "water_drops",
+      "wind"
+    ]
+  },
+  "representations": {
+    "yamnet": {
+      "dimension": 1024,
+      "source_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step22_yamnet_embeddings\\yamnet_embedding_manifest.csv"
+    },
+    "ast": {
+      "dimension": 768,
+      "source_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_ast_feature_manifest.csv"
+    }
+  },
+  "verification": {
+    "recording_identity_alignment": true,
+    "class_alignment": true,
+    "split_alignment": true,
+    "feature_path_integrity": true,
+    "feature_dimension_integrity": true,
+    "numerical_integrity": true,
+    "class_distribution_alignment": true,
+    "split_isolation": true,
+    "cross_representation_pairing": true
+  },
+  "experimental_protocol": {
+    "classifier_training": false,
+    "fusion": false,
+    "validation_model_selection": false,
+    "test_evaluation": false,
+    "test_used_for_training": false,
+    "test_used_for_model_selection": false
+  },
+  "random_state": 42
+}

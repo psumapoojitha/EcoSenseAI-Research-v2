@@ -1,0 +1,81 @@
+{
+    "project": "EcoSense-AI v2",
+    "step": 25,
+    "experiment": "Baseline Feature Representation Comparison",
+    "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+    "inputs": {
+        "step23_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline",
+        "step24_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step24_logmel_baseline",
+        "step23_summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_yamnet_baseline_summary.csv",
+        "step23_validation": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_validation_results.csv",
+        "step23_test": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_test_results.csv",
+        "step24_summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step24_logmel_baseline\\results\\step24_logmel_baseline_summary.csv",
+        "step24_validation": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step24_logmel_baseline\\results\\step24_validation_results.csv",
+        "step24_test": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step24_logmel_baseline\\results\\step24_test_results.csv"
+    },
+    "dataset": {
+        "total_recordings": 1495,
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "number_of_classes": 13,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ]
+    },
+    "yamnet": {
+        "representation": "Pretrained YAMNet mean-pooled embeddings",
+        "embedding_dimension": 1024,
+        "selected_model": "logistic_regression",
+        "validation_macro_f1": 0.8742461440891381,
+        "test_macro_f1": 0.885075224435995
+    },
+    "logmel": {
+        "representation": "Log-Mel features with temporal mean pooling",
+        "feature_dimension": 128,
+        "selected_model": "rbf_svm",
+        "validation_macro_f1": 0.4476500542291832,
+        "test_macro_f1": 0.5630169056461909
+    },
+    "model_selection": {
+        "criterion": "Highest validation Macro F1",
+        "test_used_for_selection": false,
+        "test_used_for_training": false,
+        "random_state": 42
+    },
+    "comparison": {
+        "validation_winner": "YAMNet embeddings",
+        "test_winner": "YAMNet embeddings",
+        "test_macro_f1_delta_yamnet_minus_logmel": 0.32205831878980407,
+        "yamnet_class_wins": 12,
+        "logmel_class_wins": 0,
+        "classwise_ties": 1
+    },
+    "compatibility": {
+        "step24_legacy_split_format_supported": true,
+        "step24_original_file_modified": false,
+        "compatibility_action": "The Step 24 validation split column is interpreted as validation when its value matches the corresponding model name.",
+        "original_step24_csv_preserved": true
+    },
+    "outputs": {
+        "comparison_summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step25_baseline_feature_comparison\\results\\step25_baseline_feature_comparison_summary.csv",
+        "validation_model_comparison": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step25_baseline_feature_comparison\\results\\step25_validation_model_comparison.csv",
+        "test_model_comparison": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step25_baseline_feature_comparison\\results\\step25_test_model_comparison.csv",
+        "classwise_comparison": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step25_baseline_feature_comparison\\results\\step25_classwise_test_comparison.csv",
+        "per_class_delta": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step25_baseline_feature_comparison\\results\\step25_classwise_test_delta.csv",
+        "baseline_ranking": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step25_baseline_feature_comparison\\results\\step25_baseline_ranking.csv",
+        "configuration": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step25_baseline_feature_comparison\\config\\step25_baseline_feature_comparison_config.json"
+    }
+}

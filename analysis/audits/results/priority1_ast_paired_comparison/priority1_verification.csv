@@ -1,0 +1,16 @@
+check,status,detail
+step27_manifest_rows,PASS,1495
+step27_train_count,PASS,988
+step27_validation_count,PASS,247
+step27_test_count,PASS,260
+ast_embedding_dimension,PASS,768
+selected_classifier_matches_step27,PASS,logistic_regression
+ast_test_accuracy_reproduced,PASS,0.953846153846
+ast_test_macro_f1_reproduced,PASS,0.953862073739
+ast_prediction_count,PASS,260
+ataf_prediction_count,PASS,260
+ast_ataf_test_ids_identical,PASS,260 shared IDs
+paired_rows,PASS,260
+true_labels_identical,PASS,AST / ATAF true labels aligned
+ataf_summary_accuracy_matches_predictions,PASS,0.938461538462
+ataf_summary_macro_f1_matches_predictions,PASS,0.938290939781

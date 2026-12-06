@@ -1,0 +1,8 @@
+metric,final_selected,reference,unit
+Final model parameters,879758.0,946830.0,parameters
+Parameter difference,879758.0,946830.0,"final is lower by 67,072"
+Parameter reduction,7.083848209287834,,percent relative to Step 43
+Final FP32 model weights,3.35601,,MB
+Final FP16 model weights,1.678005,,MB
+Analytical dense MACs,5449088.0,,MACs per recording
+Approximate dense FLOPs,10898176.0,,FLOPs per recording

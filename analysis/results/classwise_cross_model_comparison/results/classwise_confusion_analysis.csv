@@ -1,0 +1,14 @@
+class,ast_correct,ast_errors,ast_total,ast_accuracy,ast_major_confusion,ast_major_confusion_count,ataf_net_correct,ataf_net_errors,ataf_net_total,ataf_net_accuracy,ataf_net_major_confusion,ataf_net_major_confusion_count
+chainsaw,20,0,20,1.0,,0,20,0,20,1.0,,0
+chirping_birds,20,0,20,1.0,,0,19,1,20,0.95,wind,1
+clapping,20,0,20,1.0,,0,19,1,20,0.95,water_drops,1
+fireworks,19,1,20,0.95,thunderstorm,1,19,1,20,0.95,thunderstorm,1
+footsteps,17,3,20,0.85,fireworks,1,16,4,20,0.8,fireworks,3
+frog,17,3,20,0.85,water_drops,2,18,2,20,0.9,insects,1
+hand_saw,20,0,20,1.0,,0,20,0,20,1.0,,0
+helicopter,20,0,20,1.0,,0,20,0,20,1.0,,0
+insects,18,2,20,0.9,chirping_birds,1,18,2,20,0.9,chirping_birds,1
+rain,19,1,20,0.95,thunderstorm,1,19,1,20,0.95,thunderstorm,1
+thunderstorm,20,0,20,1.0,,0,18,2,20,0.9,rain,1
+water_drops,20,0,20,1.0,,0,20,0,20,1.0,,0
+wind,18,2,20,0.9,thunderstorm,2,18,2,20,0.9,frog,1

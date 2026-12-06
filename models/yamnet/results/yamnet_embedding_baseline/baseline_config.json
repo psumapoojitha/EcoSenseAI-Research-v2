@@ -1,0 +1,60 @@
+{
+    "step": 23,
+    "project": "EcoSense-AI v2",
+    "purpose": "Baseline classification using pretrained YAMNet recording-level embeddings",
+    "feature_source": "Step 22",
+    "feature_type": "YAMNet frame embeddings mean-pooled to one 1024-dimensional recording embedding",
+    "embedding_dimension": 1024,
+    "num_recordings": 1495,
+    "num_classes": 13,
+    "classes": [
+        "chainsaw",
+        "chirping_birds",
+        "clapping",
+        "fireworks",
+        "footsteps",
+        "frog",
+        "hand_saw",
+        "helicopter",
+        "insects",
+        "rain",
+        "thunderstorm",
+        "water_drops",
+        "wind"
+    ],
+    "split": {
+        "train": 988,
+        "validation": 247,
+        "test": 260
+    },
+    "classifier": {
+        "name": "LogisticRegression",
+        "max_iter": 5000,
+        "random_state": 42,
+        "feature_scaling": "StandardScaler"
+    },
+    "experimental_protocol": {
+        "training_data": "train only",
+        "model_selection_data": "validation only",
+        "final_evaluation_data": "test only",
+        "test_used_for_training": false,
+        "test_used_for_model_selection": false,
+        "test_used_for_threshold_selection": false
+    },
+    "metrics": [
+        "accuracy",
+        "macro_precision",
+        "macro_recall",
+        "macro_f1",
+        "weighted_precision",
+        "weighted_recall",
+        "weighted_f1"
+    ],
+    "output_files": {
+        "result_summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\metrics\\step23_baseline_results.csv",
+        "classification_report": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\metrics\\step23_classification_report.csv",
+        "confusion_matrix": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\metrics\\step23_confusion_matrix.csv",
+        "test_predictions": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\predictions\\step23_test_predictions.csv",
+        "model": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\model\\step23_yamnet_logistic_regression.joblib"
+    }
+}

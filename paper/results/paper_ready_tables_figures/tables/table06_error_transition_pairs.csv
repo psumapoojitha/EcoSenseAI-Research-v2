@@ -1,0 +1,15 @@
+true_class,predicted_class,error_count,error_fraction
+footsteps,fireworks,3,0.1875
+chirping_birds,wind,1,0.0625
+clapping,water_drops,1,0.0625
+fireworks,thunderstorm,1,0.0625
+footsteps,water_drops,1,0.0625
+frog,insects,1,0.0625
+frog,water_drops,1,0.0625
+insects,chirping_birds,1,0.0625
+insects,wind,1,0.0625
+rain,thunderstorm,1,0.0625
+thunderstorm,rain,1,0.0625
+wind,frog,1,0.0625
+wind,rain,1,0.0625
+wind,thunderstorm,1,0.0625

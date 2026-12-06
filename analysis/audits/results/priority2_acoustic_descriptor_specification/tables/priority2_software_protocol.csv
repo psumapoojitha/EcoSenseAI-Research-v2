@@ -1,0 +1,5 @@
+software,version,role
+Python,3.11.4,Research pipeline execution
+NumPy,1.26.3,Numerical arrays and feature matrices
+pandas,2.3.3,Manifest and tabular artifact processing
+librosa,0.11.0,Acoustic descriptor extraction

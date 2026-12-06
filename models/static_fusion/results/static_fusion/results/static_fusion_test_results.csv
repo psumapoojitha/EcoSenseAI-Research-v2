@@ -1,0 +1,2 @@
+model,split,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,n_samples,training_seconds,inference_seconds,yamnet_dimension,ast_dimension,fused_dimension
+logistic_regression,test,0.9461538461538461,0.9461538461538461,0.9486679986679986,0.9461538461538461,0.9460512333870684,0.9460512333870683,260,0.4127609001006931,0.002038000035099685,1024,768,1792

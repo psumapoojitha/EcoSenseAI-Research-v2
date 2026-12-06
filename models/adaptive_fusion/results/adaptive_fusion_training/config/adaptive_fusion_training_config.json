@@ -1,0 +1,70 @@
+{
+    "step": 35,
+    "experiment": "Adaptive Fusion Training / Validation Model Selection",
+    "seed": 42,
+    "dataset": {
+        "total_recordings": 1495,
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ],
+        "num_classes": 13
+    },
+    "input_dimensions": {
+        "yamnet": 1024,
+        "ast": 768,
+        "acoustic": 52,
+        "fusion": 1792
+    },
+    "architecture": {
+        "acoustic_projection": "52->128",
+        "gate_hidden_dimension": 128,
+        "yamnet_gate": "acoustic-aware sigmoid gate",
+        "ast_gate": "acoustic-aware sigmoid gate",
+        "fusion": "weighted YAMNet + weighted AST",
+        "classifier": "512 -> 256 -> 13"
+    },
+    "training": {
+        "batch_size": 32,
+        "maximum_epochs": 50,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "optimizer": "AdamW",
+        "loss": "CrossEntropyLoss",
+        "scheduler": "ReduceLROnPlateau",
+        "early_stopping_patience": 10
+    },
+    "model_selection": {
+        "metric": "validation_accuracy",
+        "tie_breaker": "validation_loss",
+        "test_used": false
+    },
+    "leakage_control": {
+        "training_samples_for_fitting": 988,
+        "validation_samples_for_fitting": 0,
+        "test_samples_for_fitting": 0,
+        "validation_used_for_selection": true,
+        "test_used_for_selection": false,
+        "test_evaluation_performed": false
+    },
+    "artifacts": {
+        "best_model": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step35_adaptive_fusion_training\\models\\step35_best_adaptive_fusion_model.pt",
+        "last_model": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step35_adaptive_fusion_training\\models\\step35_last_adaptive_fusion_model.pt",
+        "training_history": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step35_adaptive_fusion_training\\results\\step35_training_history.csv",
+        "training_summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step35_adaptive_fusion_training\\results\\step35_adaptive_fusion_training_summary.csv"
+    }
+}

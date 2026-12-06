@@ -1,0 +1,14 @@
+,chainsaw,chirping_birds,clapping,fireworks,footsteps,frog,hand_saw,helicopter,insects,rain,thunderstorm,water_drops,wind
+chainsaw,20,0,0,0,0,0,0,0,0,0,0,0,0
+chirping_birds,0,19,0,0,0,0,0,0,1,0,0,0,0
+clapping,0,0,19,0,0,0,0,0,0,0,0,1,0
+fireworks,0,0,0,18,0,0,0,0,0,0,2,0,0
+footsteps,0,0,0,1,17,0,0,0,1,0,0,1,0
+frog,0,0,0,0,0,17,0,0,1,0,0,2,0
+hand_saw,0,0,0,0,0,0,20,0,0,0,0,0,0
+helicopter,0,0,0,0,0,0,0,20,0,0,0,0,0
+insects,0,0,0,0,0,0,0,0,19,0,0,0,1
+rain,0,0,0,0,0,0,0,0,0,19,1,0,0
+thunderstorm,0,0,0,0,0,0,0,0,0,1,19,0,0
+water_drops,0,0,0,0,0,0,0,0,0,0,0,20,0
+wind,0,0,0,0,0,0,0,1,0,1,3,0,15

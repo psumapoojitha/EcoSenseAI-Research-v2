@@ -1,0 +1,30 @@
+# --- large / regenerable data (never push) ---
+*.wav
+*.mp3
+*.flac
+*.npy
+*.npz
+*.dat
+*.db
+temporary_memmap/
+features/
+embeddings/
+audio_16k_mono/
+features_logmel/
+datasets/original/
+datasets/ESC50/
+datasets/FSC22/
+# --- python / node ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+# --- cleanup candidates ---
+DELETE_ME*
+**/DELETE_ME/
+*_last_*model.pt

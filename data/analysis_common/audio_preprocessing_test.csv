@@ -1,0 +1,7 @@
+﻿source_split,dataset,class,filepath,status,samples,sample_rate,channels,dtype
+FSC22_train,FSC22,chainsaw,C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\FSC22\Audio Wise V1.0-20220916T202003Z-001\11_11145.wav,PASS,80000,16000,1,float32
+FSC22_val,FSC22,chainsaw,C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\FSC22\Audio Wise V1.0-20220916T202003Z-001\11_11101.wav,PASS,80000,16000,1,float32
+FSC22_test,FSC22,chainsaw,C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\FSC22\Audio Wise V1.0-20220916T202003Z-001\11_11105.wav,PASS,80000,16000,1,float32
+ESC50_train,ESC-50,hand_saw,C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50\audio\3-102583-A-49.wav,PASS,80000,16000,1,float32
+ESC50_val,ESC-50,rain,C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50\audio\2-101676-A-10.wav,PASS,80000,16000,1,float32
+ESC50_test,ESC-50,chirping_birds,C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50\audio\1-100038-A-14.wav,PASS,80000,16000,1,float32

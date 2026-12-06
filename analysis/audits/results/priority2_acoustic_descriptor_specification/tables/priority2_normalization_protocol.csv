@@ -1,0 +1,5 @@
+processing_stage,operation,fit_partition,description
+Step 31 acoustic extraction,No learned normalization,None,Deterministic raw acoustic descriptors are computed from each recording and aggregated by frame-level mean/std.
+Step 33 acoustic scaling,Standardization,Train only (988 recordings),Each descriptor is transformed using the training-set feature mean and training-set standard deviation.
+Validation transformation,Apply frozen training scaler,No fitting,Validation features are transformed using the training-fitted parameters.
+Test transformation,Apply frozen training scaler,No fitting,Test features are transformed only using parameters obtained from training.

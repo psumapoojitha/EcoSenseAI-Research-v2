@@ -1,0 +1,140 @@
+{
+    "project": "EcoSense-AI v2",
+    "step": 29,
+    "experiment_name": "YAMNet + AST Static Fusion",
+    "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+    "step22_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step22_yamnet_embeddings",
+    "step23_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline",
+    "step27_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline",
+    "step28_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step28_representation_integrity",
+    "output_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step29_static_fusion",
+    "dataset": {
+        "total_recordings": 1495,
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ],
+        "num_classes": 13
+    },
+    "representations": {
+        "yamnet": {
+            "dimension": 1024,
+            "source_step": 22,
+            "source_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step22_yamnet_embeddings\\yamnet_embedding_manifest.csv",
+            "embedding_type": "mean-pooled YAMNet embedding"
+        },
+        "ast": {
+            "dimension": 768,
+            "source_step": 27,
+            "source_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_ast_feature_manifest.csv",
+            "embedding_type": "mean-pooled AST representation"
+        },
+        "fusion": {
+            "method": "feature_concatenation",
+            "dimension": 1792,
+            "formula": "1024-D YAMNet + 768-D AST = 1792-D"
+        }
+    },
+    "preprocessing": {
+        "standardization": "StandardScaler",
+        "fit_on": "training_data_only",
+        "validation_transform": "training_fitted_scaler",
+        "test_transform": "training_fitted_scaler"
+    },
+    "classifiers": [
+        "logistic_regression",
+        "linear_svm",
+        "rbf_svm",
+        "knn"
+    ],
+    "classifier_parameters": {
+        "logistic_regression": {
+            "max_iter": 3000,
+            "solver": "lbfgs",
+            "random_state": 42
+        },
+        "linear_svm": {
+            "C": 1.0,
+            "max_iter": 10000,
+            "random_state": 42
+        },
+        "rbf_svm": {
+            "C": 1.0,
+            "kernel": "rbf"
+        },
+        "knn": {
+            "n_neighbors": 5,
+            "weights": "distance",
+            "n_jobs": -1
+        }
+    },
+    "model_selection": {
+        "criterion": "highest validation Macro F1",
+        "selected_model": "logistic_regression",
+        "validation_accuracy": 0.9676113360323887,
+        "validation_macro_f1": 0.9676521437161312,
+        "test_used_for_selection": false,
+        "test_used_for_training": false,
+        "random_state": 42
+    },
+    "baseline_sources": {
+        "yamnet": {
+            "source_step": 23,
+            "summary_file": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_yamnet_baseline_summary.csv",
+            "best_model": "logistic_regression",
+            "validation_accuracy": 0.8744939271255061,
+            "validation_macro_f1": 0.8742461440891381,
+            "test_accuracy": 0.8846153846153846,
+            "test_macro_f1": 0.885075224435995
+        },
+        "ast": {
+            "source_step": 27,
+            "summary_file": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_ast_baseline_summary.csv",
+            "test_accuracy": 0.953846153846154,
+            "test_macro_f1": 0.9538620737385952
+        }
+    },
+    "final_test": {
+        "accuracy": 0.9461538461538461,
+        "balanced_accuracy": 0.9461538461538461,
+        "macro_precision": 0.9486679986679986,
+        "macro_recall": 0.9461538461538461,
+        "macro_f1": 0.9460512333870684,
+        "weighted_f1": 0.9460512333870683,
+        "evaluated_after_model_selection": true,
+        "evaluated_once": true
+    },
+    "comparison": {
+        "fusion_accuracy_delta_vs_yamnet": 0.06153846153846154,
+        "fusion_macro_f1_delta_vs_yamnet": 0.06097600895107347,
+        "fusion_accuracy_delta_vs_ast": -0.007692307692307887,
+        "fusion_macro_f1_delta_vs_ast": -0.007810840351526793
+    },
+    "integrity": {
+        "source_yamnet_modified": false,
+        "source_ast_modified": false,
+        "dataset_modified": false,
+        "test_used_for_training": false,
+        "test_used_for_selection": false,
+        "validation_used_for_selection": true,
+        "source_audio_modified": false,
+        "step22_artifacts_modified": false,
+        "step23_artifacts_modified": false,
+        "step27_artifacts_modified": false,
+        "step28_artifacts_modified": false
+    }
+}

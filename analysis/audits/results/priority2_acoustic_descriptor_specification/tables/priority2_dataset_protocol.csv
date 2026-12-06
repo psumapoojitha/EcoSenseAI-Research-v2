@@ -1,0 +1,10 @@
+item,value
+Total recordings,1495
+Training recordings,988
+Validation recordings,247
+Test recordings,260
+Number of classes,13
+Audio sample rate,16000 Hz
+Audio duration,5.0 s
+Waveform samples,80000
+Acoustic dimensions,52

@@ -1,0 +1,144 @@
+{
+    "step": 52,
+    "experiment": "Methodology and Experimental Protocol Consolidation",
+    "purpose": "Produce paper-ready methodology and structured experimental protocol from frozen EcoSense-AI v2 experiment artifacts.",
+    "operation_policy": {
+        "training_performed": false,
+        "new_inference_performed": false,
+        "parameter_fitting_performed": false,
+        "hyperparameter_tuning_performed": false,
+        "model_selection_performed": false,
+        "test_evaluation_recomputed": false,
+        "existing_artifacts_modified": false
+    },
+    "dataset": {
+        "sources": [
+            "FSC22",
+            "ESC-50"
+        ],
+        "excluded": [
+            "UrbanSound8K"
+        ],
+        "total_recordings": 1495,
+        "train_recordings": 988,
+        "validation_recordings": 247,
+        "test_recordings": 260,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ],
+        "number_of_classes": 13
+    },
+    "representations": {
+        "yamnet_dimension": 1024,
+        "ast_dimension": 768,
+        "acoustic_dimension": 52,
+        "fusion_dimension": 1792,
+        "temporal_length": 10,
+        "ast_checkpoint": "MIT/ast-finetuned-audioset-10-10-0.4593",
+        "ast_pooling": "mean_pool_last_hidden_state"
+    },
+    "final_model": {
+        "selected_step": 45,
+        "name": "ATAF-NET v2 final selected",
+        "parameters": 879758,
+        "validation_accuracy": 0.959514,
+        "validation_macro_f1": 0.959157,
+        "test_accuracy": 0.938462,
+        "test_macro_f1": 0.938291
+    },
+    "baselines": {
+        "yamnet": {
+            "step": 23,
+            "test_accuracy": 0.884615,
+            "test_macro_f1": 0.885075
+        },
+        "ast": {
+            "step": 27,
+            "test_accuracy": 0.953846,
+            "test_macro_f1": 0.953862
+        },
+        "static_fusion": {
+            "step": 29,
+            "test_accuracy": 0.946154,
+            "test_macro_f1": 0.946051
+        },
+        "ataf_v1": {
+            "step": 37,
+            "test_accuracy": 0.938462,
+            "test_macro_f1": 0.938406
+        }
+    },
+    "training": {
+        "seed": 42,
+        "batch_size": 16,
+        "max_epochs": 50,
+        "optimizer": "AdamW",
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "loss": "cross_entropy",
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 3,
+        "gradient_clip": 5,
+        "early_stopping_patience": 10
+    },
+    "statistics": {
+        "bootstrap_replicates": 10000,
+        "alpha": 0.05,
+        "mcnemar_exact_p": 1.0,
+        "paired_accuracy_ci": [
+            -0.011538,
+            0.011538
+        ],
+        "paired_accuracy_p": 1.0,
+        "paired_macro_f1_ci": [
+            -0.011273,
+            0.01111
+        ],
+        "paired_macro_f1_p": 0.818218178182,
+        "final_accuracy_ci": [
+            0.907692,
+            0.965385
+        ],
+        "final_macro_f1_ci": [
+            0.905285,
+            0.964356
+        ],
+        "chance_accuracy": 0.07692307692307693,
+        "exact_binomial_p": 5.73325966934e-248
+    },
+    "outputs": {
+        "dataset_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\tables\\step52_dataset_protocol.csv",
+        "class_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\tables\\step52_class_protocol.csv",
+        "representation_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\tables\\step52_representation_protocol.csv",
+        "model_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\tables\\step52_model_protocol.csv",
+        "training_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\tables\\step52_training_protocol.csv",
+        "evaluation_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\tables\\step52_evaluation_protocol.csv",
+        "leakage_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\tables\\step52_leakage_control_protocol.csv",
+        "statistical_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\tables\\step52_statistical_protocol.csv",
+        "full_methodology": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\methodology\\step52_methodology_full.txt",
+        "manuscript_methodology": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\methodology\\step52_methodology_manuscript_ready.txt",
+        "experimental_protocol": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\methodology\\step52_experimental_protocol.txt",
+        "report": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\reports\\step52_methodology_experimental_protocol_report.txt",
+        "config": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\config\\step52_methodology_experimental_protocol_config.json",
+        "log": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step52_methodology_experimental_protocol\\logs\\step52_methodology_experimental_protocol_log.txt"
+    },
+    "runtime": {
+        "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.26200-SP0",
+        "numpy": "1.26.3",
+        "pandas": "2.3.3"
+    }
+}

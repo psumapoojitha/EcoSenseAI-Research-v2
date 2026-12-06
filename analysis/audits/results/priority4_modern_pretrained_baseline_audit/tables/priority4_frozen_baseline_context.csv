@@ -1,0 +1,6 @@
+model,test_accuracy,test_macro_f1,status
+YAMNet,0.884615,0.885075,frozen baseline
+AST,0.953846,0.953862,frozen strongest baseline
+YAMNet + AST static fusion,0.946154,0.946051,frozen fusion baseline
+ATAF-NET v1,0.938462,0.938406,frozen model
+ATAF-NET Final (No Temporal Interaction),0.938462,0.938291,frozen final model

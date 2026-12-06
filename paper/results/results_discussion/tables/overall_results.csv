@@ -1,0 +1,7 @@
+model,step,validation_accuracy,validation_macro_f1,test_accuracy,test_macro_f1,test_accuracy_percent,test_macro_f1_percent,role
+YAMNet baseline,23,,,0.884615,0.885075,88.4615,88.5075,Single pretrained baseline
+AST baseline,27,,,0.953846,0.953862,95.38459999999999,95.3862,Strongest frozen baseline
+YAMNet + AST static fusion,29,,0.967652,0.946154,0.946051,94.61540000000001,94.6051,Static multimodal fusion
+ATAF-NET v1,37,,0.959003,0.938462,0.938406,93.8462,93.8406,Initial acoustic-guided temporal fusion
+ATAF-NET v2 temporal interaction,43,0.955466,0.955532,,,,,Validation-only temporal interaction experiment
+ATAF-NET v2 final selected,45,0.959514,0.959157,0.938462,0.938291,93.8462,93.8291,Final selected model

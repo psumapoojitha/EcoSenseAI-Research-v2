@@ -1,0 +1,72 @@
+
+STEP 40 — AST vs ATAF-NET DIAGNOSTIC ANALYSIS
+
+This analysis used existing Step 27 AST and Step 38 ATAF-NET artifacts only.
+
+OVERALL TEST PERFORMANCE
+------------------------
+AST accuracy: 95.3846%
+ATAF-NET accuracy: 93.8462%
+Accuracy difference (ATAF-NET - AST):
+-1.5385 percentage points
+
+AST macro F1: 95.3862%
+ATAF-NET macro F1: 93.8406%
+Macro F1 difference:
+-1.5456 percentage points
+
+CLASS-WISE COMPARISON
+---------------------
+AST better classes: 4
+ATAF-NET better classes: 1
+Equal classes: 8
+
+ATAF-NET ERROR PROFILE
+----------------------
+Correct predictions: 244
+Incorrect predictions: 16
+Total test recordings: 260
+
+MAIN CLASS-WISE WEAKNESS
+------------------------
+Class: thunderstorm
+Difference relative to AST: -10.00 percentage points
+
+LARGEST ATAF-NET CONFUSION
+--------------------------
+True class: footsteps
+Predicted class: fireworks
+Count: 3
+
+CLASSES WHERE ATAF-NET IS WEAKER
+---------------------------------
+- thunderstorm: AST=100.00%, ATAF-NET=90.00%, gap=-10.00 pp
+- chirping_birds: AST=100.00%, ATAF-NET=95.00%, gap=-5.00 pp
+- clapping: AST=100.00%, ATAF-NET=95.00%, gap=-5.00 pp
+- footsteps: AST=85.00%, ATAF-NET=80.00%, gap=-5.00 pp
+
+CLASSES WHERE ATAF-NET IS BETTER
+---------------------------------
+- frog: AST=85.00%, ATAF-NET=90.00%, gap=+5.00 pp
+
+IMPORTANT LIMITATION
+--------------------
+Step 27 AST artifacts do not provide AST per-recording predictions
+in the supplied artifact set.
+
+Therefore Step 40 does not perform paired record-by-record
+AST-vs-ATAF-NET error comparison.
+
+The comparison is based on:
+1. Overall test metrics
+2. Class-wise performance
+3. Confusion matrices
+4. ATAF-NET per-recording predictions
+5. ATAF-NET confidence/error analysis
+6. ATAF-NET temporal attention
+7. ATAF-NET acoustic gates
+
+No training was performed.
+No model parameters were modified.
+No model selection was performed.
+No test labels were used to modify model parameters.

@@ -1,0 +1,14 @@
+requirement,frozen_requirement,status
+Dataset,FSC22 + ESC-50 only,required
+Common classes,13-class protocol,required
+Total recordings,1495,required
+Training split,988,required
+Validation split,247,required
+Test split,260,required
+Test isolation,No test use during training/model selection,required
+Learned preprocessing,Fit on training split only,required
+Classifier fitting,Training split only,required
+Model selection,Validation split only,required
+Final evaluation,Single held-out test evaluation,required
+Per-recording predictions,Required for paired statistical comparison,required
+UrbanSound8K,Not used,required

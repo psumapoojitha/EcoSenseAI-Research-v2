@@ -1,0 +1,10 @@
+metric_or_rule,definition,purpose
+Primary performance metric,Macro-F1,Class-balanced comparison across 13 classes
+Accuracy,Correct predictions / total predictions,Overall classification performance
+Balanced accuracy,Mean class-wise recall,Class-balanced performance diagnostic
+Macro precision,Arithmetic mean of per-class precision,Class-balanced precision diagnostic
+Macro recall,Arithmetic mean of per-class recall,Class-balanced recall diagnostic
+Weighted F1,Support-weighted mean F1,Supplementary overall metric
+Confusion matrix,13 x 13 true-vs-predicted matrix,Class-wise error diagnosis
+Class-wise analysis,Precision / recall / F1 by class,Difficulty and error concentration analysis
+Final test evaluation,260 recordings evaluated once after decisions were frozen,Held-out generalization estimate

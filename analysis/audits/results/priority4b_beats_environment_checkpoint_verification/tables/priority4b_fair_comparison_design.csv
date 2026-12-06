@@ -1,0 +1,10 @@
+stage,requirement
+dataset,same frozen FSC22 + ESC-50 1495-recording dataset
+classes,same 13 common classes
+split,same 988/247/260 split
+preprocessing,training-only learned preprocessing
+representation,fixed BEATs checkpoint and fixed feature extraction rule
+classifier,training split only
+model_selection,validation split only
+test,single final held-out evaluation
+statistics,save per-recording test predictions for paired comparison

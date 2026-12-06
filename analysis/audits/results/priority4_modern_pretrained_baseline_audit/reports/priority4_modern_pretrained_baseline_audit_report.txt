@@ -1,0 +1,44 @@
+PRIORITY 4A — MODERN PRETRAINED BASELINE FEASIBILITY & PROTOCOL AUDIT
+================================================================================
+
+Purpose:
+This audit evaluates whether modern pretrained audio representations can be incorporated into the frozen EcoSense-AI v2 experimental protocol.
+
+The audit does not train models, perform new test inference, change the frozen split, tune hyperparameters, or select a new final model.
+
+Frozen dataset protocol:
+FSC22 + ESC-50 only.
+UrbanSound8K is excluded.
+13 common classes.
+1495 total recordings.
+988 training / 247 validation / 260 test.
+Test data remain isolated from training and model selection.
+
+Frozen Step 27 AST baseline:
+Checkpoint: MIT/ast-finetuned-audioset-10-10-0.4593
+Feature dimensionality: 768
+Test accuracy: 0.953846
+Test macro-F1: 0.953862
+
+Modern pretrained candidates:
+- BEATs: modern pretrained representation baseline; priority=primary candidate
+- HTS-AT: modern pretrained audio representation baseline; priority=secondary candidate
+- PaSST: modern pretrained transformer baseline; priority=optional candidate
+- CLAP: complementary audio-text pretrained baseline; priority=complementary candidate
+
+Fair-comparison requirements:
+- Same 1495 recordings.
+- Same 13-class protocol.
+- Same 988/247/260 split.
+- Learned preprocessing fit on training data only.
+- Classifier fitted on training data only.
+- Model selection based on validation data only.
+- One final held-out test evaluation.
+- Per-recording predictions required for paired statistical comparison.
+
+Important publication rule:
+Published benchmark numbers from other datasets or different protocols must not be treated as directly comparable test results. A modern pretrained baseline should only enter the main quantitative comparison after being evaluated under the same frozen protocol.
+
+Priority 4A status:
+COMPLETE — feasibility and protocol audit only.
+No new training or held-out test evaluation was performed.

@@ -1,0 +1,5 @@
+step,model,development_metric,validation_accuracy,validation_macro_f1,test_used_for_decision,decision_role
+37,ATAF-NET v1,Validation accuracy,0.959003,0.959003,False,Initial temporal ATAF-NET formulation
+43,ATAF-NET v2 temporal interaction,Validation Macro-F1,0.955466,0.955532,False,Temporal interaction experiment
+45,ATAF-NET v2 final selected,Validation Macro-F1,0.959514,0.959157,False,Final architecture selected before held-out test
+46,ATAF-NET v2 final selected,Held-out test,0.959514,0.959157,False,Final held-out test evaluation

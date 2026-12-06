@@ -1,0 +1,267 @@
+
+==============================================================================
+EcoSense-AI v2 - STEP 50
+==============================================================================
+FINAL CONSOLIDATED COMPARISON
+
+This step consolidates frozen experimental results.
+No training, tuning, parameter fitting, or new inference is performed.
+
+==============================================================================
+PROJECT DIRECTORY VERIFICATION
+==============================================================================
+PASS: Project root exists.
+PASS: Analysis root exists.
+
+==============================================================================
+SOURCE DIRECTORY VERIFICATION
+==============================================================================
+WARNING: Step 23 directory was not found:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step23_yamnet_baseline
+WARNING: Step 25 directory was not found:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step25_baseline_comparison
+PASS: Step 27 directory exists.
+PASS: Step 29 directory exists.
+PASS: Step 37 directory exists.
+PASS: Step 38 directory exists.
+PASS: Step 43 directory exists.
+PASS: Step 45 directory exists.
+PASS: Step 46 directory exists.
+PASS: Step 47 directory exists.
+PASS: Step 48 directory exists.
+PASS: Step 49 directory exists.
+
+==============================================================================
+FROZEN SOURCE ARTIFACT VERIFICATION
+==============================================================================
+PASS: Step 46 test summary: step46_ataf_net_test_summary.csv
+PASS: Step 46 test configuration: step46_ataf_net_test_config.json
+PASS: Step 46 frozen test predictions: step46_ataf_net_test_predictions.csv
+PASS: Step 47 statistical-significance report: step47_statistical_significance_report.txt
+PASS: Step 48 robustness/error report: step48_robustness_error_analysis_report.txt
+PASS: Step 49 efficiency/resource report: step49_efficiency_resource_analysis_report.txt
+PASS: Step 49 resource summary: step49_resource_summary.csv
+PASS: Step 49 ATAF-NET version comparison: step49_ataf_net_version_efficiency_comparison.csv
+PASS: Step 49 parameter summary: step49_parameter_summary.csv
+
+==============================================================================
+STEP 46 FINAL TEST RESULT VERIFICATION
+==============================================================================
+PASS: Step 46 prediction schema verified.
+PASS: Step 46 contains exactly 260 unique test recordings.
+PASS: Step 46 prediction row count verified.
+PASS: Step 46 contains only test split predictions.
+
+==============================================================================
+STEP 46 METRIC VERIFICATION
+==============================================================================
+PASS: Step 46 frozen test accuracy representation found.
+
+==============================================================================
+STEP 46 EVALUATION PROTOCOL VERIFICATION
+==============================================================================
+WARNING: Step 46 protocol keys were not located recursively.
+
+==============================================================================
+FIXED DATASET / SPLIT VERIFICATION
+==============================================================================
+PASS: Fixed dataset protocol recorded.
+PASS: UrbanSound8K excluded.
+PASS: Fixed train/validation/test split recorded.
+PASS: Test-set isolation protocol recorded.
+
+==============================================================================
+CONSOLIDATED MODEL PERFORMANCE
+==============================================================================
+PASS: Frozen model performance table generated.
+
+==============================================================================
+HELD-OUT TEST PERFORMANCE RANKING
+==============================================================================
+PASS: Highest frozen held-out test Macro-F1: AST baseline (0.953862)
+
+==============================================================================
+FINAL SELECTED ATAF-NET VERIFICATION
+==============================================================================
+PASS: Final parameter count = 879,758.
+PASS: Final validation Macro-F1 = 0.959157.
+PASS: Final held-out test accuracy = 0.938462.
+PASS: Final held-out test Macro-F1 = 0.938291.
+
+==============================================================================
+ATAF-NET VERSION COMPARISON
+==============================================================================
+PASS: ATAF-NET version comparison generated.
+
+==============================================================================
+TEMPORAL INTERACTION ANALYSIS
+==============================================================================
+PASS: Temporal-interaction analysis generated.
+
+==============================================================================
+RESOURCE AND EFFICIENCY SUMMARY
+==============================================================================
+PASS: Step 49 resource summary imported.
+
+==============================================================================
+FINAL RESOURCE VERIFICATION
+==============================================================================
+PASS: Step 49 final parameter count agrees with Step 45.
+
+==============================================================================
+STATISTICAL SIGNIFICANCE SUMMARY
+==============================================================================
+Relevant Step 47 statistical-significance lines:
+  McNemar exact test:
+  McNemar p-value: 1
+  McNemar significant at alpha=0.05: False
+  Paired bootstrap:
+  Accuracy delta 95% CI: [-0.011538, 0.011538]
+  Accuracy bootstrap p-value: 1
+  Macro-F1 delta 95% CI: [-0.011273, 0.011110]
+  Macro-F1 bootstrap p-value: 0.818218178182
+  Final ATAF-NET confidence intervals:
+  Accuracy 95% CI: [0.907692, 0.965385]
+  Macro-F1 95% CI: [0.905285, 0.964356]
+  P-value: 5.73325966934e-248
+PASS: Step 47 statistical-significance report inspected.
+                                      comparison  same_test_recordings  both_correct  v1_correct_final_wrong  v1_wrong_final_correct  both_wrong  mcnemar_discordant_pairs  mcnemar_exact_p_value  bootstrap_accuracy_delta_mean  bootstrap_accuracy_ci_lower  bootstrap_accuracy_ci_upper  bootstrap_accuracy_p_value  bootstrap_macro_f1_delta_mean  bootstrap_macro_f1_ci_lower  bootstrap_macro_f1_ci_upper  bootstrap_macro_f1_p_value
+ATAF-NET v1 Step 38 vs ATAF-NET v2 final Step 46                   260           243                       1                       1          15                         2                    1.0                            0.0                    -0.011538                     0.011538                         1.0                      -0.000115                    -0.011273                      0.01111                    0.818218
+PASS: Frozen Step 47 statistical summary recorded.
+
+==============================================================================
+ROBUSTNESS / ERROR ANALYSIS SUMMARY
+==============================================================================
+WARNING: Some expected Step 48 keywords were not found. The full Step 48 report remains preserved.
+PASS: Frozen Step 48 robustness highlights recorded.
+
+==============================================================================
+FINAL MODEL VS AST BASELINE
+==============================================================================
+PASS: Final ATAF-NET vs AST descriptive comparison generated.
+
+==============================================================================
+STATIC FUSION VS AST BASELINE
+==============================================================================
+PASS: Static-fusion vs AST comparison generated.
+
+==============================================================================
+PUBLICATION-READY MASTER TABLE
+==============================================================================
+PASS: Publication-ready master comparison generated.
+
+==============================================================================
+FINAL SCIENTIFIC SUMMARY
+==============================================================================
+{
+    "dataset": {
+        "source_datasets": [
+            "FSC22",
+            "ESC-50"
+        ],
+        "urban_sound8k_used": false,
+        "recordings": 1495,
+        "classes": 13
+    },
+    "split": {
+        "train": 988,
+        "validation": 247,
+        "test": 260
+    },
+    "best_frozen_test_model_by_macro_f1": "AST baseline",
+    "best_frozen_test_macro_f1": 0.953862,
+    "best_frozen_test_accuracy": 0.953846,
+    "final_selected_model": "ATAF-NET v2 final selected",
+    "final_selected_parameters": 879758,
+    "final_validation_accuracy": 0.959514,
+    "final_validation_macro_f1": 0.959157,
+    "final_test_accuracy": 0.938462,
+    "final_test_macro_f1": 0.938291,
+    "final_test_evaluation_step": 46,
+    "architecture_selection_frozen_before_final_test": true,
+    "final_test_used_only_for_held_out_evaluation": true,
+    "new_training_in_step50": false,
+    "new_inference_in_step50": false
+}
+PASS: Final scientific summary generated.
+
+==============================================================================
+SAVING STEP 50 TABLES
+==============================================================================
+PASS: Saved: step50_consolidated_model_performance.csv
+PASS: Saved: step50_heldout_test_performance_ranking.csv
+PASS: Saved: step50_publication_ready_master_comparison.csv
+PASS: Saved: step50_ataf_net_version_comparison.csv
+PASS: Saved: step50_temporal_interaction_analysis.csv
+PASS: Saved: step50_dataset_protocol_summary.csv
+PASS: Saved: step50_statistical_significance_summary.csv
+PASS: Saved: step50_robustness_summary.csv
+PASS: Saved: step50_final_vs_ast_comparison.csv
+PASS: Saved: step50_static_fusion_vs_ast_comparison.csv
+PASS: Saved: step50_resource_summary.csv
+
+==============================================================================
+SOURCE ARTIFACT HASHING
+==============================================================================
+PASS: Source artifact hashes saved.
+
+==============================================================================
+STEP 50 CONFIGURATION
+==============================================================================
+PASS: Step 50 configuration saved:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step50_final_consolidated_comparison\config\step50_final_consolidated_comparison_config.json
+
+==============================================================================
+STEP 50 REPORT
+==============================================================================
+PASS: Step 50 report saved:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step50_final_consolidated_comparison\reports\step50_final_consolidated_comparison_report.txt
+
+==============================================================================
+FINAL STEP 50 OUTPUT VERIFICATION
+==============================================================================
+PASS: Output verified: step50_consolidated_model_performance.csv
+PASS: Output verified: step50_heldout_test_performance_ranking.csv
+PASS: Output verified: step50_publication_ready_master_comparison.csv
+PASS: Output verified: step50_ataf_net_version_comparison.csv
+PASS: Output verified: step50_temporal_interaction_analysis.csv
+PASS: Output verified: step50_dataset_protocol_summary.csv
+PASS: Output verified: step50_statistical_significance_summary.csv
+PASS: Output verified: step50_robustness_summary.csv
+PASS: Output verified: step50_final_vs_ast_comparison.csv
+PASS: Output verified: step50_static_fusion_vs_ast_comparison.csv
+PASS: Output verified: step50_resource_summary.csv
+PASS: Output verified: step50_final_consolidated_comparison_config.json
+PASS: Output verified: step50_final_consolidated_comparison_report.txt
+PASS: Output verified: step50_source_artifact_hashes.csv
+PASS: Step 50 log saved:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step50_final_consolidated_comparison\logs\step50_final_consolidated_comparison_log.txt
+
+==============================================================================
+STEP 50 FINAL RESULT
+==============================================================================
+FINAL CONSOLIDATED COMPARISON COMPLETE
+
+Final selected model: ATAF-NET v2 final selected
+Final parameters: 879,758
+Final validation accuracy: 0.959514
+Final validation Macro-F1: 0.959157
+Final test accuracy: 0.938462
+Final test Macro-F1: 0.938291
+
+Best frozen held-out test model by Macro-F1: AST baseline
+Best frozen held-out test Macro-F1: 0.953862
+
+PASS: No training performed.
+PASS: No new inference performed.
+PASS: No parameter fitting performed.
+PASS: No hyperparameter tuning performed.
+PASS: Step 46 remains the final held-out test evaluation.
+PASS: Existing frozen experimental results consolidated.
+
+Step 50 output directory:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step50_final_consolidated_comparison
+
+==============================================================================
+STEP 50 COMPLETE
+==============================================================================

@@ -1,0 +1,53 @@
+feature_index,feature_name,feature_group,descriptor,aggregation,sample_rate_hz,duration_seconds,n_fft,hop_length,win_length
+0,mfcc_1_mean,MFCC,MFCC coefficient 1,mean,16000,5.0,1024,160,400
+1,mfcc_2_mean,MFCC,MFCC coefficient 2,mean,16000,5.0,1024,160,400
+2,mfcc_3_mean,MFCC,MFCC coefficient 3,mean,16000,5.0,1024,160,400
+3,mfcc_4_mean,MFCC,MFCC coefficient 4,mean,16000,5.0,1024,160,400
+4,mfcc_5_mean,MFCC,MFCC coefficient 5,mean,16000,5.0,1024,160,400
+5,mfcc_6_mean,MFCC,MFCC coefficient 6,mean,16000,5.0,1024,160,400
+6,mfcc_7_mean,MFCC,MFCC coefficient 7,mean,16000,5.0,1024,160,400
+7,mfcc_8_mean,MFCC,MFCC coefficient 8,mean,16000,5.0,1024,160,400
+8,mfcc_9_mean,MFCC,MFCC coefficient 9,mean,16000,5.0,1024,160,400
+9,mfcc_10_mean,MFCC,MFCC coefficient 10,mean,16000,5.0,1024,160,400
+10,mfcc_11_mean,MFCC,MFCC coefficient 11,mean,16000,5.0,1024,160,400
+11,mfcc_12_mean,MFCC,MFCC coefficient 12,mean,16000,5.0,1024,160,400
+12,mfcc_13_mean,MFCC,MFCC coefficient 13,mean,16000,5.0,1024,160,400
+13,mfcc_1_std,MFCC,MFCC coefficient 1,std,16000,5.0,1024,160,400
+14,mfcc_2_std,MFCC,MFCC coefficient 2,std,16000,5.0,1024,160,400
+15,mfcc_3_std,MFCC,MFCC coefficient 3,std,16000,5.0,1024,160,400
+16,mfcc_4_std,MFCC,MFCC coefficient 4,std,16000,5.0,1024,160,400
+17,mfcc_5_std,MFCC,MFCC coefficient 5,std,16000,5.0,1024,160,400
+18,mfcc_6_std,MFCC,MFCC coefficient 6,std,16000,5.0,1024,160,400
+19,mfcc_7_std,MFCC,MFCC coefficient 7,std,16000,5.0,1024,160,400
+20,mfcc_8_std,MFCC,MFCC coefficient 8,std,16000,5.0,1024,160,400
+21,mfcc_9_std,MFCC,MFCC coefficient 9,std,16000,5.0,1024,160,400
+22,mfcc_10_std,MFCC,MFCC coefficient 10,std,16000,5.0,1024,160,400
+23,mfcc_11_std,MFCC,MFCC coefficient 11,std,16000,5.0,1024,160,400
+24,mfcc_12_std,MFCC,MFCC coefficient 12,std,16000,5.0,1024,160,400
+25,mfcc_13_std,MFCC,MFCC coefficient 13,std,16000,5.0,1024,160,400
+26,spectral_centroid_mean,Spectral descriptors,Spectral centroid,mean,16000,5.0,1024,160,400
+27,spectral_centroid_std,Spectral descriptors,Spectral centroid,std,16000,5.0,1024,160,400
+28,spectral_bandwidth_mean,Spectral descriptors,Spectral bandwidth,mean,16000,5.0,1024,160,400
+29,spectral_bandwidth_std,Spectral descriptors,Spectral bandwidth,std,16000,5.0,1024,160,400
+30,spectral_rolloff_mean,Spectral descriptors,Spectral rolloff,mean,16000,5.0,1024,160,400
+31,spectral_rolloff_std,Spectral descriptors,Spectral rolloff,std,16000,5.0,1024,160,400
+32,zero_crossing_rate_mean,Spectral descriptors,Zero-crossing rate,mean,16000,5.0,1024,160,400
+33,zero_crossing_rate_std,Spectral descriptors,Zero-crossing rate,std,16000,5.0,1024,160,400
+34,rms_mean,Spectral descriptors,RMS energy,mean,16000,5.0,1024,160,400
+35,rms_std,Spectral descriptors,RMS energy,std,16000,5.0,1024,160,400
+36,spectral_flatness_mean,Spectral descriptors,Spectral flatness,mean,16000,5.0,1024,160,400
+37,spectral_flatness_std,Spectral descriptors,Spectral flatness,std,16000,5.0,1024,160,400
+38,spectral_contrast_1_mean,Spectral contrast,Contrast band 1,mean,16000,5.0,1024,160,400
+39,spectral_contrast_2_mean,Spectral contrast,Contrast band 2,mean,16000,5.0,1024,160,400
+40,spectral_contrast_3_mean,Spectral contrast,Contrast band 3,mean,16000,5.0,1024,160,400
+41,spectral_contrast_4_mean,Spectral contrast,Contrast band 4,mean,16000,5.0,1024,160,400
+42,spectral_contrast_5_mean,Spectral contrast,Contrast band 5,mean,16000,5.0,1024,160,400
+43,spectral_contrast_6_mean,Spectral contrast,Contrast band 6,mean,16000,5.0,1024,160,400
+44,spectral_contrast_7_mean,Spectral contrast,Contrast band 7,mean,16000,5.0,1024,160,400
+45,spectral_contrast_1_std,Spectral contrast,Contrast band 1,std,16000,5.0,1024,160,400
+46,spectral_contrast_2_std,Spectral contrast,Contrast band 2,std,16000,5.0,1024,160,400
+47,spectral_contrast_3_std,Spectral contrast,Contrast band 3,std,16000,5.0,1024,160,400
+48,spectral_contrast_4_std,Spectral contrast,Contrast band 4,std,16000,5.0,1024,160,400
+49,spectral_contrast_5_std,Spectral contrast,Contrast band 5,std,16000,5.0,1024,160,400
+50,spectral_contrast_6_std,Spectral contrast,Contrast band 6,std,16000,5.0,1024,160,400
+51,spectral_contrast_7_std,Spectral contrast,Contrast band 7,std,16000,5.0,1024,160,400

@@ -1,0 +1,2 @@
+comparison,step43_validation_macro_f1,step45_validation_macro_f1,validation_macro_f1_delta_step43_minus_step45,step43_validation_accuracy,step45_validation_accuracy,validation_accuracy_delta_step43_minus_step45,step43_parameters,step45_parameters,parameter_difference_step43_minus_step45,parameter_difference_percent_vs_final
+Step 43 temporal-interaction model vs Step 45 final model,0.955532,0.959157,-0.0036249999999999893,0.955466,0.959514,-0.0040479999999999405,946830.0,879758.0,67072.0,7.623914758376736

@@ -1,0 +1,14 @@
+class,correct,total,ataf_net_accuracy
+chainsaw,20,20,1.0
+chirping_birds,19,20,0.95
+clapping,19,20,0.95
+fireworks,19,20,0.95
+footsteps,16,20,0.8
+frog,18,20,0.9
+hand_saw,20,20,1.0
+helicopter,20,20,1.0
+insects,18,20,0.9
+rain,19,20,0.95
+thunderstorm,18,20,0.9
+water_drops,20,20,1.0
+wind,18,20,0.9

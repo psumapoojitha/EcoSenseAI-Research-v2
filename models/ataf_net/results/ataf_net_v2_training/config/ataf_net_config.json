@@ -1,0 +1,79 @@
+{
+    "project": "EcoSense-AI v2",
+    "step": 43,
+    "experiment": "ATAF-NET Acoustic-Guided Temporal Adaptive Fusion Network",
+    "seed": 42,
+    "dataset": {
+        "total": 1495,
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ]
+    },
+    "input_dimensions": {
+        "yamnet": 1024,
+        "ast": 768,
+        "acoustic": 52,
+        "fusion": 1792
+    },
+    "temporal": {
+        "target_length": 10,
+        "yamnet": "YAMNet frame sequence",
+        "ast": "AST token sequence",
+        "alignment": "adaptive average pooling"
+    },
+    "architecture": {
+        "acoustic_projection": "52->128",
+        "yamnet_gate": "acoustic-conditioned sigmoid gate",
+        "ast_gate": "acoustic-conditioned sigmoid gate",
+        "temporal_fusion": "weighted YAMNet + weighted AST",
+        "temporal_interaction": "LayerNorm + depthwise Conv1D(k=3) + pointwise Conv1D + residual",
+        "temporal_attention": "acoustic-guided temporal attention",
+        "temporal_pooling": "attention-weighted temporal pooling",
+        "classifier": "256 -> 128 -> 13"
+    },
+    "training": {
+        "batch_size": 16,
+        "epochs": 50,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "optimizer": "AdamW",
+        "loss": "CrossEntropyLoss",
+        "scheduler": "ReduceLROnPlateau",
+        "early_stopping_patience": 10
+    },
+    "model_selection": {
+        "metric": "validation_accuracy",
+        "tie_breaker": "validation_accuracy_then_validation_loss",
+        "test_used": false
+    },
+    "leakage_control": {
+        "train_used_for_fitting": 988,
+        "validation_used_for_fitting": 0,
+        "test_used_for_fitting": 0,
+        "validation_used_for_selection": true,
+        "test_used_for_selection": false,
+        "test_evaluation": false
+    },
+    "artifacts": {
+        "temporal_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step43_ataf_net_v2_temporal_interaction\\results\\step43_ataf_temporal_feature_manifest.csv",
+        "best_model": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step43_ataf_net_v2_temporal_interaction\\models\\step43_best_ataf_net_model.pt",
+        "last_model": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step43_ataf_net_v2_temporal_interaction\\models\\step43_last_ataf_net_model.pt",
+        "training_history": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step43_ataf_net_v2_temporal_interaction\\results\\step43_ataf_training_history.csv",
+        "training_summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step43_ataf_net_v2_temporal_interaction\\results\\step43_ataf_training_summary.csv"
+    }
+}

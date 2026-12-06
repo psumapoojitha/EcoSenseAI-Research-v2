@@ -1,0 +1,70 @@
+{
+  "analysis_name": "Priority 3A - Exact Source Identity Resolution",
+  "generated_at": "2026-09-25T13:29:50.486581",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "step22_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step22_yamnet_embeddings\\yamnet_embedding_manifest.csv",
+  "fsc22_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\FSC22",
+  "esc50_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\ESC50",
+  "frozen_protocol": {
+    "total": 1495,
+    "train": 988,
+    "validation": 247,
+    "test": 260,
+    "classes": 13,
+    "class_names": [
+      "chainsaw",
+      "chirping_birds",
+      "clapping",
+      "fireworks",
+      "footsteps",
+      "frog",
+      "hand_saw",
+      "helicopter",
+      "insects",
+      "rain",
+      "thunderstorm",
+      "water_drops",
+      "wind"
+    ]
+  },
+  "step22_identity_columns": {
+    "recording_id": "required",
+    "unified_class": "required",
+    "split": "required",
+    "source_filename": "optional"
+  },
+  "cache_identity": {
+    "algorithm": "SHA-1",
+    "input": "str(Path(audio_path).resolve()).encode('utf-8')",
+    "identifier_length": 40
+  },
+  "resolution_summary": {
+    "total": 1495,
+    "resolved": 1495,
+    "unresolved": 0,
+    "ambiguous": 0,
+    "overall_status": "complete"
+  },
+  "sha256_content_audit": {
+    "fsc22_audio_files_hashed": 2025,
+    "esc50_audio_files_hashed": 2000,
+    "all_duplicate_sha256_groups": 1,
+    "cross_dataset_identical_sha256_groups": 0
+  },
+  "cross_dataset_filename_collision_count": 0,
+  "step27_identity_check": {
+    "step27_manifest_found": false,
+    "step27_rows": null,
+    "step27_identity_matches_step22": null,
+    "step27_error": ""
+  },
+  "rules": [
+    "No dataset membership guessing.",
+    "No split modification.",
+    "No feature extraction.",
+    "No model training.",
+    "No scaler fitting.",
+    "No model selection.",
+    "No test-set model decisions."
+  ]
+}

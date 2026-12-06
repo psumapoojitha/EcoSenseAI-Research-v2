@@ -1,0 +1,61 @@
+{
+    "project": "EcoSense-AI v2",
+    "step": 46,
+    "experiment": "Final held-out test evaluation of selected ATAF-NET no-temporal-interaction model",
+    "selected_model_source": "Step 45 best validation Macro-F1 checkpoint",
+    "dataset": {
+        "total": 1495,
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ]
+    },
+    "inputs": {
+        "yamnet_dimension": 1024,
+        "ast_dimension": 768,
+        "acoustic_dimension": 52,
+        "temporal_length": 10
+    },
+    "architecture": {
+        "model": "ATAFNetV2NoTemporalInteraction",
+        "temporal_interaction": "removed",
+        "yamnet_gate": "acoustic-conditioned sigmoid gate",
+        "ast_gate": "acoustic-conditioned sigmoid gate",
+        "temporal_attention": "acoustic-guided temporal attention",
+        "classifier": "256 -> 128 -> 13"
+    },
+    "checkpoint": {
+        "path": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step45_ataf_net_v2_ablation_no_temporal_interaction\\models\\step45_best_ataf_net_model.pt",
+        "strict_load": true,
+        "epoch": 31
+    },
+    "test_policy": {
+        "test_used_for_training": false,
+        "test_used_for_model_selection": false,
+        "test_used_for_final_evaluation": true,
+        "test_evaluation_count": 260
+    },
+    "artifacts": {
+        "test_temporal_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_test_temporal_feature_manifest.csv",
+        "predictions": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_test_predictions.csv",
+        "errors": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_test_errors.csv",
+        "classification_report": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_classification_report.csv",
+        "classwise": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_test_classwise_performance.csv",
+        "confusion_matrix": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_confusion_matrix.csv",
+        "summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step46_ataf_net_v2_ablation_no_temporal_interaction\\results\\step46_ataf_net_test_summary.csv"
+    }
+}

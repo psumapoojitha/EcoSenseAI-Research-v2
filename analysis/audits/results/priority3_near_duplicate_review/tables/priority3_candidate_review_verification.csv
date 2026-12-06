@@ -1,0 +1,14 @@
+check_name,status,details
+project_root_exists,PASS,C:\Users\sumap\Desktop\EcoSense-AI_Research
+step22_manifest_rows,PASS,rows=1495
+step22_unique_recording_ids,PASS,unique_ids=1495
+frozen_split_train,PASS,count=988
+frozen_split_validation,PASS,count=247
+frozen_split_test,PASS,count=260
+priority3a_dataset_fsc22,PASS,count=975
+priority3a_dataset_esc50,PASS,count=520
+cross_dataset_candidate_count,PASS,count=6
+cross_split_candidate_count,PASS,count=32
+total_candidate_count,PASS,count=38
+candidate_pair_uniqueness,PASS,candidate pair keys are unique
+automatically_confirmed_duplicate_count,PASS,"confirmed=0; confirmation requires exact recording/source identity, not representation similarity"

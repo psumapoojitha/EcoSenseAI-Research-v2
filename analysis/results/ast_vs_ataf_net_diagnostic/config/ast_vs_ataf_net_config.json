@@ -1,0 +1,50 @@
+{
+  "step": 40,
+  "description": "AST vs ATAF-NET diagnostic analysis",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "step27_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline",
+  "step38_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test",
+  "step40_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step40_ast_vs_ataf_net_diagnostic",
+  "test_samples": 260,
+  "classes": [
+    "chainsaw",
+    "chirping_birds",
+    "clapping",
+    "fireworks",
+    "footsteps",
+    "frog",
+    "hand_saw",
+    "helicopter",
+    "insects",
+    "rain",
+    "thunderstorm",
+    "water_drops",
+    "wind"
+  ],
+  "training_performed": false,
+  "model_modified": false,
+  "model_selection_performed": false,
+  "test_labels_used_for_model_update": false,
+  "paired_ast_record_level_comparison": false,
+  "ast_artifacts": {
+    "step27_ast_baseline_summary.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_ast_baseline_summary.csv",
+    "step27_ast_feature_manifest.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_ast_feature_manifest.csv",
+    "step27_test_classification_report.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_test_classification_report.csv",
+    "step27_test_classwise_performance.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_test_classwise_performance.csv",
+    "step27_test_confusion_matrix.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_test_confusion_matrix.csv",
+    "step27_test_results.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_test_results.csv",
+    "step27_validation_results.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_validation_results.csv"
+  },
+  "ataf_net_artifacts": {
+    "step38_artifact_hashes.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_artifact_hashes.csv",
+    "step38_ataf_net_attention_gate_outputs.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_attention_gate_outputs.csv",
+    "step38_ataf_net_classification_report.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_classification_report.csv",
+    "step38_ataf_net_confusion_matrix.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_confusion_matrix.csv",
+    "step38_ataf_net_test_errors.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_test_errors.csv",
+    "step38_ataf_net_test_predictions.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_test_predictions.csv",
+    "step38_ataf_net_test_summary.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_test_summary.csv",
+    "step38_source_artifact_hashes.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_source_artifact_hashes.csv",
+    "step38_test_class_distribution.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_test_class_distribution.csv",
+    "step38_test_temporal_feature_manifest.csv": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_test_temporal_feature_manifest.csv"
+  }
+}

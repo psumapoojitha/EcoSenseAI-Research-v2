@@ -1,0 +1,208 @@
+
+==============================================================================
+EcoSense-AI v2 - STEP 48
+==============================================================================
+ROBUSTNESS AND ERROR ANALYSIS
+
+This step analyzes already-frozen test predictions and diagnostic outputs only.
+No training, model selection, tuning, or new test inference is performed.
+
+==============================================================================
+STEP 46 INPUT ARTIFACT VERIFICATION
+==============================================================================
+PASS: Step 46 test predictions: step46_ataf_net_test_predictions.csv
+PASS: Step 46 test errors: step46_ataf_net_test_errors.csv
+PASS: Step 46 classification report: step46_ataf_net_classification_report.csv
+PASS: Step 46 classwise performance: step46_ataf_net_test_classwise_performance.csv
+PASS: Step 46 confusion matrix: step46_ataf_net_confusion_matrix.csv
+PASS: Step 46 test summary: step46_ataf_net_test_summary.csv
+PASS: Step 46 attention/gate outputs: step46_ataf_net_attention_gate_outputs.csv
+PASS: Step 46 test configuration: step46_ataf_net_test_config.json
+PASS: Step 46 artifact hashes: step46_artifact_hashes.csv
+
+==============================================================================
+STEP 38 DESCRIPTIVE REFERENCE VERIFICATION
+==============================================================================
+PASS: Step 38 v1 test predictions: step38_ataf_net_test_predictions.csv
+
+==============================================================================
+LOADING FROZEN TEST ARTIFACTS
+==============================================================================
+Step 46 prediction rows: 260
+Step 46 attention/gate rows: 260
+Step 38 v1 prediction rows: 260
+
+==============================================================================
+SCHEMA VERIFICATION
+==============================================================================
+PASS: Step 46 prediction schema verified.
+PASS: Ten temporal attention columns verified.
+PASS: 1024 YAMNet gate dimensions verified.
+PASS: 768 AST gate dimensions verified.
+
+==============================================================================
+FIXED 260-RECORDING TEST SET VERIFICATION
+==============================================================================
+PASS: Step 46 contains exactly 260 unique test recordings.
+PASS: All Step 46 predictions are test split.
+PASS: Attention/gate IDs match Step 46 test IDs.
+PASS: Step 38 and Step 46 test IDs match exactly.
+
+==============================================================================
+CONFIDENCE VS CORRECTNESS ANALYSIS
+==============================================================================
+    group  count  mean_confidence  std_confidence  min_confidence  median_confidence  max_confidence
+  correct    244         0.964155        0.093205        0.400156           0.998540        0.999999
+incorrect     16         0.737423        0.217987        0.369644           0.711257        0.999476
+      all    260         0.950202        0.117826        0.369644           0.998130        0.999999
+PASS: Confidence correctness analysis completed.
+
+==============================================================================
+CLASS-WISE ROBUSTNESS ANALYSIS
+==============================================================================
+         class  test_count  correct  incorrect  accuracy  error_rate  mean_confidence_all  mean_confidence_correct  mean_confidence_incorrect  precision  recall       f1  robustness_rank
+      chainsaw          20       20          0      1.00        0.00             0.995882                 0.995882                        NaN   1.000000    1.00 1.000000                1
+      hand_saw          20       20          0      1.00        0.00             0.983454                 0.983454                        NaN   1.000000    1.00 1.000000                1
+    helicopter          20       20          0      1.00        0.00             0.943569                 0.943569                        NaN   1.000000    1.00 1.000000                1
+      clapping          20       19          1      0.95        0.05             0.995013                 0.997474                   0.948238   1.000000    0.95 0.974359                4
+chirping_birds          20       19          1      0.95        0.05             0.900233                 0.911071                   0.694307   0.950000    0.95 0.950000                5
+   water_drops          20       20          0      1.00        0.00             0.992045                 0.992045                        NaN   0.869565    1.00 0.930233                6
+          rain          20       19          1      0.95        0.05             0.974201                 0.972870                   0.999476   0.904762    0.95 0.926829                7
+          frog          20       18          2      0.90        0.10             0.957028                 0.970809                   0.833002   0.947368    0.90 0.923077                8
+       insects          20       18          2      0.90        0.10             0.942147                 0.973578                   0.659267   0.947368    0.90 0.923077                8
+     fireworks          20       19          1      0.95        0.05             0.977172                 0.994434                   0.649195   0.863636    0.95 0.904762               10
+  thunderstorm          20       19          1      0.95        0.05             0.947801                 0.964132                   0.637502   0.863636    0.95 0.904762               10
+     footsteps          20       16          4      0.80        0.20             0.918058                 0.917485                   0.920349   1.000000    0.80 0.888889               12
+          wind          20       17          3      0.85        0.15             0.826026                 0.900964                   0.401374   0.894737    0.85 0.871795               13
+PASS: Class-wise robustness/performance analysis completed.
+
+==============================================================================
+ERROR CONFUSION STRUCTURE ANALYSIS
+==============================================================================
+Top error transitions:
+    true_class predicted_class  error_count  error_fraction
+     footsteps       fireworks            3          0.1875
+chirping_birds            wind            1          0.0625
+      clapping     water_drops            1          0.0625
+     fireworks    thunderstorm            1          0.0625
+     footsteps     water_drops            1          0.0625
+          frog         insects            1          0.0625
+          frog     water_drops            1          0.0625
+       insects  chirping_birds            1          0.0625
+       insects            wind            1          0.0625
+          rain    thunderstorm            1          0.0625
+  thunderstorm            rain            1          0.0625
+          wind            frog            1          0.0625
+          wind            rain            1          0.0625
+          wind    thunderstorm            1          0.0625
+
+Error concentration by true class:
+    true_class  errors  mean_error_confidence  fraction_of_all_errors
+     footsteps       4               0.920349                  0.2500
+          wind       3               0.401374                  0.1875
+          frog       2               0.833002                  0.1250
+       insects       2               0.659267                  0.1250
+chirping_birds       1               0.694307                  0.0625
+      clapping       1               0.948238                  0.0625
+     fireworks       1               0.649195                  0.0625
+          rain       1               0.999476                  0.0625
+  thunderstorm       1               0.637502                  0.0625
+PASS: Confusion/error concentration analysis completed.
+
+==============================================================================
+HARD-CASE RECORDING ANALYSIS
+==============================================================================
+Highest-confidence incorrect predictions:
+ error_rank                             recording_id     true_class predicted_class  confidence  correct
+          1 df0335f224fd05e15abf95596fba988e201bdbe7           rain    thunderstorm    0.999476        0
+          2 805c9293c9d68a6ce7bdf96f58f3dfa1abd1752d      footsteps       fireworks    0.998483        0
+          3 7cbbf3938175b7b92ca7f387a618982c5bd09f90           frog     water_drops    0.991194        0
+          4 689baaf10368030130a8aaccf13e72b5d56e927c       clapping     water_drops    0.948238        0
+          5 0a5850dfdd401a8e2edcff1978b9f5db2454129e      footsteps       fireworks    0.940804        0
+          6 90c5f1093e3df51c674236295f58d7377807a137      footsteps     water_drops    0.916055        0
+          7 b484ed5b2824f05f3ac16f827e22bad4b260b060      footsteps       fireworks    0.826056        0
+          8 793aa118f14804243e9b5256411bd23e252dba6f        insects  chirping_birds    0.728207        0
+          9 e6072cdec89a70353a2c575c813fb5b5decf2491 chirping_birds            wind    0.694307        0
+         10 2a0111c4de3962e38430c4262f1058d96db98d38           frog         insects    0.674811        0
+         11 27cdbbcb98fbc8f5b7fcfbadbbcf2d28bd0c5a2c      fireworks    thunderstorm    0.649195        0
+         12 179997d8de2e4914dbf05f5f7f26711717496ec5   thunderstorm            rain    0.637502        0
+         13 97c408b890dd7e8e4909c3f36bfdc7c86d85ac78        insects            wind    0.590328        0
+         14 7dc0c6bb17bfe12c4f0e875b8b5472b61b343ed7           wind            rain    0.431548        0
+         15 40dbf347c37fb2a4955ebefc843f8b4c8e0df6d8           wind            frog    0.402931        0
+PASS: Hard-case recording table created.
+
+==============================================================================
+TEMPORAL ATTENTION ROBUSTNESS ANALYSIS
+==============================================================================
+ time_step attention_column  mean_all  std_all  mean_correct  mean_incorrect
+         1     attention_t1  0.323240 0.293129      0.328163        0.248170
+         2     attention_t2  0.095727 0.119683      0.095290        0.102394
+         3     attention_t3  0.087331 0.113813      0.087927        0.078229
+         4     attention_t4  0.121184 0.129022      0.119847        0.141558
+         5     attention_t5  0.141686 0.165816      0.140541        0.159158
+         6     attention_t6  0.056972 0.091786      0.056547        0.063466
+         7     attention_t7  0.041743 0.082540      0.042067        0.036806
+         8     attention_t8  0.048312 0.114704      0.046520        0.075630
+         9     attention_t9  0.057996 0.133303      0.056384        0.082586
+        10    attention_t10  0.025809 0.068767      0.026715        0.012003
+PASS: Temporal attention analysis completed and normalization verified.
+PASS: Class-wise temporal attention summary completed.
+
+==============================================================================
+YAMNET / AST MODALITY GATE ANALYSIS
+==============================================================================
+    group  count  mean_yamnet_gate  std_yamnet_gate  mean_ast_gate  std_ast_gate
+      all    260          0.706425         0.010964       0.946918      0.017679
+  correct    244          0.706605         0.010990       0.947297      0.017668
+incorrect     16          0.703679         0.010509       0.941135      0.017358
+PASS: YAMNet and AST gate ranges verified within [0,1].
+PASS: Modality gate analysis completed.
+
+==============================================================================
+DESCRIPTIVE V1 VS FINAL TEST COMPARISON
+==============================================================================
+                            metric      value
+                   test_recordings 260.000000
+                       v1_accuracy   0.938462
+                    final_accuracy   0.938462
+accuracy_difference_final_minus_v1   0.000000
+          v1_correct_final_correct 243.000000
+            v1_correct_final_wrong   1.000000
+            v1_wrong_final_correct   1.000000
+                        both_wrong  15.000000
+                mean_v1_confidence   0.941559
+             mean_final_confidence   0.950202
+PASS: Step 38 v1 vs Step 46 final comparison is descriptive only.
+
+==============================================================================
+STEP 48 CONFIGURATION
+==============================================================================
+PASS: Step 48 configuration saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step48_robustness_error_analysis\config\step48_robustness_error_analysis_config.json
+
+==============================================================================
+STEP 48 REPORT
+==============================================================================
+PASS: Step 48 report saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step48_robustness_error_analysis\reports\step48_robustness_error_analysis_report.txt
+
+==============================================================================
+FINAL STEP 48 OUTPUT VERIFICATION
+==============================================================================
+PASS: Output verified: step48_classwise_robustness_performance.csv
+PASS: Output verified: step48_error_transition_pairs.csv
+PASS: Output verified: step48_error_concentration.csv
+PASS: Output verified: step48_confidence_correctness_analysis.csv
+PASS: Output verified: step48_confidence_bins.csv
+PASS: Output verified: step48_attention_summary.csv
+PASS: Output verified: step48_modality_gate_summary.csv
+PASS: Output verified: step48_classwise_attention_summary.csv
+PASS: Output verified: step48_classwise_gate_summary.csv
+PASS: Output verified: step48_hard_case_recordings.csv
+PASS: Output verified: step48_v1_vs_final_descriptive_comparison.csv
+PASS: Output verified: step48_confidence_correct_vs_incorrect.png
+PASS: Output verified: step48_classwise_f1.png
+PASS: Output verified: step48_error_concentration_by_class.png
+PASS: Output verified: step48_temporal_attention_distribution.png
+PASS: Output verified: step48_modality_gate_behavior.png
+PASS: Output verified: step48_source_artifact_hashes.csv
+PASS: Output verified: step48_robustness_error_analysis_config.json
+PASS: Output verified: step48_robustness_error_analysis_report.txt

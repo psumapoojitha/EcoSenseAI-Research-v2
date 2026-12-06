@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+     Gunshot       0.33      0.57      0.42         7
+    Chainsaw       0.86      0.79      0.82        38
+ Animal_Call       0.88      0.83      0.85        53
+  Background       0.91      0.91      0.91       105
+
+    accuracy                           0.86       203
+   macro avg       0.74      0.78      0.75       203
+weighted avg       0.87      0.86      0.86       203

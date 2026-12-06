@@ -1,0 +1,51 @@
+2026-09-28 12:52:05,345 | INFO | ================================================================================
+2026-09-28 12:52:05,345 | INFO | PRIORITY 3C — CANDIDATE REVIEW / ADJUDICATION
+2026-09-28 12:52:05,347 | INFO | ================================================================================
+2026-09-28 12:52:05,347 | INFO | Python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]
+2026-09-28 12:52:05,347 | INFO | Project root: C:\Users\sumap\Desktop\EcoSense-AI_Research
+2026-09-28 12:52:05,347 | INFO | Output directory: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review
+2026-09-28 12:52:05,347 | INFO | PASS: Project root exists.
+2026-09-28 12:52:05,347 | INFO | Located Step22 manifest: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+2026-09-28 12:52:05,347 | INFO | Located Priority3A source attribution: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\tables\priority3_source_attribution.csv
+2026-09-28 12:52:05,347 | INFO | Located Priority3B cross-dataset candidates: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_cross_dataset_near_duplicate_candidates.csv
+2026-09-28 12:52:05,347 | INFO | Located Priority3B cross-split candidates: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_cross_split_near_duplicate_candidates.csv
+2026-09-28 12:52:05,347 | INFO | Located Priority3B summary: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_near_duplicate_summary.csv
+2026-09-28 12:52:05,347 | INFO | Located Priority3B verification: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_verification.csv
+2026-09-28 12:52:05,347 | INFO | PASS: All required Priority 3C input artifacts located.
+2026-09-28 12:52:05,366 | INFO | Step22 manifest rows: 1495
+2026-09-28 12:52:05,369 | INFO | PASS: Step22 recording identity is unique.
+2026-09-28 12:52:05,371 | INFO | PASS: Step22 frozen split verified: 988 train / 247 validation / 260 test.
+2026-09-28 12:52:05,378 | INFO | Priority3A attribution rows: 1495
+2026-09-28 12:52:05,384 | INFO | PASS: Priority3A source attribution counts verified: FSC22=975, ESC-50=520.
+2026-09-28 12:52:05,394 | INFO | PASS: Frozen Step22 + Priority3A recording metadata aligned.
+2026-09-28 12:52:05,405 | INFO | Priority3B cross-dataset candidate rows: 6
+2026-09-28 12:52:05,437 | INFO | Priority3B cross-split candidate rows: 32
+2026-09-28 12:52:05,438 | INFO | PASS: Priority3B candidate counts verified: 6 cross-dataset + 32 cross-split.
+2026-09-28 12:52:05,438 | INFO | Cross-dataset candidate ID columns: left_recording_id, right_recording_id
+2026-09-28 12:52:05,438 | INFO | Cross-split candidate ID columns: left_recording_id, right_recording_id
+2026-09-28 12:52:05,438 | INFO | Cross-dataset similarity columns: {'yamnet_similarity': 'yamnet_high_similarity', 'acoustic_similarity': 'acoustic_high_similarity', 'combined_similarity': None, 'distance': None}
+2026-09-28 12:52:05,438 | INFO | Cross-split similarity columns: {'yamnet_similarity': 'yamnet_high_similarity', 'acoustic_similarity': 'acoustic_high_similarity', 'combined_similarity': None, 'distance': None}
+2026-09-28 12:52:05,470 | INFO | PASS: All 38 Priority3B candidates were resolved into the Priority3C review table.
+2026-09-28 12:52:05,470 | INFO | PASS: All candidate pairs are unique.
+2026-09-28 12:52:05,491 | INFO | Saved candidate review: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\tables\priority3_candidate_review.csv
+2026-09-28 12:52:05,493 | INFO | Saved cross-dataset review: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\tables\priority3_cross_dataset_review.csv
+2026-09-28 12:52:05,493 | INFO | Saved cross-split review: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\tables\priority3_cross_split_review.csv
+2026-09-28 12:52:05,493 | INFO | Saved review queue: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\tables\priority3_candidate_review_queue.csv
+2026-09-28 12:52:05,498 | INFO | PASS: Saved candidate review tables verified: 38 total / 6 cross-dataset / 32 cross-split.
+2026-09-28 12:52:05,500 | INFO | PASS: Priority3C verification table contains no failures.
+2026-09-28 12:52:05,501 | INFO | Saved configuration: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\config\priority3_candidate_review_config.json
+2026-09-28 12:52:05,505 | INFO | Saved report: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\reports\priority3_candidate_review_report.txt
+2026-09-28 12:52:05,506 | INFO | 
+2026-09-28 12:52:05,507 | INFO | ================================================================================
+2026-09-28 12:52:05,507 | INFO | PRIORITY 3C FINAL SUMMARY
+2026-09-28 12:52:05,507 | INFO | ================================================================================
+2026-09-28 12:52:05,507 | INFO | Cross-dataset candidates reviewed: 6
+2026-09-28 12:52:05,508 | INFO | Cross-split candidates reviewed: 32
+2026-09-28 12:52:05,508 | INFO | Total candidates reviewed: 38
+2026-09-28 12:52:05,508 | INFO | Automatically confirmed identity cases: 0
+2026-09-28 12:52:05,508 | INFO | Representation similarity was NOT treated as proof of duplicate recordings.
+2026-09-28 12:52:05,508 | INFO | Review table: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\tables\priority3_candidate_review.csv
+2026-09-28 12:52:05,508 | INFO | Report: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\reports\priority3_candidate_review_report.txt
+2026-09-28 12:52:05,508 | INFO | Verification: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_review\tables\priority3_candidate_review_verification.csv
+2026-09-28 12:52:05,508 | INFO | PASS: PRIORITY 3C COMPLETED.
+2026-09-28 12:52:05,508 | INFO | ================================================================================

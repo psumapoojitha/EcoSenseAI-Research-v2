@@ -1,0 +1,4 @@
+feature_group,frame_level_representation,aggregation,output_dimension,feature_order
+MFCC,13 MFCC coefficient sequences,mean and standard deviation over frames,26,"MFCC means 1-13, followed by MFCC standard deviations 1-13"
+Spectral descriptors,"centroid, bandwidth, rolloff, zero-crossing rate, RMS, flatness",mean and standard deviation over frames,12,centroid mean/std; bandwidth mean/std; rolloff mean/std; ZCR mean/std; RMS mean/std; flatness mean/std
+Spectral contrast,7 spectral-contrast bands,mean and standard deviation over frames,14,"contrast-band means 1-7, followed by contrast-band standard deviations 1-7"

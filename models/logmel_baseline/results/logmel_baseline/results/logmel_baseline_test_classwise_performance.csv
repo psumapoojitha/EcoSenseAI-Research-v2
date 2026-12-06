@@ -1,0 +1,14 @@
+class_index,class,correct,total,class_accuracy
+0,chainsaw,11,20,0.55
+1,chirping_birds,8,20,0.4
+2,clapping,17,20,0.85
+3,fireworks,15,20,0.75
+4,footsteps,8,20,0.4
+5,frog,17,20,0.85
+6,hand_saw,12,20,0.6
+7,helicopter,10,20,0.5
+8,insects,9,20,0.45
+9,rain,6,20,0.3
+10,thunderstorm,14,20,0.7
+11,water_drops,11,20,0.55
+12,wind,10,20,0.5

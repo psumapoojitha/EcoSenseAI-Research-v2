@@ -1,0 +1,49 @@
+Acoustic Descriptor Representation
+
+To provide explicit low-level acoustic information to the adaptive
+fusion mechanism, we extracted a deterministic 52-dimensional acoustic
+descriptor vector from each recording. The input audio consisted of
+5.0-s mono waveforms sampled at 16000 Hz
+(80000 samples per recording). Short-time
+analysis used an FFT size of 1024 samples, a hop length of
+160 samples, and an analysis window length of
+400 samples.
+
+The 52 descriptors were divided into three groups. The first group
+contained 13 MFCC coefficients, for which the temporal mean and
+temporal standard deviation were retained, yielding 26 dimensions.
+The second group contained six spectral descriptors: spectral
+centroid, spectral bandwidth, spectral rolloff, zero-crossing rate,
+RMS energy, and spectral flatness. The temporal mean and standard
+deviation of each descriptor were retained, yielding 12 dimensions.
+The third group contained seven spectral-contrast bands, again
+summarized by temporal mean and standard deviation, yielding 14
+dimensions. The resulting dimensionality was therefore
+
+26 + 12 + 14 = 52.
+
+The descriptors were computed using librosa. For MFCC extraction,
+13 coefficients were requested with the frozen FFT, hop-length, and
+window-length configuration. Spectral rolloff used a roll-percent
+threshold of 0.85. The extracted frame-level quantities were not
+learned or fitted; each recording was independently reduced to the
+52-dimensional vector using temporal means and standard deviations.
+
+No learned normalization was applied during the initial descriptor
+extraction stage. For downstream ATAF-NET experiments, the 52
+descriptors were standardized in Step 33 using parameters estimated
+exclusively from the 988 training recordings. Specifically, each
+descriptor was transformed using its training-set mean and standard
+deviation. The same frozen training-derived parameters were then
+applied to validation and test recordings without refitting. No test
+recording contributed to normalization-parameter estimation or model
+selection.
+
+The descriptor ordering was fixed across the complete experiment.
+Dimensions 0-25 correspond to the 13 MFCC means followed by the 13
+MFCC standard deviations; dimensions 26-37 correspond to the six
+spectral descriptors in mean/std pairs; and dimensions 38-51
+correspond to the seven spectral-contrast means followed by the seven
+spectral-contrast standard deviations. This fixed ordering was
+verified against the Step 31 descriptor-name artifact and the Step 33
+scaled feature matrix.

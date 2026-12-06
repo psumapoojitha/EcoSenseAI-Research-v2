@@ -1,0 +1,2 @@
+model,split,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,n_samples,inference_seconds
+logistic_regression,test,0.8846153846153846,0.8846153846153846,0.8907625213293232,0.8846153846153846,0.885075224435995,0.890762521329323,0.8846153846153846,0.8850752244359947,260,0.0

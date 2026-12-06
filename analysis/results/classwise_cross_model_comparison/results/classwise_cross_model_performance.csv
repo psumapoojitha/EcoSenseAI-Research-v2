@@ -1,0 +1,14 @@
+class,ast_correct,ast_total,ast_accuracy,ataf_net_correct,ataf_net_total,ataf_net_accuracy,accuracy_difference,difference_percentage_points,ataf_better,ast_better,tie,accuracy_rank
+chainsaw,20,20,1.0,20,20,1.0,0.0,0.0,False,False,True,2.0
+chirping_birds,20,20,1.0,19,20,0.95,-0.050000000000000044,-5.000000000000004,False,True,False,3.0
+clapping,20,20,1.0,19,20,0.95,-0.050000000000000044,-5.000000000000004,False,True,False,3.0
+fireworks,19,20,0.95,19,20,0.95,0.0,0.0,False,False,True,2.0
+footsteps,17,20,0.85,16,20,0.8,-0.04999999999999993,-4.999999999999993,False,True,False,3.0
+frog,17,20,0.85,18,20,0.9,0.050000000000000044,5.000000000000004,True,False,False,1.0
+hand_saw,20,20,1.0,20,20,1.0,0.0,0.0,False,False,True,2.0
+helicopter,20,20,1.0,20,20,1.0,0.0,0.0,False,False,True,2.0
+insects,18,20,0.9,18,20,0.9,0.0,0.0,False,False,True,2.0
+rain,19,20,0.95,19,20,0.95,0.0,0.0,False,False,True,2.0
+thunderstorm,20,20,1.0,18,20,0.9,-0.09999999999999998,-9.999999999999998,False,True,False,3.0
+water_drops,20,20,1.0,20,20,1.0,0.0,0.0,False,False,True,2.0
+wind,18,20,0.9,18,20,0.9,0.0,0.0,False,False,True,2.0

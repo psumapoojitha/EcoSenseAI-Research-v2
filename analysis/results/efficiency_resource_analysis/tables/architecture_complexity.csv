@@ -1,0 +1,12 @@
+component,input_dimension,output_dimension,applications_per_recording,parameters,dense_macs_per_recording,dense_flops_approx
+Acoustic projection,52,128,1,6784,6656,13312
+YAMNet gate hidden,128,128,1,16512,16384,32768
+YAMNet gate output,128,1024,1,132096,131072,262144
+AST gate hidden,128,128,1,16512,16384,32768
+AST gate output,128,768,1,99072,98304,196608
+Temporal projection,1792,256,10,459008,4587520,9175040
+Attention hidden,384,128,10,49280,491520,983040
+Attention score,128,1,10,129,1280,2560
+Classifier hidden 1,256,256,1,65792,65536,131072
+Classifier hidden 2,256,128,1,32896,32768,65536
+Classifier output,128,13,1,1677,1664,3328

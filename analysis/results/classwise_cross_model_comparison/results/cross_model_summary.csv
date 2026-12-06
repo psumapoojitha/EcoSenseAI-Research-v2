@@ -1,0 +1,14 @@
+metric,value
+AST_accuracy,0.9538461538461539
+ATAF_NET_accuracy,0.9384615384615385
+ATAF_NET_minus_AST_accuracy,-0.015384615384615441
+AST_macro_F1,0.9538620737385952
+ATAF_NET_macro_F1,0.938405709314126
+ATAF_NET_minus_AST_macro_F1,-0.015456364424469182
+classes_AST_better,4
+classes_ATAF_NET_better,1
+classes_equal,8
+ATAF_NET_weakest_class,thunderstorm
+ATAF_NET_weakest_class_gap_percentage_points,-9.999999999999998
+ATAF_NET_strongest_class,frog
+ATAF_NET_strongest_class_gap_percentage_points,5.000000000000004

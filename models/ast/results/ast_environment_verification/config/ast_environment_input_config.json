@@ -1,0 +1,56 @@
+{
+    "project": "EcoSense-AI v2",
+    "step": 26,
+    "experiment": "AST Environment, Model & Input Verification",
+    "ast_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "dataset": {
+        "total_recordings": 1495,
+        "train_recordings": 988,
+        "validation_recordings": 247,
+        "test_recordings": 260,
+        "number_of_classes": 13,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ]
+    },
+    "ast_input": {
+        "sampling_rate_hz": 16000,
+        "num_mel_bins": 128,
+        "max_length": 1024,
+        "do_normalize": true,
+        "normalization_mean": -4.2677393,
+        "normalization_std": 4.5689974
+    },
+    "model": {
+        "parameter_count": 86594063,
+        "hidden_size": 768,
+        "num_hidden_layers": 12,
+        "num_attention_heads": 12,
+        "patch_size": 16,
+        "frequency_stride": 10,
+        "time_stride": 10
+    },
+    "verification": {
+        "training_performed": false,
+        "model_selection_performed": false,
+        "test_evaluation_performed": false,
+        "original_audio_modified": false,
+        "dataset_split_modified": false,
+        "yamnet_embeddings_modified": false,
+        "logmel_features_modified": false
+    },
+    "random_state": 42,
+    "timestamp": "2026-08-28T12:38:26.610626"
+}

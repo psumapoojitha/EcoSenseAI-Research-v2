@@ -1,0 +1,5 @@
+representation,dimension,temporal_form,source_status
+YAMNet baseline,1024,frame embeddings for ATAF-NET; mean-pooled recording embedding for baseline,pretrained/frozen extractor
+AST baseline,768,last hidden-state token sequence; mean pooled for baseline,pretrained/frozen extractor
+Acoustic descriptors,52,recording-level descriptors used by adaptive fusion,derived feature representation
+YAMNet + AST fusion,1792,10 temporal steps for ATAF-NET,concatenated pretrained representations

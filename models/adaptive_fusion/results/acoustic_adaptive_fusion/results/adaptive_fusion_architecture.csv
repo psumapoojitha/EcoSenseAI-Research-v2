@@ -1,0 +1,8 @@
+component,input_dimension,role
+YAMNet,1024,audio embedding
+AST,768,audio embedding
+Acoustic descriptor,52,adaptive fusion conditioning
+Acoustic encoder,52,acoustic context representation
+YAMNet gate,128,adaptive YAMNet weighting
+AST gate,128,adaptive AST weighting
+Fusion,1792,weighted concatenation

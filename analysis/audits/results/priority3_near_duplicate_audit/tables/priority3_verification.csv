@@ -1,0 +1,14 @@
+check,status,observed,expected
+project_total_recordings,PASS,1495,1495
+fsc22_source_count,PASS,975,975
+esc50_source_count,PASS,520,520
+train_count,PASS,988,988
+validation_count,PASS,247,247
+test_count,PASS,260,260
+yamnet_matrix_shape,PASS,"(1495, 1024)","(1495, 1024)"
+acoustic_matrix_shape,PASS,"(1495, 52)","(1495, 52)"
+exact_cross_dataset_duplicate_groups,PASS,0,0
+cross_dataset_screening_completed,PASS,22385,> 0
+cross_split_screening_completed,PASS,37789,> 0
+no_nan_yamnet,PASS,True,True
+no_nan_acoustic,PASS,True,True

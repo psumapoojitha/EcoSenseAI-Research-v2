@@ -1,0 +1,32 @@
+{
+  "analysis": "priority3_cross_dataset_leakage_analysis",
+  "analysis_only": true,
+  "training_performed": false,
+  "model_selection_performed": false,
+  "scaler_fitting_performed": false,
+  "split_modification_performed": false,
+  "test_tuning_performed": false,
+  "expected_total": 1495,
+  "expected_train": 988,
+  "expected_validation": 247,
+  "expected_test": 260,
+  "expected_classes": [
+    "chainsaw",
+    "chirping_birds",
+    "clapping",
+    "fireworks",
+    "footsteps",
+    "frog",
+    "hand_saw",
+    "helicopter",
+    "insects",
+    "rain",
+    "thunderstorm",
+    "water_drops",
+    "wind"
+  ],
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "fsc22_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\FSC22",
+  "esc50_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\ESC50",
+  "step22_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step22_yamnet_embeddings\\yamnet_embedding_manifest.csv"
+}

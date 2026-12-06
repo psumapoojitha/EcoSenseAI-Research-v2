@@ -1,0 +1,15 @@
+parameter,value,scope
+Random seed,42,Training/development
+Batch size,16,ATAF-NET training
+Maximum epochs,50,ATAF-NET training
+Optimizer,AdamW,ATAF-NET training
+Learning rate,0.0001,ATAF-NET training
+Weight decay,0.0001,ATAF-NET training
+Loss,Cross-entropy,ATAF-NET training
+Scheduler,ReduceLROnPlateau,Validation-driven training control
+Scheduler factor,0.5,Validation-driven training control
+Scheduler patience,3,Validation-driven training control
+Gradient clipping,5,ATAF-NET training
+Early stopping patience,10,Validation-driven training control
+CUDNN deterministic setting,True,Reproducibility
+Test recordings used during training,False,Strict test isolation

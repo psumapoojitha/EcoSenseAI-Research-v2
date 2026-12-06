@@ -1,0 +1,9 @@
+stage,component,input_dimension,output_dimension,operation
+1,Acoustic projection,52,128,Linear -> ReLU -> Dropout(0.10)
+2,YAMNet modality gate,128,1024,Acoustic-conditioned sigmoid gate through 128-unit hidden projection
+3,AST modality gate,128,768,Acoustic-conditioned sigmoid gate through 128-unit hidden projection
+4,Modality fusion,1792,1792,Weighted YAMNet + weighted AST concatenation
+5,Temporal projection,1792,256,Linear -> ReLU -> Dropout(0.10)
+6,Temporal attention,384,1,(256 + 128) -> 128 tanh -> 1; softmax over 10 steps
+7,Temporal aggregation,256,256,Attention-weighted temporal pooling
+8,Classifier,256,13,256 -> 256 ReLU -> Dropout(0.30) -> 128 ReLU -> Dropout(0.20) -> 13

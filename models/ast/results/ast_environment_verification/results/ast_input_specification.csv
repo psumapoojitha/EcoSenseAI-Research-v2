@@ -1,0 +1,11 @@
+property,value
+sampling_rate_hz,16000
+num_mel_bins,128
+max_length,1024
+do_normalize,True
+normalization_mean,-4.2677393
+normalization_std,4.5689974
+feature_size,1
+padding_value,0.0
+padding_side,right
+return_attention_mask,False

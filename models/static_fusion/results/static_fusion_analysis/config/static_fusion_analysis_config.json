@@ -1,0 +1,56 @@
+{
+  "step": 30,
+  "experiment": "Static Fusion Analysis and Integrity Verification",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "dataset": {
+    "total_recordings": 1495,
+    "train_recordings": 988,
+    "validation_recordings": 247,
+    "test_recordings": 260,
+    "number_of_classes": 13,
+    "classes": [
+      "chainsaw",
+      "chirping_birds",
+      "clapping",
+      "fireworks",
+      "footsteps",
+      "frog",
+      "hand_saw",
+      "helicopter",
+      "insects",
+      "rain",
+      "thunderstorm",
+      "water_drops",
+      "wind"
+    ]
+  },
+  "representation": {
+    "yamnet_dimension": 1024,
+    "ast_dimension": 768,
+    "static_fusion_dimension": 1792
+  },
+  "audio_protocol": {
+    "sample_rate_hz": 16000,
+    "duration_seconds": 5.0,
+    "waveform_samples": 80000
+  },
+  "verification": {
+    "recording_identity_alignment": true,
+    "class_alignment": true,
+    "split_alignment": true,
+    "classwise_consistency": true,
+    "confusion_matrix_consistency": true,
+    "test_protocol_verified": true,
+    "source_artifacts_read_only": true
+  },
+  "selected_model": "logistic_regression",
+  "strongest_test_macro_f1_model": "AST",
+  "outputs": {
+    "verified_summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step30_static_fusion_analysis\\results\\step30_static_fusion_verified_summary.csv",
+    "performance_comparison": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step30_static_fusion_analysis\\results\\step30_verified_performance_comparison.csv",
+    "source_hashes": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step30_static_fusion_analysis\\results\\step30_source_artifact_hashes.csv",
+    "configuration_snapshot": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step30_static_fusion_analysis\\results\\step30_step29_configuration_snapshot.json",
+    "classwise_difficulty_analysis": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step30_static_fusion_analysis\\results\\step30_classwise_difficulty_analysis.csv"
+  },
+  "created_at": "2026-08-28T19:05:44.993602"
+}

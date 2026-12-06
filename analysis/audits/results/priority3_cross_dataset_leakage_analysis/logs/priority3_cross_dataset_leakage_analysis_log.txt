@@ -1,0 +1,191 @@
+
+==============================================================================
+EcoSense-AI v2 - PRIORITY 3
+==============================================================================
+Cross-Dataset / Source-Level Leakage Analysis
+
+Analysis-only step.
+No training, model selection, scaler fitting, or split modification.
+Python: 3.11.4
+Platform: win32
+
+==============================================================================
+DIRECTORY VERIFICATION
+==============================================================================
+PASS: Project root exists.
+C:\Users\sumap\Desktop\EcoSense-AI_Research
+PASS: Step 22 directory exists.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings
+PASS: Step 33 directory exists.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling
+PASS: Step 27 directory exists.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step27_ast_baseline
+WARNING: Processed audio cache root was not independently located.
+The source-level analysis can continue using the frozen manifests and dataset roots.
+
+==============================================================================
+SOURCE DATASET ROOT VERIFICATION
+==============================================================================
+FSC22 source roots:
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\FSC22
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\fsc22
+ESC-50 source roots:
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\esc50
+PASS: Both FSC22 and ESC-50 source roots were located.
+Resolved FSC22 root: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\FSC22
+Resolved ESC-50 root: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50
+
+==============================================================================
+SOURCE ARTIFACT DISCOVERY
+==============================================================================
+PASS: Step 22 manifest:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+PASS: Step 33 scaled acoustic matrix:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\features\step33_scaled_acoustic_feature_matrix.npy
+PASS: Step 33 acoustic manifest:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\results\step33_scaled_acoustic_feature_manifest.csv
+PASS: Step 33 scaler parameters:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\results\step33_training_scaler_parameters.csv
+PASS: Step 31 descriptor names:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step31_acoustic_descriptors\features\step31_acoustic_descriptor_names.csv
+PASS: Step 27 identity manifest:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step27_ast_baseline\results\step27_ast_feature_manifest.csv
+
+==============================================================================
+SOURCE ARTIFACT HASHING
+==============================================================================
+PASS: Source artifact hashes saved.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\config\priority3_source_artifact_hashes.csv
+
+==============================================================================
+LOADING STEP 22 EXPERIMENTAL MANIFEST
+==============================================================================
+Manifest rows: 1495
+Manifest columns: ['recording_id', 'source_filename', 'unified_class', 'split', 'cache_path', 'embedding_path', 'yamnet_embedding_frames', 'yamnet_embedding_dimension', 'embedding_pooling', 'embedding_min', 'embedding_max', 'embedding_mean', 'embedding_std', 'status']
+PASS: Step 22 manifest contains exactly 1,495 recordings.
+PASS: All 1,495 recording IDs are unique.
+PASS: Exactly the frozen 13 classes are present.
+Split counts: {'train': 988, 'test': 260, 'validation': 247}
+PASS: Fixed 988 / 247 / 260 split verified.
+
+==============================================================================
+STEP 33 ACOUSTIC ARTIFACT VERIFICATION
+==============================================================================
+PASS: Step 33 acoustic manifest located.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\results\step33_scaled_acoustic_feature_manifest.csv
+PASS: Step 33 acoustic matrix located.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\features\step33_scaled_acoustic_feature_matrix.npy
+PASS: Step 33 scaler parameters located.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\results\step33_training_scaler_parameters.csv
+PASS: Step 31 descriptor names located.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step31_acoustic_descriptors\features\step31_acoustic_descriptor_names.csv
+PASS: Step 33 manifest exactly matches the frozen recording population.
+Step 33 matrix shape: (1495, 52)
+Step 33 matrix dtype: float32
+PASS: Frozen Step 33 1495 x 52 acoustic matrix verified.
+PASS: Exactly 52 unique acoustic descriptor names verified.
+PASS: Existing acoustic scaler is confirmed training-only.
+
+==============================================================================
+STEP 27 IDENTITY MANIFEST VERIFICATION
+==============================================================================
+PASS: Step 27 identity manifest matches the frozen 1,495-recording population.
+
+==============================================================================
+INDEXING FSC22 SOURCE DIRECTORY
+==============================================================================
+Total files indexed: 2027
+Audio files indexed: 2025
+Metadata files indexed: 1
+PASS: FSC22 source index created
+
+==============================================================================
+INDEXING ESC-50 SOURCE DIRECTORY
+==============================================================================
+Total files indexed: 2011
+Audio files indexed: 2000
+Metadata files indexed: 4
+PASS: ESC-50 source index created
+
+==============================================================================
+SOURCE METADATA INDEXING
+==============================================================================
+PASS: FSC22 metadata identity index created.
+PASS: ESC-50 metadata identity index created.
+
+==============================================================================
+FSC22 / ESC-50 SOURCE ATTRIBUTION
+==============================================================================
+Attribution progress: 250/1495
+Attribution progress: 500/1495
+Attribution progress: 750/1495
+Attribution progress: 1000/1495
+Attribution progress: 1250/1495
+Attribution progress: 1495/1495
+Attribution status counts: {'resolved': 973, 'unresolved': 520, 'ambiguous': 2}
+Resolved source attribution: 973
+Ambiguous source attribution: 2
+Unresolved source attribution: 520
+Source attribution table: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\tables\priority3_source_attribution.csv
+
+==============================================================================
+SOURCE ATTRIBUTION VALIDATION
+==============================================================================
+Resolved recordings: 973
+Ambiguous recordings: 2
+Unresolved recordings: 520
+WARNING: Some recordings have evidence from both datasets.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\tables\priority3_ambiguous_source_attribution.csv
+WARNING: Some recordings could not be attributed from available source evidence.
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\tables\priority3_unresolved_source_attribution.csv
+WARNING: Source attribution is not completely resolved.
+The script will not guess dataset membership.
+
+==============================================================================
+FROZEN MANIFEST IDENTITY COLLISION ANALYSIS
+==============================================================================
+WARNING: Duplicate manifest source identities were found.
+Inspect priority3_manifest_identity_collisions.csv.
+
+==============================================================================
+CROSS-DATASET FILENAME COLLISION ANALYSIS
+==============================================================================
+Cross-dataset filename collisions: 0
+PASS: No filename collisions were found between FSC22 and ESC-50.
+
+==============================================================================
+SOURCE AUDIO HASHING
+==============================================================================
+Hashing FSC22 audio files: 2025
+Hash progress FSC22: 250/2025
+Hash progress FSC22: 500/2025
+Hash progress FSC22: 750/2025
+Hash progress FSC22: 1000/2025
+Hash progress FSC22: 1250/2025
+Hash progress FSC22: 1500/2025
+Hash progress FSC22: 1750/2025
+Hash progress FSC22: 2000/2025
+Hash progress FSC22: 2025/2025
+Hashing ESC-50 audio files: 2000
+Hash progress ESC-50: 250/2000
+Hash progress ESC-50: 500/2000
+Hash progress ESC-50: 750/2000
+Hash progress ESC-50: 1000/2000
+Hash progress ESC-50: 1250/2000
+Hash progress ESC-50: 1500/2000
+Hash progress ESC-50: 1750/2000
+Hash progress ESC-50: 2000/2000
+Source audio hash inventory saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\tables\priority3_source_audio_hash_inventory.csv
+
+==============================================================================
+CROSS-DATASET SOURCE HASH ANALYSIS
+==============================================================================
+Cross-dataset identical SHA-256 groups: 0
+All duplicate SHA-256 groups: 1
+PASS: No byte-identical audio files were found across FSC22 and ESC-50.
+WARNING: Split-level source leakage analysis was not interpreted as conclusive.
+Complete source attribution was not established.
+Config saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\config\priority3_cross_dataset_leakage_analysis_config.json
+Report saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\reports\priority3_cross_dataset_leakage_analysis_report.txt
+Verification table saved: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\config\priority3_verification.csv

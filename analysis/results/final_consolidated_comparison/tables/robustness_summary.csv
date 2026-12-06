@@ -1,0 +1,2 @@
+final_test_correct,final_test_incorrect,final_test_accuracy,mean_confidence_correct,mean_confidence_incorrect,largest_error_class,largest_error_class_count,largest_error_class_percent_of_all_errors,second_error_class,second_error_class_count,second_error_class_percent_of_all_errors,top_error_transition,top_error_transition_count,top_error_transition_percent_of_all_errors,mean_yamnet_gate,mean_ast_gate,earliest_attention_step,earliest_attention_mean
+244,16,0.938462,0.964155,0.737423,footsteps,4,25.0,wind,3,18.75,footsteps -> fireworks,3,18.75,0.706425,0.946918,t1,0.32324

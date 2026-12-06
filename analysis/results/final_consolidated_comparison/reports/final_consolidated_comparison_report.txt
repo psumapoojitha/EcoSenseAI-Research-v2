@@ -1,0 +1,72 @@
+EcoSense-AI v2 - STEP 50
+FINAL CONSOLIDATED COMPARISON
+
+Purpose:
+Consolidate the frozen experimental results into a single publication-ready comparison.
+
+Protocol:
+No training, tuning, parameter fitting, or new inference was performed in Step 50.
+The final held-out test evaluation remains Step 46.
+The fixed 260-recording test partition was not used for new model selection in Step 50.
+
+Dataset recordings: 1495
+Train recordings: 988
+Validation recordings: 247
+Test recordings: 260
+Classes: 13
+
+FINAL SELECTED MODEL
+Model: ATAF-NET v2 final selected
+Parameters: 879,758
+Validation accuracy: 0.959514
+Validation Macro-F1: 0.959157
+Final test accuracy: 0.938462
+Final test Macro-F1: 0.938291
+
+HELD-OUT TEST RANKING
+1. AST baseline | Accuracy=0.953846 | Macro-F1=0.953862
+2. YAMNet + AST static fusion | Accuracy=0.946154 | Macro-F1=0.946051
+3. ATAF-NET v1 | Accuracy=0.938462 | Macro-F1=0.938406
+4. ATAF-NET v2 final selected | Accuracy=0.938462 | Macro-F1=0.938291
+5. YAMNet baseline | Accuracy=0.884615 | Macro-F1=0.885075
+
+ATAF-NET VERSION ANALYSIS
+Step 43 parameters: 946,830
+Step 45 parameters: 879,758
+Parameter difference: 67,072
+Parameter increase relative to final: 7.6239%
+Step 43 validation Macro-F1: 0.955532
+Step 45 validation Macro-F1: 0.959157
+Validation Macro-F1 difference (Step 43 - Step 45): -0.003625
+
+AST BASELINE COMPARISON
+AST test accuracy: 0.953846
+Final ATAF-NET test accuracy: 0.938462
+Final ATAF-NET - AST accuracy delta: -0.015384
+AST test Macro-F1: 0.953862
+Final ATAF-NET test Macro-F1: 0.938291
+Final ATAF-NET - AST Macro-F1 delta: -0.015571
+
+STATISTICAL SIGNIFICANCE
+Step 47 found no statistically significant difference between ATAF-NET v1 Step 38 and final Step 46 on the same 260 test recordings.
+McNemar exact p-value = 1.0.
+Paired bootstrap accuracy p-value = 1.0.
+Paired bootstrap Macro-F1 p-value = 0.818218.
+
+ROBUSTNESS / ERROR ANALYSIS
+Final test: 244 correct / 16 incorrect.
+Largest error concentration: footsteps.
+Top transition: footsteps -> fireworks.
+Mean AST gate = 0.946918.
+Mean YAMNet gate = 0.706425.
+
+RESOURCE / EFFICIENCY
+Step 49 final model parameters = 879,758.
+Step 43 model parameters = 946,830.
+Final FP32 weight storage = approximately 3.356 MB.
+Final FP16 weight storage = approximately 1.678 MB.
+
+STEP 50 CONCLUSION
+The frozen final ATAF-NET configuration is the Step 45 no-temporal-interaction ablation model, evaluated on the held-out test set in Step 46.
+The AST baseline remains the strongest frozen model by held-out test accuracy and Macro-F1 among the explicitly recorded test-evaluated systems.
+Step 50 performs consolidation only and does not alter any previously established experimental result.

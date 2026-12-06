@@ -1,0 +1,35 @@
+{
+    "project": "EcoSense-AI v2",
+    "step": 22,
+    "purpose": "YAMNet pretrained embedding extraction",
+    "yamnet_model_url": "https://tfhub.dev/google/yamnet/1",
+    "total_recordings": 1495,
+    "split_counts": {
+        "train": 988,
+        "validation": 247,
+        "test": 260
+    },
+    "classes": [
+        "chainsaw",
+        "chirping_birds",
+        "clapping",
+        "fireworks",
+        "footsteps",
+        "frog",
+        "hand_saw",
+        "helicopter",
+        "insects",
+        "rain",
+        "thunderstorm",
+        "water_drops",
+        "wind"
+    ],
+    "sample_rate_hz": 16000,
+    "duration_seconds": 5.0,
+    "waveform_samples": 80000,
+    "embedding_dimension": 1024,
+    "embedding_pooling": "mean",
+    "recording_identity": "unique audio-cache filename stem",
+    "test_data_used_for_training": false,
+    "test_data_used_for_model_selection": false
+}

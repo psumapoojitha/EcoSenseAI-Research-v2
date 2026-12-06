@@ -1,0 +1,11 @@
+metric,value
+test_recordings,260.0
+v1_accuracy,0.9384615384615385
+final_accuracy,0.9384615384615385
+accuracy_difference_final_minus_v1,0.0
+v1_correct_final_correct,243.0
+v1_correct_final_wrong,1.0
+v1_wrong_final_correct,1.0
+both_wrong,15.0
+mean_v1_confidence,0.9415593663087258
+mean_final_confidence,0.950202163366171

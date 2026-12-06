@@ -1,0 +1,7 @@
+model,step,representation,fusion,test_accuracy,test_macro_f1,selection_status
+YAMNet baseline,23,YAMNet 1024-D,None,0.884615,0.885075,Frozen baseline result
+AST baseline,27,AST 768-D,None,0.953846,0.953862,Frozen baseline result
+YAMNet + AST static fusion,29,1024-D + 768-D,Static concatenation,0.946154,0.946051,Frozen fusion result
+ATAF-NET v1,37,YAMNet + AST + acoustic descriptors,Acoustic-conditioned gates + temporal attention,0.938462,0.938406,Historical proposed-model result
+ATAF-NET v2 temporal interaction,43,YAMNet + AST + acoustic descriptors,Acoustic-guided fusion + residual depthwise-separable Conv1D,,,Validation-only architecture experiment
+ATAF-NET v2 final selected,45,YAMNet + AST + acoustic descriptors,Acoustic-guided adaptive fusion; no temporal interaction block,0.938462,0.938291,Final selected model evaluated at Step 46

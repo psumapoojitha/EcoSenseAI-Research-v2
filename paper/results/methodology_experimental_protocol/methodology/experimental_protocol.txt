@@ -1,0 +1,130 @@
+EcoSense-AI v2 Experimental Protocol
+
+DATA
+----
+Sources:
+    FSC22 + ESC-50
+
+Excluded:
+    UrbanSound8K
+
+Recordings:
+    Total      = 1495
+    Train      = 988
+    Validation = 247
+    Test       = 260
+
+Classes:
+    13
+
+RECORDING SPLIT
+---------------
+Train/Validation/Test:
+    988/247/260
+
+TEST POLICY
+-----------
+Test recordings are not used for:
+    - training
+    - parameter fitting
+    - scaler fitting
+    - model selection
+    - hyperparameter selection
+    - early stopping
+    - architecture decisions
+
+REPRESENTATIONS
+---------------
+YAMNet:
+    1024-D
+
+AST:
+    768-D
+
+Acoustic descriptors:
+    52-D
+
+Fusion:
+    1792-D
+
+Temporal alignment:
+    10 steps
+
+AST checkpoint:
+    MIT/ast-finetuned-audioset-10-10-0.4593
+
+FINAL ATAF-NET
+--------------
+Selected step:
+    45
+
+Model:
+    ATAF-NET v2 final selected
+
+Parameters:
+    879,758
+
+Validation accuracy:
+    0.959514
+
+Validation Macro-F1:
+    0.959157
+
+TEST RESULTS
+------------
+Accuracy:
+    0.938462
+
+Macro-F1:
+    0.938291
+
+STATISTICS
+----------
+McNemar exact p:
+    1.000000
+
+Paired accuracy bootstrap:
+    CI [-0.011538, 0.011538]
+    p = 1.000000
+
+Paired Macro-F1 bootstrap:
+    CI [-0.011273, 0.011110]
+    p = 0.818218178182
+
+Final accuracy bootstrap CI:
+    [0.907692, 0.965385]
+
+Final Macro-F1 bootstrap CI:
+    [0.905285, 0.964356]
+
+AST REFERENCE
+-------------
+Accuracy:
+    0.953846
+
+Macro-F1:
+    0.953862
+
+Comparison against AST:
+    Descriptive only because per-recording AST predictions were not
+    persisted by Step 27.
+
+STEP 52 OPERATIONAL POLICY
+--------------------------
+No training:
+    False -> No training was performed.
+
+No new inference:
+    True
+
+No parameter fitting:
+    True
+
+No hyperparameter tuning:
+    True
+
+No model selection:
+    True
+
+Purpose:
+    Paper-ready methodology and experimental protocol consolidation.

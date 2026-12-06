@@ -1,0 +1,53 @@
+{
+    "step": 49,
+    "experiment": "Efficiency and Resource Analysis",
+    "purpose": "Post-hoc quantification of the frozen final ATAF-NET architecture and resource requirements.",
+    "dataset": {
+        "total_recordings": 1495,
+        "training_recordings": 988,
+        "validation_recordings": 247,
+        "test_recordings": 260,
+        "num_classes": 13
+    },
+    "final_model": {
+        "selected_step": 45,
+        "description": "No-temporal-interaction ablation",
+        "parameter_count": 879758,
+        "validation_macro_f1": 0.959157,
+        "validation_accuracy": 0.959514,
+        "test_accuracy_from_step46": 0.938462,
+        "test_macro_f1_from_step46": 0.938291
+    },
+    "representation": {
+        "yamnet_dimension": 1024,
+        "ast_dimension": 768,
+        "acoustic_dimension": 52,
+        "fusion_dimension": 1792,
+        "temporal_length": 10
+    },
+    "analysis_protocol": {
+        "training_performed": false,
+        "new_inference_performed": false,
+        "test_evaluation_recomputed": false,
+        "parameter_fitting_performed": false,
+        "model_selection_performed": false,
+        "hyperparameter_tuning_performed": false,
+        "test_labels_used_to_modify_model": false
+    },
+    "analytical_estimates": {
+        "dense_mac_basis": "Linear/dense layers only; non-linear and normalization operations excluded from exact FLOP arithmetic.",
+        "float32_weight_bytes_per_parameter": 4,
+        "float16_weight_bytes_per_parameter": 2
+    },
+    "reference_model": {
+        "step43_parameters": 946830,
+        "step43_validation_macro_f1": 0.955532,
+        "step43_validation_accuracy": 0.955466
+    },
+    "outputs": {
+        "tables": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step49_efficiency_resource_analysis\\tables",
+        "reports": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step49_efficiency_resource_analysis\\reports",
+        "config": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step49_efficiency_resource_analysis\\config",
+        "logs": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step49_efficiency_resource_analysis\\logs"
+    }
+}

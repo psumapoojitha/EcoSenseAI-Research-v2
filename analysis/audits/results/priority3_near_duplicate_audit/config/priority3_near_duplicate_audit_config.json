@@ -1,0 +1,49 @@
+{
+  "analysis_name": "Priority 3B - Cross-Dataset Near-Duplicate Audit",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "frozen_protocol": {
+    "total_recordings": 1495,
+    "train": 988,
+    "validation": 247,
+    "test": 260,
+    "classes": 13,
+    "sources": {
+      "FSC22": 975,
+      "ESC-50": 520
+    }
+  },
+  "representations": {
+    "yamnet_dimension": 1024,
+    "acoustic_dimension": 52,
+    "acoustic_similarity_available": true
+  },
+  "screening": {
+    "top_k": 10,
+    "yamnet_cosine_threshold": 0.98,
+    "acoustic_euclidean_threshold": 3.0,
+    "threshold_interpretation": "screening thresholds only; not independently validated duplicate definitions"
+  },
+  "data_handling": {
+    "training": "no training performed",
+    "scaler_fitting": "no scaler fitting performed",
+    "model_selection": "no model selection performed",
+    "split_modification": "no split modification performed",
+    "test_retraining": "no retraining performed"
+  },
+  "source_schema": {
+    "dataset_column": "resolved_dataset",
+    "source_path_column": "resolved_source_path",
+    "split_source": "Step 22 manifest joined by recording_id"
+  },
+  "step22_embedding_schema": {
+    "path_column": "embedding_path",
+    "path_column_interpretation": "column value is resolved as a filesystem path"
+  },
+  "software": {
+    "python": "3.11.4",
+    "numpy": "1.26.3",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.4.0",
+    "platform": "Windows-10-10.0.26200-SP0"
+  }
+}

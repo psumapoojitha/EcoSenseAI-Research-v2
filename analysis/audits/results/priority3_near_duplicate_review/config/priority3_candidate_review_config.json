@@ -1,0 +1,28 @@
+{
+  "step": "Priority 3C",
+  "name": "Candidate near-duplicate review / adjudication",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "frozen_protocol": {
+    "total_recordings": 1495,
+    "train": 988,
+    "validation": 247,
+    "test": 260,
+    "classes": 13,
+    "dataset_counts": {
+      "FSC22": 975,
+      "ESC-50": 520
+    }
+  },
+  "candidate_counts": {
+    "cross_dataset": 6,
+    "cross_split": 32,
+    "total": 38
+  },
+  "confirmed_identity_count": 0,
+  "important_interpretation": "Representation-level similarity is screening evidence and is not treated as proof of duplicate recording identity.",
+  "no_training": true,
+  "no_model_selection": true,
+  "no_split_modification": true,
+  "no_test_recomputation": true,
+  "no_scaler_refit": true
+}

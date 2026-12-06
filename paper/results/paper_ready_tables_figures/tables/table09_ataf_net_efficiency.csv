@@ -1,0 +1,4 @@
+version,description,parameters,validation_macro_f1,test_accuracy,test_macro_f1,temporal_interaction_block,validation_accuracy,float32_weight_mb,dense_macs_per_recording_estimate,approx_flops_per_recording,parameter_difference_vs_final,parameter_difference_percent_vs_final
+Step 37 / v1,Original ATAF-NET,879758,0.959003,0.938462,0.938406,False,,3.3560104370117188,,,0,0.0
+Step 43 / v2,ATAF-NET with residual depthwise-separable temporal interaction,946830,0.955532,,,True,0.955466,3.611869812011719,6112128.0,12224256.0,67072,7.623914758376736
+Step 45 / final,No-temporal-interaction ablation; final selected model,879758,0.959157,0.938462,0.938291,False,0.959514,3.3560104370117188,5449088.0,10898176.0,0,0.0

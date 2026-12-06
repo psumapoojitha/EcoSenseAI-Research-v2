@@ -1,0 +1,14 @@
+class,ast_accuracy,ataf_net_accuracy,accuracy_difference,difference_percentage_points,ataf_better,ast_better,tie,comparison
+chainsaw,1.0,1.0,0.0,0.0,False,False,True,Equal
+chirping_birds,1.0,0.95,-0.050000000000000044,-5.000000000000004,False,True,False,AST stronger
+clapping,1.0,0.95,-0.050000000000000044,-5.000000000000004,False,True,False,AST stronger
+fireworks,0.95,0.95,0.0,0.0,False,False,True,Equal
+footsteps,0.85,0.8,-0.04999999999999993,-4.999999999999993,False,True,False,AST stronger
+frog,0.85,0.9,0.050000000000000044,5.000000000000004,True,False,False,ATAF-NET stronger
+hand_saw,1.0,1.0,0.0,0.0,False,False,True,Equal
+helicopter,1.0,1.0,0.0,0.0,False,False,True,Equal
+insects,0.9,0.9,0.0,0.0,False,False,True,Equal
+rain,0.95,0.95,0.0,0.0,False,False,True,Equal
+thunderstorm,1.0,0.9,-0.09999999999999998,-9.999999999999998,False,True,False,AST stronger
+water_drops,1.0,1.0,0.0,0.0,False,False,True,Equal
+wind,0.9,0.9,0.0,0.0,False,False,True,Equal

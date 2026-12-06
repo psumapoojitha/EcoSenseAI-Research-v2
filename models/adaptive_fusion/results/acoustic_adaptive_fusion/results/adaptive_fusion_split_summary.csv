@@ -1,0 +1,4 @@
+split,n_samples,yamnet_dimension,ast_dimension,acoustic_dimension,fusion_dimension
+train,988,1024,768,52,1792
+validation,247,1024,768,52,1792
+test,260,1024,768,52,1792

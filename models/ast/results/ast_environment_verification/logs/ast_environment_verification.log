@@ -1,0 +1,228 @@
+EcoSense-AI v2 - STEP 26
+[2026-08-28 12:37:24] 
+[2026-08-28 12:37:24] ======================================================================
+[2026-08-28 12:37:24] DIRECTORY VERIFICATION
+[2026-08-28 12:37:24] ======================================================================
+[2026-08-28 12:37:24] PASS: Project root exists.
+[2026-08-28 12:37:24] PASS: Step 23 directory exists.
+[2026-08-28 12:37:24] PASS: Step 24 directory exists.
+[2026-08-28 12:37:24] PASS: Step 26 output directories are ready.
+[2026-08-28 12:37:24] 
+[2026-08-28 12:37:24] ======================================================================
+[2026-08-28 12:37:24] DEPENDENCY VERIFICATION
+[2026-08-28 12:37:24] ======================================================================
+[2026-08-28 12:37:24] Python version: 3.11.4
+[2026-08-28 12:37:24] NumPy version: 1.26.3
+[2026-08-28 12:37:24] Pandas version: 2.3.3
+[2026-08-28 12:37:26] PyTorch version: 2.13.0+cpu
+[2026-08-28 12:37:29] Transformers version: 5.16.1
+[2026-08-28 12:37:29] librosa version: 0.11.0
+[2026-08-28 12:37:29] soundfile version: 0.13.1
+[2026-08-28 12:37:29] PASS: Required AST verification dependencies are available.
+[2026-08-28 12:37:29] 
+[2026-08-28 12:37:29] ======================================================================
+[2026-08-28 12:37:29] AST MODEL IMPORT VERIFICATION
+[2026-08-28 12:37:29] ======================================================================
+[2026-08-28 12:37:33] PASS: Required Hugging Face AST classes imported.
+[2026-08-28 12:37:33] 
+[2026-08-28 12:37:33] ======================================================================
+[2026-08-28 12:37:33] AST MODEL IDENTIFICATION
+[2026-08-28 12:37:33] ======================================================================
+[2026-08-28 12:37:33] AST model checkpoint: MIT/ast-finetuned-audioset-10-10-0.4593
+[2026-08-28 12:37:33] The selected checkpoint is the pretrained AST model fine-tuned on AudioSet.
+[2026-08-28 12:37:33] PASS: Exact AST checkpoint identified.
+[2026-08-28 12:37:33] 
+[2026-08-28 12:37:33] ======================================================================
+[2026-08-28 12:37:33] LOADING AST FEATURE EXTRACTOR
+[2026-08-28 12:37:33] ======================================================================
+[2026-08-28 12:37:34] PASS: AST feature extractor loaded successfully.
+[2026-08-28 12:37:34] 
+[2026-08-28 12:37:34] ======================================================================
+[2026-08-28 12:37:34] LOADING AST MODEL CONFIGURATION
+[2026-08-28 12:37:34] ======================================================================
+[2026-08-28 12:37:34] PASS: AST model configuration loaded.
+[2026-08-28 12:37:34] 
+[2026-08-28 12:37:34] ======================================================================
+[2026-08-28 12:37:34] AST INPUT SPECIFICATION
+[2026-08-28 12:37:34] ======================================================================
+[2026-08-28 12:37:34] Sampling rate: 16000
+[2026-08-28 12:37:34] Mel bins: 128
+[2026-08-28 12:37:34] Maximum temporal length: 1024
+[2026-08-28 12:37:34] Normalize: True
+[2026-08-28 12:37:34] Normalization mean: -4.2677393
+[2026-08-28 12:37:34] Normalization std: 4.5689974
+[2026-08-28 12:37:34] PASS: AST input specification verified.
+[2026-08-28 12:37:34] 
+[2026-08-28 12:37:34] ======================================================================
+[2026-08-28 12:37:34] AST MODEL CONFIGURATION VERIFICATION
+[2026-08-28 12:37:34] ======================================================================
+[2026-08-28 12:37:34] Hidden size: 768
+[2026-08-28 12:37:34] Hidden layers: 12
+[2026-08-28 12:37:34] Attention heads: 12
+[2026-08-28 12:37:34] Patch size: 16
+[2026-08-28 12:37:34] Frequency stride: 10
+[2026-08-28 12:37:34] Time stride: 10
+[2026-08-28 12:37:34] Model Mel bins: 128
+[2026-08-28 12:37:34] Model maximum length: 1024
+[2026-08-28 12:37:34] PASS: AST model configuration is compatible with the feature extractor.
+[2026-08-28 12:37:34] 
+[2026-08-28 12:37:34] ======================================================================
+[2026-08-28 12:37:34] AST MODEL LOAD VERIFICATION
+[2026-08-28 12:37:34] ======================================================================
+[2026-08-28 12:38:16] Total AST parameters: 86594063
+[2026-08-28 12:38:16] Trainable parameters at verification stage: 86594063
+[2026-08-28 12:38:16] PASS: Pretrained AST model loaded successfully.
+[2026-08-28 12:38:16] 
+[2026-08-28 12:38:16] ======================================================================
+[2026-08-28 12:38:16] DISCOVERING DATASET MANIFEST
+[2026-08-28 12:38:16] ======================================================================
+[2026-08-28 12:38:17] Candidate manifests:
+[2026-08-28 12:38:17]   C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+[2026-08-28 12:38:17]   C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+[2026-08-28 12:38:17] Selected experimental manifest: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+[2026-08-28 12:38:17] 
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] LOADING EXPERIMENTAL MANIFEST
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] Manifest rows: 1495
+[2026-08-28 12:38:17] Manifest columns: ['recording_id', 'source_filename', 'unified_class', 'split', 'cache_path', 'embedding_path', 'yamnet_embedding_frames', 'yamnet_embedding_dimension', 'embedding_pooling', 'embedding_min', 'embedding_max', 'embedding_mean', 'embedding_std', 'status']
+[2026-08-28 12:38:17] PASS: Manifest contains exactly 1495 recordings.
+[2026-08-28 12:38:17] 
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] RECORDING ID VERIFICATION
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] Unique recording identities: 1495
+[2026-08-28 12:38:17] PASS: All recording identities are unique.
+[2026-08-28 12:38:17] 
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] CLASS VERIFICATION
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] Number of classes: 13
+[2026-08-28 12:38:17] Classes: ['chainsaw', 'chirping_birds', 'clapping', 'fireworks', 'footsteps', 'frog', 'hand_saw', 'helicopter', 'insects', 'rain', 'thunderstorm', 'water_drops', 'wind']
+[2026-08-28 12:38:17] PASS: Exactly the expected 13 classes are present.
+[2026-08-28 12:38:17] 
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] SPLIT VERIFICATION
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] Split counts: {'train': 988, 'test': 260, 'validation': 247}
+[2026-08-28 12:38:17] train: actual=988, expected=988
+[2026-08-28 12:38:17] validation: actual=247, expected=247
+[2026-08-28 12:38:17] test: actual=260, expected=260
+[2026-08-28 12:38:17] PASS: Fixed experimental split verified.
+[2026-08-28 12:38:17] 
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] RECORDING ISOLATION VERIFICATION
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] PASS: No recording overlap between train, validation and test.
+[2026-08-28 12:38:17] PASS: Recording isolation verified.
+[2026-08-28 12:38:17] 
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] IDENTIFYING AUDIO INPUT PATH
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] Audio/cache path column identified: cache_path
+[2026-08-28 12:38:17] 
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:17] DISCOVERING SAMPLE AUDIO FILE
+[2026-08-28 12:38:17] ======================================================================
+[2026-08-28 12:38:19] Audio files discovered: 6050
+[2026-08-28 12:38:19] Selected sample audio: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50\audio\1-100032-A-0.wav
+[2026-08-28 12:38:19] 
+[2026-08-28 12:38:19] ======================================================================
+[2026-08-28 12:38:19] AUDIO INPUT VERIFICATION
+[2026-08-28 12:38:19] ======================================================================
+[2026-08-28 12:38:19] Original sample rate: 44100 Hz
+[2026-08-28 12:38:19] Original waveform shape: (220500,)
+[2026-08-28 12:38:19] Original waveform dtype: float32
+[2026-08-28 12:38:19] Verification waveform shape: (220500,)
+[2026-08-28 12:38:19] 
+[2026-08-28 12:38:19] ======================================================================
+[2026-08-28 12:38:19] RESAMPLING VERIFICATION COPY
+[2026-08-28 12:38:19] ======================================================================
+[2026-08-28 12:38:19] Resampling verification copy from 44100 Hz to 16000 Hz.
+[2026-08-28 12:38:23] Verification sample rate: 16000 Hz
+[2026-08-28 12:38:23] Verification waveform samples: 80000
+[2026-08-28 12:38:23] PASS: Audio can be prepared at the AST-required 16 kHz sampling rate.
+[2026-08-28 12:38:23] 
+[2026-08-28 12:38:23] ======================================================================
+[2026-08-28 12:38:23] AST INPUT COMPATIBILITY TEST
+[2026-08-28 12:38:23] ======================================================================
+[2026-08-28 12:38:23] AST input keys: ['input_values']
+[2026-08-28 12:38:23] AST input tensor shape: (1, 1024, 128)
+[2026-08-28 12:38:23] AST input tensor dtype: torch.float32
+[2026-08-28 12:38:23] PASS: AST input tensor has the expected [batch, time, mel] structure.
+[2026-08-28 12:38:23] 
+[2026-08-28 12:38:23] ======================================================================
+[2026-08-28 12:38:23] AST FORWARD-PASS VERIFICATION
+[2026-08-28 12:38:23] ======================================================================
+[2026-08-28 12:38:23] Verification device: cpu
+[2026-08-28 12:38:25] AST logits shape: (1, 527)
+[2026-08-28 12:38:25] AST logits dtype: torch.float32
+[2026-08-28 12:38:25] PASS: AST forward pass completed successfully.
+[2026-08-28 12:38:25] 
+[2026-08-28 12:38:25] ======================================================================
+[2026-08-28 12:38:25] AST REPRESENTATION COMPATIBILITY TEST
+[2026-08-28 12:38:25] ======================================================================
+[2026-08-28 12:38:26] Last hidden state shape: (1, 1214, 768)
+[2026-08-28 12:38:26] Last hidden state dtype: torch.float32
+[2026-08-28 12:38:26] AST hidden representation dimension: 768
+[2026-08-28 12:38:26] AST hidden representation tokens: 1214
+[2026-08-28 12:38:26] PASS: AST hidden representation is numerically valid.
+[2026-08-28 12:38:26] 
+[2026-08-28 12:38:26] ======================================================================
+[2026-08-28 12:38:26] EXPERIMENTAL PROTOCOL VERIFICATION
+[2026-08-28 12:38:26] ======================================================================
+[2026-08-28 12:38:26] AST model is used in evaluation mode only.
+[2026-08-28 12:38:26] No AST parameters were trained in Step 26.
+[2026-08-28 12:38:26] No classifier was trained in Step 26.
+[2026-08-28 12:38:26] No validation metric was used for model selection.
+[2026-08-28 12:38:26] No test metric was calculated.
+[2026-08-28 12:38:26] No test recording was used for model selection.
+[2026-08-28 12:38:26] No test recording was used for training.
+[2026-08-28 12:38:26] PASS: Step 26 does not perform model training or selection.
+[2026-08-28 12:38:26] 
+[2026-08-28 12:38:26] ======================================================================
+[2026-08-28 12:38:26] SOURCE ARTIFACT PROTECTION VERIFICATION
+[2026-08-28 12:38:26] ======================================================================
+[2026-08-28 12:38:26] Step 26 operates on an in-memory verification copy of the selected audio.
+[2026-08-28 12:38:26] Original audio files are not written.
+[2026-08-28 12:38:26] Original dataset split files are not written.
+[2026-08-28 12:38:26] Existing YAMNet embeddings are not written.
+[2026-08-28 12:38:26] Existing Log-Mel feature caches are not written.
+[2026-08-28 12:38:26] PASS: Existing experiment artifacts remain protected.
+[2026-08-28 12:38:26] 
+[2026-08-28 12:38:26] ======================================================================
+[2026-08-28 12:38:26] FINAL OUTPUT VERIFICATION
+[2026-08-28 12:38:26] ======================================================================
+[2026-08-28 12:38:26] PASS: Output file exists: step26_environment_info.csv
+[2026-08-28 12:38:26] PASS: Output file exists: step26_ast_model_info.csv
+[2026-08-28 12:38:26] PASS: Output file exists: step26_ast_input_specification.csv
+[2026-08-28 12:38:26] PASS: Output file exists: step26_dataset_compatibility.csv
+[2026-08-28 12:38:26] PASS: Output file exists: step26_input_test_results.csv
+[2026-08-28 12:38:26] PASS: Output file exists: step26_ast_environment_input_config.json
+[2026-08-28 12:38:26] PASS: Output file exists: step26_ast_environment_input_verification.log
+[2026-08-28 12:38:26] 
+[2026-08-28 12:38:26] ======================================================================
+[2026-08-28 12:38:26] STEP 26 FINAL RESULT
+[2026-08-28 12:38:26] ======================================================================
+[2026-08-28 12:38:26] PASS: AST environment verified.
+[2026-08-28 12:38:26] PASS: AST checkpoint verified: MIT/ast-finetuned-audioset-10-10-0.4593
+[2026-08-28 12:38:26] PASS: AST feature extractor verified.
+[2026-08-28 12:38:26] PASS: AST sampling rate verified: 16000 Hz.
+[2026-08-28 12:38:26] PASS: AST Mel-bin count verified: 128.
+[2026-08-28 12:38:26] PASS: AST temporal input length verified: 1024.
+[2026-08-28 12:38:26] PASS: AST AudioSet normalization verified.
+[2026-08-28 12:38:26] PASS: Pretrained AST model loaded successfully.
+[2026-08-28 12:38:26] PASS: AST forward-pass compatibility verified.
+[2026-08-28 12:38:26] PASS: Fixed 1495-recording dataset verified.
+[2026-08-28 12:38:26] PASS: Fixed split verified: 988 / 247 / 260.
+[2026-08-28 12:38:26] PASS: 13-class configuration verified.
+[2026-08-28 12:38:26] PASS: Recording isolation verified.
+[2026-08-28 12:38:26] PASS: No training performed.
+[2026-08-28 12:38:26] PASS: No test-set evaluation performed.
+[2026-08-28 12:38:26] PASS: Existing dataset artifacts were not modified.
+[2026-08-28 12:38:26] 
+[2026-08-28 12:38:26] Output directory:
+[2026-08-28 12:38:26] C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step26_ast_environment_input_verification
+[2026-08-28 12:38:26] 
+[2026-08-28 12:38:26] Step 26 is complete.
+[2026-08-28 12:38:26] ======================================================================

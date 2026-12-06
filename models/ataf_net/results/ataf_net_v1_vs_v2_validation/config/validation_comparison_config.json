@@ -1,0 +1,14 @@
+{
+    "step": 44,
+    "purpose": "Frozen validation comparison of Step 37 ATAF-NET v1 vs Step 43 ATAF-NET v2 Temporal Interaction",
+    "seed": 42,
+    "validation_recordings": 247,
+    "test_recordings": 260,
+    "test_loaded": false,
+    "test_evaluated": false,
+    "primary_metric": "validation_macro_f1",
+    "device": "cpu",
+    "step37_model": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step37_ataf_net\\models\\step37_best_ataf_net_model.pt",
+    "step43_model": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step43_ataf_net_v2_temporal_interaction\\models\\step43_best_ataf_net_model.pt",
+    "output_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step44_ataf_net_v1_vs_v2_validation_comparison"
+}

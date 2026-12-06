@@ -1,0 +1,52 @@
+{
+  "experiment": "Priority 2 - Complete 52-dimensional acoustic descriptor specification",
+  "status": "documentation_and_verification_only",
+  "no_new_feature_extraction": true,
+  "no_new_scaler_fitting": true,
+  "no_model_training": true,
+  "no_model_selection": true,
+  "dataset": {
+    "total_recordings": 1495,
+    "train_recordings": 988,
+    "validation_recordings": 247,
+    "test_recordings": 260,
+    "classes": 13
+  },
+  "audio_protocol": {
+    "sample_rate_hz": 16000,
+    "duration_seconds": 5.0,
+    "waveform_samples": 80000
+  },
+  "descriptor_protocol": {
+    "total_dimensions": 52,
+    "mfcc_coefficients": 13,
+    "mfcc_dimensions": 26,
+    "spectral_descriptor_dimensions": 12,
+    "spectral_contrast_bands": 7,
+    "spectral_contrast_dimensions": 14,
+    "n_fft": 1024,
+    "hop_length": 160,
+    "win_length": 400,
+    "spectral_rolloff_percent": 0.85,
+    "aggregation": "mean_and_standard_deviation_over_frames",
+    "normalization": "Step 33 training-only standardization"
+  },
+  "source_artifacts": {
+    "step31_feature_matrix": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\features\\step31_acoustic_descriptor_matrix.npy",
+    "step31_feature_names": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\features\\step31_acoustic_descriptor_names.csv",
+    "step31_feature_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\results\\step31_acoustic_descriptor_manifest.csv",
+    "step31_feature_statistics": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\results\\step31_acoustic_descriptor_statistics.csv",
+    "step31_config": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\config\\step31_acoustic_descriptor_config.json",
+    "step33_scaler_parameters": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\results\\step33_training_scaler_parameters.csv",
+    "step33_config": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\config\\step33_acoustic_feature_scaling_config.json"
+  },
+  "resolved_scaler_columns": {
+    "feature_index": "feature_index",
+    "feature_name": "feature_name",
+    "mean": "training_mean",
+    "std": "training_std",
+    "fit_samples": "fit_samples",
+    "fit_split": "fit_split"
+  },
+  "generated_at": "2026-09-22T11:01:31.525042"
+}

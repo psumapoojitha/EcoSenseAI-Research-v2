@@ -1,0 +1,31 @@
+EcoSense-AI v2 - PRIORITY 3
+Cross-Dataset / Source-Level Leakage Analysis
+
+Analysis-only step.
+No training, model selection, scaler fitting, split modification, or test-set tuning was performed.
+
+FROZEN PROTOCOL
+Total recordings: 1495
+Train: 988
+Validation: 247
+Test: 260
+Classes: 13
+
+SOURCE ATTRIBUTION
+Complete: False
+
+SOURCE DATASET COUNTS
+source_dataset  recordings
+         FSC22         973
+
+FILENAME COLLISIONS
+Cross-dataset filename collision groups: 0
+
+BYTE-IDENTICAL CROSS-DATASET AUDIO
+Cross-dataset SHA-256 duplicate groups: 0
+
+MANIFEST IDENTITY COLLISIONS
+Duplicate manifest identity groups: 2
+
+INTERPRETATION
+Complete source attribution was not established. No dataset membership was guessed. The unresolved or ambiguous records are reported separately.

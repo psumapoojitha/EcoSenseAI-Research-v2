@@ -1,0 +1,11 @@
+true_class,predicted_class,count
+frog,water_drops,2
+wind,thunderstorm,2
+fireworks,thunderstorm,1
+footsteps,fireworks,1
+footsteps,insects,1
+footsteps,water_drops,1
+frog,insects,1
+insects,chirping_birds,1
+insects,wind,1
+rain,thunderstorm,1

@@ -1,0 +1,122 @@
+2026-09-28 12:42:53,727 | INFO | ========================================================================
+2026-09-28 12:42:53,727 | INFO | Priority 3B - Cross-Dataset Near-Duplicate Audit
+2026-09-28 12:42:53,727 | INFO | ========================================================================
+2026-09-28 12:42:53,727 | INFO | Python version: 3.11.4
+2026-09-28 12:42:53,727 | INFO | NumPy version: 1.26.3
+2026-09-28 12:42:53,727 | INFO | Pandas version: 2.3.3
+2026-09-28 12:42:53,727 | INFO | scikit-learn version: 1.4.0
+2026-09-28 12:42:53,727 | INFO | ========================================================================
+2026-09-28 12:42:53,727 | INFO | INITIALIZING OUTPUT DIRECTORIES
+2026-09-28 12:42:53,727 | INFO | ========================================================================
+2026-09-28 12:42:53,727 | INFO | ========================================================================
+2026-09-28 12:42:53,727 | INFO | VERIFYING PROJECT ROOT
+2026-09-28 12:42:53,727 | INFO | ========================================================================
+2026-09-28 12:42:53,727 | INFO | PASS | Project root verified: C:\Users\sumap\Desktop\EcoSense-AI_Research
+2026-09-28 12:42:53,727 | INFO | ========================================================================
+2026-09-28 12:42:53,727 | INFO | LOADING FROZEN STEP 22 YAMNET MANIFEST
+2026-09-28 12:42:53,727 | INFO | ========================================================================
+2026-09-28 12:42:53,727 | INFO | Step 22 YAMNet embedding manifest located: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step22_yamnet_embeddings\yamnet_embedding_manifest.csv
+2026-09-28 12:42:53,749 | INFO | Step 22 rows: 1495
+2026-09-28 12:42:53,749 | INFO | Step 22 split counts: {'train': 988, 'test': 260, 'validation': 247}
+2026-09-28 12:42:53,750 | INFO | PASS | Step 22 manifest validation
+2026-09-28 12:42:53,750 | INFO | ========================================================================
+2026-09-28 12:42:53,750 | INFO | RESOLVING FROZEN STEP 22 EMBEDDING PATHS
+2026-09-28 12:42:53,750 | INFO | ========================================================================
+2026-09-28 12:42:53,797 | INFO | Resolved embedding paths: 250/1495
+2026-09-28 12:42:53,845 | INFO | Resolved embedding paths: 500/1495
+2026-09-28 12:42:53,880 | INFO | Resolved embedding paths: 750/1495
+2026-09-28 12:42:53,930 | INFO | Resolved embedding paths: 1000/1495
+2026-09-28 12:42:53,980 | INFO | Resolved embedding paths: 1250/1495
+2026-09-28 12:42:54,030 | INFO | Resolved Step 22 embedding paths: 1495/1495
+2026-09-28 12:42:54,030 | INFO | PASS | All Step 22 embedding paths resolved
+2026-09-28 12:42:54,030 | INFO | ========================================================================
+2026-09-28 12:42:54,030 | INFO | LOADING PRIORITY 3A EXACT SOURCE ATTRIBUTION
+2026-09-28 12:42:54,030 | INFO | ========================================================================
+2026-09-28 12:42:54,030 | INFO | Priority 3A source attribution table located: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis\tables\priority3_source_attribution.csv
+2026-09-28 12:42:54,052 | INFO | Priority 3A resolution statuses: {'resolved': 1495}
+2026-09-28 12:42:54,052 | INFO | Priority 3A source dataset counts: {'FSC22': 975, 'ESC-50': 520}
+2026-09-28 12:42:54,054 | INFO | PASS | Priority 3A complete source attribution
+2026-09-28 12:42:54,054 | INFO | PASS | Step 22 / Priority 3A recording identity alignment
+2026-09-28 12:42:54,054 | INFO | ========================================================================
+2026-09-28 12:42:54,054 | INFO | VERIFYING FROZEN SOURCE AUDIO PATHS
+2026-09-28 12:42:54,054 | INFO | ========================================================================
+2026-09-28 12:42:54,143 | INFO | Verified source audio paths: 250/1495
+2026-09-28 12:42:54,234 | INFO | Verified source audio paths: 500/1495
+2026-09-28 12:42:54,325 | INFO | Verified source audio paths: 750/1495
+2026-09-28 12:42:54,403 | INFO | Verified source audio paths: 1000/1495
+2026-09-28 12:42:54,472 | INFO | Verified source audio paths: 1250/1495
+2026-09-28 12:42:54,543 | INFO | Verified source audio paths: 1495/1495
+2026-09-28 12:42:54,544 | INFO | PASS | All 1,495 resolved source audio paths exist
+2026-09-28 12:42:54,546 | INFO | ========================================================================
+2026-09-28 12:42:54,547 | INFO | LOADING EXISTING FROZEN STEP 22 YAMNET EMBEDDINGS
+2026-09-28 12:42:54,547 | INFO | ========================================================================
+2026-09-28 12:42:54,580 | INFO | Loaded YAMNet embeddings: 250/1495
+2026-09-28 12:42:54,629 | INFO | Loaded YAMNet embeddings: 500/1495
+2026-09-28 12:42:54,684 | INFO | Loaded YAMNet embeddings: 750/1495
+2026-09-28 12:42:54,729 | INFO | Loaded YAMNet embeddings: 1000/1495
+2026-09-28 12:42:54,768 | INFO | Loaded YAMNet embeddings: 1250/1495
+2026-09-28 12:42:54,823 | INFO | Loaded YAMNet embeddings: 1495/1495
+2026-09-28 12:42:54,823 | INFO | Frozen YAMNet matrix shape: (1495, 1024)
+2026-09-28 12:42:54,823 | INFO | PASS | Frozen Step 22 YAMNet embeddings loaded
+2026-09-28 12:42:54,823 | INFO | ========================================================================
+2026-09-28 12:42:54,829 | INFO | LOCATING FROZEN STEP 33 ACOUSTIC REPRESENTATION
+2026-09-28 12:42:54,829 | INFO | ========================================================================
+2026-09-28 12:42:54,938 | INFO | Step 33 scaled acoustic matrix: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\features\step33_scaled_acoustic_feature_matrix.npy
+2026-09-28 12:42:54,938 | INFO | Step 33 scaled acoustic manifest: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\results\step33_scaled_acoustic_feature_manifest.csv
+2026-09-28 12:42:54,938 | INFO | Step 33 acoustic config: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step33_acoustic_feature_scaling\config\step33_acoustic_feature_scaling_config.json
+2026-09-28 12:42:54,946 | INFO | Frozen acoustic matrix shape: (1495, 52)
+2026-09-28 12:42:54,946 | INFO | PASS | Frozen Step 33 acoustic features loaded and aligned to Step 22 identity order
+2026-09-28 12:42:54,946 | INFO | ========================================================================
+2026-09-28 12:42:54,946 | INFO | LOADING PRIORITY 3A EXACT-DUPLICATE BASELINE
+2026-09-28 12:42:54,946 | INFO | ========================================================================
+2026-09-28 12:42:54,947 | INFO | WARNING | Priority 3A source hash inventory not found under C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis
+2026-09-28 12:42:54,949 | INFO | WARNING | Priority 3A source hash inventory not found under C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_cross_dataset_leakage_analysis
+2026-09-28 12:42:54,951 | INFO | Priority 3A source hash inventory rows: 4025
+2026-09-28 12:42:54,951 | INFO | WARNING | Could not safely reuse Priority 3A hash inventory: Could not resolve required source hash recording ID column. Candidates: ['recording_id', 'id']. Available columns: ['dataset', 'source_path', 'source_filename', 'file_size_bytes', 'sha256']
+2026-09-28 12:42:54,951 | INFO | Priority 3A hash inventory could not be reused. Computing SHA-256 for the frozen 1,495 recordings.
+2026-09-28 12:42:55,581 | INFO | Computed source SHA-256: 250/1495
+2026-09-28 12:42:56,183 | INFO | Computed source SHA-256: 500/1495
+2026-09-28 12:42:56,823 | INFO | Computed source SHA-256: 750/1495
+2026-09-28 12:42:57,409 | INFO | Computed source SHA-256: 1000/1495
+2026-09-28 12:42:57,907 | INFO | Computed source SHA-256: 1250/1495
+2026-09-28 12:42:58,440 | INFO | Computed source SHA-256: 1495/1495
+2026-09-28 12:42:58,460 | INFO | Saved exact duplicate audit: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_exact_duplicate_audit.csv
+2026-09-28 12:42:58,460 | INFO | ========================================================================
+2026-09-28 12:42:58,461 | INFO | CROSS-DATASET NEAR-DUPLICATE SCREENING
+2026-09-28 12:42:58,461 | INFO | ========================================================================
+2026-09-28 12:42:58,461 | INFO | FSC22 recordings in frozen population: 975
+2026-09-28 12:42:58,461 | INFO | ESC-50 recordings in frozen population: 520
+2026-09-28 12:43:51,042 | INFO | Unique cross-dataset candidate pairs after top-10 union: 22385
+2026-09-28 12:43:51,167 | INFO | Saved cross-dataset screening table: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_cross_dataset_nearest_neighbors.csv
+2026-09-28 12:43:51,167 | INFO | Saved cross-dataset candidate table: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_cross_dataset_near_duplicate_candidates.csv
+2026-09-28 12:43:51,167 | INFO | ========================================================================
+2026-09-28 12:43:51,167 | INFO | CROSS-SPLIT NEAR-DUPLICATE SCREENING
+2026-09-28 12:43:51,167 | INFO | ========================================================================
+2026-09-28 12:43:51,167 | INFO | Screening FSC22_train_vs_validation: 676 x 143
+2026-09-28 12:44:23,775 | INFO | Screening FSC22_train_vs_test: 676 x 156
+2026-09-28 12:44:58,489 | INFO | Screening FSC22_validation_vs_test: 143 x 156
+2026-09-28 12:45:00,011 | INFO | Screening ESC-50_train_vs_validation: 312 x 104
+2026-09-28 12:45:09,444 | INFO | Screening ESC-50_train_vs_test: 312 x 104
+2026-09-28 12:45:19,665 | INFO | Screening ESC-50_validation_vs_test: 104 x 104
+2026-09-28 12:45:21,106 | INFO | Saved cross-split screening table: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_cross_split_nearest_neighbors.csv
+2026-09-28 12:45:21,106 | INFO | Saved cross-split candidate table: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_cross_split_near_duplicate_candidates.csv
+2026-09-28 12:45:21,125 | INFO | Saved summary: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_near_duplicate_summary.csv
+2026-09-28 12:45:21,125 | INFO | ========================================================================
+2026-09-28 12:45:21,125 | INFO | EXPORTING SOURCE ATTRIBUTION AUDIT TABLE
+2026-09-28 12:45:21,126 | INFO | ========================================================================
+2026-09-28 12:45:21,132 | INFO | Saved source attribution audit: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_source_attribution_audit.csv
+2026-09-28 12:45:21,144 | INFO | Saved verification table: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\tables\priority3_verification.csv
+2026-09-28 12:45:21,144 | INFO | PASS | Priority 3B verification
+2026-09-28 12:45:21,167 | INFO | Saved configuration: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\config\priority3_near_duplicate_audit_config.json
+2026-09-28 12:45:21,167 | INFO | Saved report: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit\reports\priority3_near_duplicate_audit_report.txt
+2026-09-28 12:45:21,167 | INFO | ========================================================================
+2026-09-28 12:45:21,167 | INFO | PRIORITY 3B COMPLETE
+2026-09-28 12:45:21,167 | INFO | ========================================================================
+2026-09-28 12:45:21,173 | INFO | Exact cross-dataset duplicate groups: 0
+2026-09-28 12:45:21,173 | INFO | Exact cross-split duplicate groups: 0
+2026-09-28 12:45:21,173 | INFO | Cross-dataset screened pairs: 22385
+2026-09-28 12:45:21,173 | INFO | Cross-dataset dual-representation candidates: 6
+2026-09-28 12:45:21,173 | INFO | Cross-split screened pairs: 37789
+2026-09-28 12:45:21,173 | INFO | Cross-split dual-representation candidates: 32
+2026-09-28 12:45:21,173 | INFO | Output directory: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority3_near_duplicate_audit
+2026-09-28 12:45:21,173 | INFO | PASS | Priority 3B completed successfully.

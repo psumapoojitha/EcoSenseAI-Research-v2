@@ -1,0 +1,64 @@
+Priority 3A - Exact Source Identity Resolution
+========================================================================
+Generated: 2026-09-25T13:29:50.486581
+
+PURPOSE
+Resolve the frozen Step 22 recording IDs to the original FSC22 or ESC-50 source audio files.
+
+FROZEN DATASET PROTOCOL
+Total recordings: 1495
+Train: 988
+Validation: 247
+Test: 260
+Classes: 13
+
+SOURCE ROOTS
+FSC22: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\FSC22
+ESC-50: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50
+
+EXACT CACHE IDENTITY RULE
+SHA-1 of str(Path(audio_path).resolve()) encoded as UTF-8.
+The resulting 40-character hexadecimal digest is matched against Step 22 recording_id.
+
+STEP 22 SOURCE_FILENAME METADATA
+Missing source_filename values: 520
+Missing source_filename values do not prevent exact recording_id-based source resolution.
+
+SOURCE ATTRIBUTION
+Resolved: 1495
+Unresolved: 0
+Ambiguous: 0
+Overall status: complete
+
+CROSS-DATASET CONTENT AUDIT
+FSC22 audio files hashed: 2025
+ESC-50 audio files hashed: 2000
+All duplicate SHA-256 groups: 1
+Cross-dataset identical SHA-256 groups: 0
+Cross-dataset filename collisions: 0
+
+STEP 27 IDENTITY CHECK
+Manifest found: False
+Rows: None
+Identity population matches Step 22: None
+
+VERIFICATION
+PASS: step22_row_count | expected=1495 | observed=1495
+PASS: step22_unique_recording_ids | expected=1495 | observed=1495
+PASS: step22_class_count | expected=13 | observed=13
+PASS: step22_train_count | expected=988 | observed=988
+PASS: step22_validation_count | expected=247 | observed=247
+PASS: step22_test_count | expected=260 | observed=260
+PASS: fsc22_root_exists | expected=True | observed=True
+PASS: esc50_root_exists | expected=True | observed=True
+PASS: resolved_plus_unresolved_plus_ambiguous | expected=1495 | observed=1495
+PASS: complete_source_attribution | expected=1495 | observed=1495
+PASS: cross_dataset_identical_sha256 | expected=0 | observed=0
+PASS: cross_dataset_filename_collisions | expected=0 | observed=0
+NOT_AVAILABLE: step27_identity_population | expected=True | observed=not checked
+
+INTERPRETATION RULE
+No dataset membership is inferred for unresolved or ambiguous recordings.
+No split is changed and no model-training artifact is modified by this analysis.
+
+FINAL STATUS: COMPLETE SOURCE ATTRIBUTION ESTABLISHED.

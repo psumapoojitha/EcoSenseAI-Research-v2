@@ -1,0 +1,101 @@
+### 4. Methodology
+
+#### 4.1 Dataset and Experimental Protocol
+
+The experimental dataset consists exclusively of FSC22 and ESC-50.
+UrbanSound8K is not used. After applying the frozen common-class
+protocol, the study contains 1495 recordings across
+13 environmental-sound classes: chainsaw, chirping_birds, clapping, fireworks, footsteps, frog, hand_saw, helicopter, insects, rain, thunderstorm, water_drops, wind.
+
+The recordings are divided into 988 training,
+247 validation, and 260 test recordings.
+Partitioning is performed at the recording level, with no recording
+identity overlap across the three subsets. The test subset remains
+untouched throughout training, preprocessing fitting, model selection,
+and hyperparameter development.
+
+#### 4.2 Audio Representations
+
+Three complementary representations are used. YAMNet produces
+1024-dimensional pretrained audio embeddings. For the YAMNet baseline,
+the temporal frame embeddings are mean pooled to produce a
+recording-level vector. For the proposed ATAF-NET architecture, the
+temporal YAMNet sequence is preserved.
+
+AST uses the verified pretrained checkpoint
+MIT/ast-finetuned-audioset-10-10-0.4593. Its final hidden-state
+representation is used after removing the CLS token when present and
+mean pooling, resulting in a 768-dimensional recording representation
+for the AST baseline. The temporal AST representation is retained for
+ATAF-NET.
+
+A set of 52-dimensional acoustic descriptors is incorporated as an
+interpretable acoustic-conditioning representation. The YAMNet and AST
+representations therefore form a 1792-dimensional multimodal feature
+space before adaptive fusion.
+
+#### 4.3 Temporal Adaptive Fusion
+
+For ATAF-NET, YAMNet and AST temporal representations are independently
+aligned to 10 temporal steps. The 52-dimensional acoustic
+descriptor vector is projected to 128 dimensions.
+
+Acoustic-conditioned sigmoid gates modulate the YAMNet and AST
+representations independently. The gated representations are
+concatenated and projected to 256 dimensions. Acoustic-guided temporal
+attention generates a scalar score for each aligned temporal step.
+Softmax normalization converts these scores into temporal attention
+weights, followed by attention-weighted temporal aggregation.
+
+The resulting 256-dimensional representation is passed through a
+two-hidden-layer classifier with 256 and 128 hidden units and a
+13-class output layer.
+
+#### 4.4 Training
+
+ATAF-NET is trained using AdamW with a learning rate of 1e-4 and weight
+decay of 1e-4. Training uses batches of 16 recordings and a maximum of
+50 epochs with cross-entropy loss. ReduceLROnPlateau uses a factor of
+0.5 and patience of 3 epochs. Gradient clipping is set to 5 and early
+stopping patience is 10. Random seed 42 is used for reproducibility.
+
+All learned preprocessing quantities and model parameters are derived
+without using the held-out test recordings.
+
+#### 4.5 Model Selection
+
+The experimental development process evaluates alternative ATAF-NET
+architectures using validation data. An additional temporal interaction
+block based on residual depthwise-separable Conv1D was investigated in
+Step 43. The final Step 45 model removes this block and was selected
+using validation performance before the held-out test evaluation.
+
+The final selected model contains 879,758 parameters,
+with validation accuracy 0.959514 and validation
+Macro-F1 0.959157.
+
+#### 4.6 Evaluation and Statistical Analysis
+
+Models are evaluated using accuracy, balanced accuracy, macro precision,
+macro recall, Macro-F1, weighted F1, and class-wise confusion matrices.
+Macro-F1 is used as the primary class-balanced comparison measure.
+
+The final selected ATAF-NET model is evaluated once on the untouched
+260-recording test set after all model decisions are frozen. It obtains
+93.8462% accuracy and 93.8291% Macro-F1.
+
+The strongest frozen baseline is the AST model, which obtains
+95.3846% accuracy and 95.3862% Macro-F1.
+
+Paired statistical analysis is performed between the Step 38 ATAF-NET
+v1 predictions and the Step 46 final predictions using an exact
+McNemar test and paired nonparametric bootstrap. The paired accuracy
+difference is not statistically significant (p = 1.0).
+The paired Macro-F1 bootstrap comparison gives p =
+0.818218. The final model's bootstrap 95% confidence intervals
+are [0.907692, 0.965385] for accuracy and
+[0.905285, 0.964356] for Macro-F1.
+
+A paired significance test against AST is not reported because
+per-recording AST predictions were not persisted in Step 27; therefore,
+the AST comparison remains descriptive.

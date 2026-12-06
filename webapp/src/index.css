@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Forest Conservation Theme */
+    --background: 120 20% 98%;
+    --foreground: 123 45% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 123 45% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 123 45% 15%;
+
+    /* Primary Forest Green */
+    --primary: 123 45% 33%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Soft Green Accent */
+    --secondary: 120 42% 75%;
+    --secondary-foreground: 123 45% 20%;
+
+    --muted: 120 20% 95%;
+    --muted-foreground: 120 10% 45%;
+
+    --accent: 120 42% 75%;
+    --accent-foreground: 123 45% 20%;
+
+    /* Alert Colors */
+    --destructive: 0 85% 55%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    --success: 123 45% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 120 20% 88%;
+    --input: 120 20% 88%;
+    --ring: 123 45% 33%;
+
+    --radius: 1.25rem;
+
+    /* Custom Design Tokens */
+    --forest-dark: 123 50% 25%;
+    --forest-light: 120 35% 85%;
+    --nature-accent: 140 50% 45%;
+    
+    /* Glassmorphism */
+    --glass-bg: 0 0% 100% / 0.8;
+    --glass-border: 120 20% 88% / 0.3;
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsl(123 45% 33% / 0.08);
+    --shadow-elevated: 0 10px 40px hsl(123 45% 33% / 0.12);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 123 30% 8%;
+    --foreground: 120 35% 95%;
+
+    --card: 123 30% 10%;
+    --card-foreground: 120 35% 95%;
+
+    --popover: 123 30% 10%;
+    --popover-foreground: 120 35% 95%;
+
+    --primary: 120 42% 75%;
+    --primary-foreground: 123 45% 15%;
+
+    --secondary: 123 30% 20%;
+    --secondary-foreground: 120 35% 95%;
+
+    --muted: 123 30% 15%;
+    --muted-foreground: 120 20% 65%;
+
+    --accent: 123 30% 20%;
+    --accent-foreground: 120 35% 95%;
+
+    --destructive: 0 85% 45%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 45%;
+    --warning-foreground: 0 0% 100%;
+    
+    --success: 123 45% 50%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 123 30% 20%;
+    --input: 123 30% 20%;
+    --ring: 120 42% 75%;
+    
+    --forest-dark: 123 50% 15%;
+    --forest-light: 120 35% 25%;
+    --nature-accent: 140 50% 55%;
+    
+    --glass-bg: 123 30% 10% / 0.8;
+    --glass-border: 120 20% 30% / 0.3;
+    
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50;
+  }
+  
+  .alert-danger {
+    @apply bg-destructive text-destructive-foreground;
+  }
+  
+  .alert-warning {
+    @apply bg-warning text-warning-foreground;
+  }
+  
+  .alert-success {
+    @apply bg-success text-success-foreground;
+  }
+  
+  .animate-pulse-soft {
+    animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  @keyframes pulse-soft {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.7;
+    }
+  }
+  
+  .hover-lift {
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-xl;
+  }
+}

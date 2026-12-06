@@ -1,0 +1,33 @@
+EcoSense-AI v2 - STEP 51
+PAPER-READY TABLES AND FIGURES
+
+No training was performed.
+No new inference was performed.
+No parameter fitting was performed.
+No hyperparameter tuning was performed.
+No test-set-based model selection was performed.
+
+Dataset recordings: 1495
+Training recordings: 988
+Validation recordings: 247
+Test recordings: 260
+Number of classes: 13
+
+Final selected model:
+ATAF-NET v2 final selected
+Parameters: 879,758
+Validation accuracy: 0.959514
+Validation Macro-F1: 0.959157
+Final test accuracy: 0.938462
+Final test Macro-F1: 0.938291
+
+Strongest frozen held-out test baseline:
+AST baseline
+Test accuracy: 0.953846
+Test Macro-F1: 0.953862
+
+Tables generated: 15
+Figures generated: 11 PNG
+SVG figures generated: 11
+
+Step 51 converts frozen results into paper-ready artifacts only.

@@ -1,0 +1,58 @@
+EcoSense-AI v2 - Priority 2
+Complete 52-dimensional acoustic descriptor specification
+
+STATUS
+------
+Documentation and frozen-artifact verification only.
+No acoustic descriptors were re-extracted.
+No scaler was refitted.
+No model training or selection was performed.
+
+DATASET
+-------
+Total recordings: 1495
+Training: 988
+Validation: 247
+Test: 260
+
+AUDIO
+-----
+Sample rate: 16000 Hz
+Duration: 5.0 seconds
+Waveform samples: 80000
+
+ACOUSTIC DESCRIPTORS
+--------------------
+Total dimensions: 52
+MFCC: 26
+Spectral descriptors: 12
+Spectral contrast: 14
+FFT size: 1024
+Hop length: 160
+Window length: 400
+Spectral rolloff: 0.85
+Aggregation: temporal mean + temporal standard deviation
+
+NORMALIZATION
+-------------
+Step 31: no learned normalization.
+Step 33: standardization using training data only.
+Scaler fitting samples: 988
+Validation/test: transformed using frozen training parameters.
+
+GROUP COUNTS
+------------
+MFCC features: 26
+Spectral features: 12
+Spectral contrast features: 14
+Total: 52
+
+VERIFICATION
+------------
+Step 31 feature matrix: PASS
+Step 31 descriptor names: PASS
+Step 31 fixed split: PASS
+Step 33 training-only scaler: PASS
+Step 33 scaled matrix: PASS
+Step 33 scaled manifest: PASS
+Manuscript-ready specification generated: PASS

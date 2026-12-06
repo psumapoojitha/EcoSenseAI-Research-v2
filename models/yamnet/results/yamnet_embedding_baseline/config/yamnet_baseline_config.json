@@ -1,0 +1,96 @@
+{
+    "project": "EcoSense-AI v2",
+    "step": 23,
+    "title": "YAMNet Embedding Baseline Classifier",
+    "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+    "input": {
+        "step22_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step22_yamnet_embeddings",
+        "embedding_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step22_yamnet_embeddings\\yamnet_embedding_manifest.csv",
+        "embedding_source": "YAMNet pretrained model, Step 22 mean-pooled embeddings",
+        "embedding_dimension": 1024
+    },
+    "dataset": {
+        "total_recordings": 1495,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ],
+        "number_of_classes": 13,
+        "split_counts": {
+            "train": 988,
+            "validation": 247,
+            "test": 260
+        }
+    },
+    "recording_identity": {
+        "identity_column": "recording_id",
+        "fallback": "resolved embedding path",
+        "source_filename_not_used_for_isolation": true
+    },
+    "preprocessing": {
+        "standardization": "StandardScaler",
+        "scaler_fit_on": "training_data_only",
+        "feature_dtype": "float32",
+        "feature_storage": "disk-backed NumPy memmap"
+    },
+    "models": {
+        "logistic_regression": {
+            "max_iter": 2000,
+            "solver": "lbfgs"
+        },
+        "linear_svm": {
+            "kernel": "linear",
+            "C": 1.0
+        },
+        "rbf_svm": {
+            "kernel": "rbf",
+            "C": 10.0,
+            "gamma": "scale"
+        },
+        "knn": {
+            "n_neighbors": 5,
+            "weights": "distance",
+            "metric": "euclidean"
+        }
+    },
+    "model_selection": {
+        "criterion": "highest validation macro F1",
+        "test_used_for_selection": false,
+        "test_used_for_training": false,
+        "random_state": 42
+    },
+    "outputs": {
+        "summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_yamnet_baseline_summary.csv",
+        "validation_results": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_validation_results.csv",
+        "test_results": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_test_results.csv",
+        "confusion_matrix": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_test_confusion_matrix.csv",
+        "classification_report": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_test_classification_report.csv",
+        "classwise_performance": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_test_classwise_performance.csv",
+        "class_accuracy": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\results\\step23_test_class_accuracy.csv"
+    },
+    "memory_strategy": {
+        "embedding_dtype": "float32",
+        "embedding_loading": "disk-backed memmap",
+        "numpy_memmap_loading": true,
+        "batch_size": 32,
+        "temporary_memmap_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step23_yamnet_embedding_baseline\\temporary_memmap",
+        "temporary_files_removed_after_run": true
+    },
+    "data_integrity": {
+        "original_audio_modified": false,
+        "original_dataset_split_modified": false,
+        "original_audio_cache_modified": false,
+        "original_yamnet_embedding_files_modified": false
+    }
+}

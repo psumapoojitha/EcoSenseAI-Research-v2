@@ -1,0 +1,54 @@
+Priority 3B - Cross-Dataset Near-Duplicate Audit
+========================================================================
+
+Purpose
+-------
+Audit the frozen 1,495-recording Common-13 population for exact and representation-level near-duplicate evidence across FSC22 and ESC-50, and across train/validation/test splits within each source dataset.
+
+Frozen population
+-----------------
+Total recordings: 1495
+Train: 988
+Validation: 247
+Test: 260
+FSC22: 975
+ESC-50: 520
+
+Exact duplicate audit
+----------------------
+Exact duplicate groups: 1
+Exact cross-dataset duplicate groups: 0
+Exact cross-split duplicate groups: 0
+
+Representation-level screening
+--------------------------------
+YAMNet dimension: 1024
+Acoustic representation available: True
+Top-k per representation: 10
+YAMNet cosine screening threshold: 0.98
+Acoustic Euclidean screening threshold: 3.0
+
+Cross-dataset
+--------------
+Unique screened candidate pairs: 22385
+High YAMNet similarity pairs: 279
+High acoustic similarity pairs: 526
+Dual-representation near-duplicate candidates: 6
+
+Cross-split
+-----------
+Unique screened candidate pairs: 37789
+High YAMNet similarity pairs: 187
+High acoustic similarity pairs: 671
+Dual-representation near-duplicate candidates: 32
+
+Interpretation
+--------------
+The representation-level thresholds are screening criteria rather than independently validated definitions of duplicate audio. Candidate pairs require manual or additional source-level review before being described as confirmed near-duplicates.
+
+Exact SHA-256 equality provides evidence of byte-identical audio. Representation-level similarity is not equivalent to byte identity and may reflect acoustically similar but independent recordings.
+
+Data integrity
+---------------
+The audit consumed frozen Step 22 YAMNet embeddings, frozen Step 33 acoustic features, frozen Step 22 split assignments, and Priority 3A source attribution.
+No model training, scaler fitting, model selection, split modification, or test-set retraining was performed.

@@ -1,0 +1,67 @@
+{
+    "step": 38,
+    "experiment": "ATAF-NET Final Test Evaluation",
+    "purpose": "Final held-out evaluation of the Step 37 best ATAF-NET model.",
+    "seed": 42,
+    "dataset": {
+        "total": 1495,
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ]
+    },
+    "model": {
+        "yamnet_dimension": 1024,
+        "ast_dimension": 768,
+        "acoustic_dimension": 52,
+        "fusion_dimension": 1792,
+        "temporal_length": 10,
+        "acoustic_projection_dimension": 128,
+        "gate_hidden_dimension": 128
+    },
+    "evaluation_protocol": {
+        "checkpoint": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step37_ataf_net\\models\\step37_best_ataf_net_model.pt",
+        "checkpoint_frozen": true,
+        "training_performed": false,
+        "parameter_fitting_performed": false,
+        "model_selection_performed": false,
+        "test_evaluation_performed": true,
+        "test_recordings": 260
+    },
+    "results": {
+        "test_loss": 0.2178281252200787,
+        "test_accuracy": 0.9384615384615385,
+        "test_balanced_accuracy": 0.9384615384615385,
+        "test_macro_precision": 0.9415263988490534,
+        "test_macro_recall": 0.9384615384615385,
+        "test_macro_f1": 0.9384057093141259,
+        "test_weighted_precision": 0.9415263988490533,
+        "test_weighted_recall": 0.9384615384615385,
+        "test_weighted_f1": 0.9384057093141258
+    },
+    "artifacts": {
+        "test_yamnet_temporal_features": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\features\\step38_test_yamnet_temporal_features.npy",
+        "test_ast_temporal_features": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\features\\step38_test_ast_temporal_features.npy",
+        "test_temporal_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_test_temporal_feature_manifest.csv",
+        "test_predictions": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_test_predictions.csv",
+        "confusion_matrix": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_confusion_matrix.csv",
+        "classification_report": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_classification_report.csv",
+        "attention_gate_outputs": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_attention_gate_outputs.csv",
+        "test_errors": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_test_errors.csv",
+        "test_summary": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step38_ataf_net_test\\results\\step38_ataf_net_test_summary.csv"
+    }
+}

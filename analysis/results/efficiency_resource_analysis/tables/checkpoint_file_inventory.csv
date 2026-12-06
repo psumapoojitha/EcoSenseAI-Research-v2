@@ -1,0 +1,2 @@
+source_step,file,path,file_size_bytes,file_size_mb,sha256,role
+Step 37,step37_best_ataf_net_model.pt,C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step37_ataf_net\models\step37_best_ataf_net_model.pt,10586389,10.095967292785645,950e84c29818239107c3397d1e68412ff20b5d2fb0dd208aa7ff6436baa76423,Historical ATAF-NET v1 checkpoint; not the final Step 45 checkpoint.

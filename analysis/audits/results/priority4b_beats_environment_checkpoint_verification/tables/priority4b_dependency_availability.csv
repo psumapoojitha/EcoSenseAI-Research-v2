@@ -1,0 +1,8 @@
+module,available,version
+torch,True,2.13.0+cpu
+torchaudio,False,
+transformers,True,5.16.1
+soundfile,True,0.13.1
+librosa,True,0.11.0
+numpy,True,1.26.3
+pandas,True,2.3.3

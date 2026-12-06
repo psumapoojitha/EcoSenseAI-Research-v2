@@ -1,0 +1,6 @@
+model,step,test_accuracy,test_macro_f1,test_accuracy_percent,test_macro_f1_percent,test_rank_by_macro_f1
+AST baseline,27,0.953846,0.953862,95.38459999999999,95.3862,1
+YAMNet + AST static fusion,29,0.946154,0.946051,94.61540000000001,94.6051,2
+ATAF-NET v1,37,0.938462,0.938406,93.8462,93.8406,3
+ATAF-NET v2 final selected,45,0.938462,0.938291,93.8462,93.8291,4
+YAMNet baseline,23,0.884615,0.885075,88.4615,88.5075,5

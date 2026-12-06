@@ -1,0 +1,4 @@
+feature_group,raw_components,statistics,component_count,feature_count,feature_indices,implementation
+MFCC,13 MFCC coefficients,mean + standard deviation,13,26,0-25,librosa.feature.mfcc
+Spectral descriptors,spectral centroid; spectral bandwidth; spectral rolloff; zero-crossing rate; RMS energy; spectral flatness,mean + standard deviation,6,12,26-37,"librosa spectral centroid, bandwidth, rolloff, zero_crossing_rate, RMS, spectral_flatness"
+Spectral contrast,7 spectral-contrast bands,mean + standard deviation,7,14,38-51,librosa.feature.spectral_contrast

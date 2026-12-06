@@ -1,0 +1,276 @@
+
+==============================================================================
+EcoSense-AI v2 - STEP 51
+==============================================================================
+PAPER-READY TABLES AND FIGURES
+
+No training, tuning, parameter fitting, or new inference is performed.
+Only frozen results from completed experimental steps are reused.
+
+==============================================================================
+DIRECTORY VERIFICATION
+==============================================================================
+PASS: Project root directory exists.
+PASS: Analysis root directory exists.
+PASS: Step 46 directory exists.
+PASS: Step 48 directory exists.
+PASS: Step 49 directory exists.
+PASS: Step 50 directory exists.
+
+==============================================================================
+FROZEN SOURCE ARTIFACT VERIFICATION
+==============================================================================
+PASS: Step 46 frozen test predictions: step46_ataf_net_test_predictions.csv
+PASS: Step 46 confusion matrix: step46_ataf_net_confusion_matrix.csv
+PASS: Step 46 classification report: step46_ataf_net_classification_report.csv
+PASS: Step 46 test summary: step46_ataf_net_test_summary.csv
+PASS: Step 48 class-wise robustness table: step48_classwise_robustness_performance.csv
+PASS: Step 48 error concentration table: step48_error_concentration.csv
+PASS: Step 48 error transition table: step48_error_transition_pairs.csv
+PASS: Step 48 confidence analysis: step48_confidence_correctness_analysis.csv
+PASS: Step 48 attention summary: step48_attention_summary.csv
+PASS: Step 48 modality-gate summary: step48_modality_gate_summary.csv
+PASS: Step 48 class-wise attention summary: step48_classwise_attention_summary.csv
+PASS: Step 48 class-wise gate summary: step48_classwise_gate_summary.csv
+PASS: Step 49 resource summary: step49_resource_summary.csv
+PASS: Step 49 efficiency comparison: step49_ataf_net_version_efficiency_comparison.csv
+PASS: Step 50 publication-ready master comparison: step50_publication_ready_master_comparison.csv
+PASS: Step 50 consolidated model performance: step50_consolidated_model_performance.csv
+PASS: Step 50 ATAF-NET version comparison: step50_ataf_net_version_comparison.csv
+PASS: Step 50 temporal interaction analysis: step50_temporal_interaction_analysis.csv
+PASS: Step 50 statistical significance summary: step50_statistical_significance_summary.csv
+PASS: Step 50 robustness summary: step50_robustness_summary.csv
+
+==============================================================================
+LOADING FROZEN SOURCE TABLES
+==============================================================================
+PASS: All frozen source tables loaded.
+
+==============================================================================
+STEP 46 TEST INTEGRITY VERIFICATION
+==============================================================================
+PASS: Step 46 prediction schema verified.
+PASS: Step 46 contains exactly 260 predictions.
+PASS: Step 46 recording IDs are unique.
+PASS: Step 46 contains only test predictions.
+
+==============================================================================
+PREPARING TABLE 1 - OVERALL MODEL COMPARISON
+==============================================================================
+PASS: Table 1 saved.
+
+==============================================================================
+PREPARING TABLE 2 - FINAL CLASS-WISE PERFORMANCE
+==============================================================================
+PASS: Table 2 saved.
+
+==============================================================================
+PREPARING TABLE 3 - FINAL CONFUSION MATRIX
+==============================================================================
+PASS: Table 3 saved.
+
+==============================================================================
+PREPARING TABLE 4 - NORMALIZED CONFUSION MATRIX
+==============================================================================
+PASS: Table 4 saved.
+
+==============================================================================
+PREPARING TABLE 5 - ERROR ANALYSIS
+==============================================================================
+PASS: Table 5 saved.
+
+==============================================================================
+PREPARING TABLE 6 - TOP ERROR TRANSITIONS
+==============================================================================
+PASS: Table 6 saved.
+
+==============================================================================
+PREPARING TABLE 7 - TEMPORAL ATTENTION
+==============================================================================
+PASS: Table 7 saved.
+
+==============================================================================
+PREPARING TABLE 8 - MODALITY GATE ANALYSIS
+==============================================================================
+PASS: Table 8 saved.
+
+==============================================================================
+PREPARING TABLE 9 - EFFICIENCY
+==============================================================================
+PASS: Table 9 saved.
+
+==============================================================================
+PREPARING TABLE 10 - STATISTICAL SIGNIFICANCE
+==============================================================================
+PASS: Table 10 saved.
+
+==============================================================================
+PREPARING TABLE 11 - RESOURCE REQUIREMENTS
+==============================================================================
+PASS: Table 11 saved.
+
+==============================================================================
+PREPARING TABLE 12 - EXPERIMENTAL PROTOCOL
+==============================================================================
+PASS: Table 12 saved.
+
+==============================================================================
+FIGURE 1 - OVERALL HELD-OUT TEST PERFORMANCE
+==============================================================================
+PASS: Figure saved: step51_fig01_overall_test_performance.png
+PASS: Figure saved: step51_fig01_overall_test_performance.svg
+
+==============================================================================
+FIGURE 2 - FINAL ATAF-NET VALIDATION VS TEST
+==============================================================================
+PASS: Figure saved: step51_fig02_final_validation_vs_test.png
+PASS: Figure saved: step51_fig02_final_validation_vs_test.svg
+
+==============================================================================
+FIGURE 3 - FINAL CLASS-WISE F1
+==============================================================================
+PASS: Figure saved: step51_fig03_final_classwise_f1.png
+PASS: Figure saved: step51_fig03_final_classwise_f1.svg
+
+==============================================================================
+FIGURE 4 - FINAL CONFUSION MATRIX
+==============================================================================
+PASS: Figure saved: step51_fig04_final_confusion_matrix.png
+PASS: Figure saved: step51_fig04_final_confusion_matrix.svg
+
+==============================================================================
+FIGURE 5 - NORMALIZED CONFUSION MATRIX
+==============================================================================
+PASS: Figure saved: step51_fig05_normalized_confusion_matrix.png
+PASS: Figure saved: step51_fig05_normalized_confusion_matrix.svg
+
+==============================================================================
+FIGURE 6 - ERROR CONCENTRATION
+==============================================================================
+PASS: Figure saved: step51_fig06_error_concentration.png
+PASS: Figure saved: step51_fig06_error_concentration.svg
+
+==============================================================================
+FIGURE 7 - TEMPORAL ATTENTION DISTRIBUTION
+==============================================================================
+PASS: Mean temporal attention weights sum to 1.
+PASS: Temporal attention plot data saved.
+PASS: Figure saved: step51_fig07_temporal_attention_distribution.png
+PASS: Figure saved: step51_fig07_temporal_attention_distribution.svg
+
+==============================================================================
+FIGURE 8 - MODALITY GATE BEHAVIOR
+==============================================================================
+PASS: Overall YAMNet gate = 0.706425
+PASS: Overall AST gate = 0.946918
+PASS: Modality-gate plot data saved.
+PASS: Figure saved: step51_fig08_modality_gate_behavior.png
+PASS: Figure saved: step51_fig08_modality_gate_behavior.svg
+
+==============================================================================
+FIGURE 9 - ATAF-NET PARAMETER EFFICIENCY
+==============================================================================
+PASS: Figure saved: step51_fig09_ataf_net_parameter_efficiency.png
+PASS: Figure saved: step51_fig09_ataf_net_parameter_efficiency.svg
+
+==============================================================================
+FIGURE 10 - PERFORMANCE / PARAMETER TRADE-OFF
+==============================================================================
+PASS: Figure saved: step51_fig10_parameter_performance_tradeoff.png
+PASS: Figure saved: step51_fig10_parameter_performance_tradeoff.svg
+
+==============================================================================
+FIGURE 11 - TEST PERFORMANCE RANKING
+==============================================================================
+PASS: Figure saved: step51_fig11_test_macro_f1_ranking.png
+PASS: Figure saved: step51_fig11_test_macro_f1_ranking.svg
+
+==============================================================================
+GENERATING FIGURE CAPTIONS
+==============================================================================
+PASS: Figure captions saved.
+
+==============================================================================
+GENERATING TABLE NOTES
+==============================================================================
+PASS: Table notes saved.
+
+==============================================================================
+GENERATING MANUSCRIPT RESULTS HIGHLIGHTS
+==============================================================================
+PASS: Manuscript results highlights saved.
+
+==============================================================================
+SOURCE ARTIFACT HASHING
+==============================================================================
+PASS: Source artifact hashes saved.
+
+==============================================================================
+FIGURE INVENTORY
+==============================================================================
+PASS: Figure inventory contains 11 figures.
+
+==============================================================================
+STEP 51 CONFIGURATION
+==============================================================================
+PASS: Step 51 configuration saved.
+
+==============================================================================
+STEP 51 REPORT
+==============================================================================
+PASS: Step 51 report saved.
+
+==============================================================================
+FINAL STEP 51 OUTPUT VERIFICATION
+==============================================================================
+PASS: Output verified: step51_table01_overall_model_comparison.csv
+PASS: Output verified: step51_table02_final_classwise_performance.csv
+PASS: Output verified: step51_table03_final_confusion_matrix.csv
+PASS: Output verified: step51_table04_normalized_confusion_matrix_percent.csv
+PASS: Output verified: step51_table05_error_concentration.csv
+PASS: Output verified: step51_table06_error_transition_pairs.csv
+PASS: Output verified: step51_table07_temporal_attention_summary.csv
+PASS: Output verified: step51_table08_modality_gate_summary.csv
+PASS: Output verified: step51_table09_ataf_net_efficiency.csv
+PASS: Output verified: step51_table10_statistical_significance.csv
+PASS: Output verified: step51_table11_resource_summary.csv
+PASS: Output verified: step51_table12_experimental_protocol.csv
+PASS: Output verified: step51_figure_inventory.csv
+PASS: Output verified: step51_figure_captions.txt
+PASS: Output verified: step51_table_notes.txt
+PASS: Output verified: step51_results_highlights.txt
+PASS: Output verified: step51_paper_ready_tables_figures_report.txt
+PASS: Output verified: step51_source_artifact_hashes.csv
+PASS: Output verified: step51_paper_ready_tables_figures_config.json
+PASS: 11 PNG figures verified.
+PASS: 11 SVG figures verified.
+PASS: Step 51 log saved:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step51_paper_ready_tables_figures\logs\step51_paper_ready_tables_figures_log.txt
+
+==============================================================================
+STEP 51 FINAL RESULT
+==============================================================================
+PAPER-READY TABLES AND FIGURES COMPLETE
+
+Final selected model: ATAF-NET v2 final selected
+Final test accuracy: 0.938462
+Final test Macro-F1: 0.938291
+Strongest frozen test baseline: AST baseline
+AST test accuracy: 0.953846
+AST test Macro-F1: 0.953862
+
+PASS: Frozen source artifacts reused.
+PASS: No training performed.
+PASS: No new inference performed.
+PASS: No parameter fitting performed.
+PASS: No hyperparameter tuning performed.
+PASS: No test-set-based model selection performed.
+PASS: Publication-ready tables generated.
+PASS: Publication-ready figures generated.
+
+Step 51 output directory:
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\step51_paper_ready_tables_figures
+
+==============================================================================
+STEP 51 COMPLETE
+==============================================================================

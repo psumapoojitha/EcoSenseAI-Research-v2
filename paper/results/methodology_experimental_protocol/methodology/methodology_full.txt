@@ -1,0 +1,167 @@
+EcoSense-AI v2 Experimental Methodology
+
+1. Experimental Dataset and Class Protocol
+-------------------------------------------
+The study uses a fixed environmental-sound classification protocol
+constructed from FSC22 and ESC-50. UrbanSound8K is excluded from the
+experiment. The final experimental universe contains 1495
+recordings distributed across 13 common classes.
+
+The class set is:
+
+chainsaw, chirping_birds, clapping, fireworks, footsteps, frog, hand_saw, helicopter, insects, rain, thunderstorm, water_drops, wind.
+
+The fixed data partition contains 988 training recordings,
+247 validation recordings, and 260 held-out
+test recordings. Recording identities are isolated across the three
+partitions.
+
+2. Audio Representation Pipeline
+--------------------------------
+The experiment evaluates complementary pretrained audio representations
+and interpretable acoustic descriptors.
+
+YAMNet provides 1024-dimensional embeddings. For the YAMNet baseline,
+frame embeddings are mean pooled to form a recording-level representation.
+For ATAF-NET, the temporal frame sequence is retained.
+
+AST uses the verified pretrained checkpoint
+MIT/ast-finetuned-audioset-10-10-0.4593. The AST last hidden state is
+used as the representation; the CLS token is removed when present and
+the resulting representation is mean pooled for the AST baseline.
+The resulting recording-level AST representation is 768-dimensional.
+
+The adaptive fusion pipeline additionally uses 52-dimensional acoustic
+descriptors. The YAMNet and AST dimensions therefore form a combined
+1792-dimensional multimodal representation before acoustic conditioning.
+
+3. Temporal Alignment
+---------------------
+For ATAF-NET, the YAMNet and AST temporal representations are aligned to
+a fixed temporal length of 10 steps. YAMNet and AST
+temporal representations are independently pooled to the common temporal
+length before multimodal fusion.
+
+4. ATAF-NET Architecture
+------------------------
+The acoustic descriptor vector is projected from 52 to 128 dimensions
+using a linear layer followed by ReLU and dropout.
+
+The projected acoustic representation conditions independent sigmoid
+modality gates for the 1024-dimensional YAMNet representation and the
+768-dimensional AST representation. The gated representations are then
+concatenated into a 1792-dimensional multimodal representation.
+
+The fused representation is projected to 256 dimensions using a linear
+layer followed by ReLU and dropout. Acoustic-guided temporal attention
+uses the projected temporal feature together with the acoustic
+representation, producing a scalar attention score for each of the
+10 aligned temporal steps. A softmax normalizes the scores over time,
+and attention-weighted temporal pooling produces the final 256-dimensional
+temporal representation.
+
+The classifier consists of:
+256 -> 256 ReLU -> Dropout(0.30)
+-> 128 ReLU -> Dropout(0.20)
+-> 13 output classes.
+
+5. ATAF-NET v2 Architecture Decision
+------------------------------------
+A residual depthwise-separable temporal Conv1D interaction block was
+investigated in Step 43. Its validation accuracy was
+0.955466 and validation Macro-F1 was
+0.955532, with 946,830 parameters.
+
+The final selected architecture in Step 45 removes this temporal
+interaction block. The resulting model contains 879,758
+parameters and achieved validation accuracy
+0.959514 and validation Macro-F1
+0.959157.
+
+The architecture decision was made using development/validation data.
+The held-out test set was not used to select between these architectures.
+
+6. Training Protocol
+--------------------
+ATAF-NET training uses random seed 42, batch size 16, a maximum of
+50 epochs, AdamW optimization with learning rate 1e-4 and weight decay
+1e-4, and cross-entropy loss.
+
+ReduceLROnPlateau is configured with factor 0.5 and patience 3.
+Gradient norm clipping is 5, and early stopping patience is 10.
+Deterministic cuDNN behavior is enabled for reproducibility.
+
+The test recordings are excluded from training, optimization,
+hyperparameter selection, and early stopping.
+
+7. Evaluation Protocol
+----------------------
+Performance is characterized using accuracy, balanced accuracy,
+macro precision, macro recall, Macro-F1, weighted F1, classification
+reports, and confusion matrices.
+
+Macro-F1 is the primary class-balanced comparison measure in the
+paper-ready consolidated analysis, while accuracy is retained as the
+direct overall correctness measure.
+
+The final selected ATAF-NET model is evaluated on the untouched
+260-recording test set only after architecture and training decisions
+are frozen.
+
+8. Test Isolation and Leakage Control
+-------------------------------------
+The experimental protocol enforces recording-level train/validation/test
+isolation. Learned preprocessing components are fit using training data
+only where applicable. Validation data are used for development and
+model-selection decisions, while the test set is reserved for final
+held-out evaluation.
+
+No Step 52 training, inference, fitting, tuning, or model selection is
+performed.
+
+9. Statistical Analysis
+-----------------------
+The Step 38 ATAF-NET v1 and Step 46 final ATAF-NET predictions are paired
+on the same 260 test recordings.
+
+Paired accuracy differences are analyzed with an exact McNemar test and
+paired nonparametric bootstrap. Macro-F1 differences are also assessed
+using paired nonparametric bootstrap with 10,000
+replicates and alpha = 0.05.
+
+The Step 46 final model achieves test accuracy
+0.938462 and Macro-F1 0.938291.
+
+The corresponding bootstrap confidence intervals are:
+accuracy [0.907692, 0.965385]
+and Macro-F1 [0.905285, 0.964356].
+
+The paired comparison between ATAF-NET v1 and the final model gives
+McNemar p = 1.000000, with no statistically significant
+paired accuracy difference. The paired bootstrap Macro-F1 test gives
+p = 0.818218178182.
+
+AST is retained as the strongest frozen test baseline descriptively.
+A paired statistical comparison against AST is not performed because
+Step 27 did not persist per-recording AST predictions.
+
+10. Final Frozen Results
+------------------------
+Final selected model:
+    ATAF-NET v2 final selected
+
+Validation:
+    Accuracy = 0.959514
+    Macro-F1 = 0.959157
+
+Held-out test:
+    Accuracy = 0.938462
+    Macro-F1 = 0.938291
+
+Strongest frozen baseline:
+    AST
+    Accuracy = 0.953846
+    Macro-F1 = 0.953862
+
+The Step 52 documentation is derived exclusively from frozen experiment
+artifacts and does not alter any prior result.

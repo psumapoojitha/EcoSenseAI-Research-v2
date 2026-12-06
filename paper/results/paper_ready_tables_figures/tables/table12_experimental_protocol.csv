@@ -1,0 +1,15 @@
+Item,Value
+Datasets,FSC22 + ESC-50
+UrbanSound8K,Not used
+Total recordings,1495
+Training recordings,988
+Validation recordings,247
+Test recordings,260
+Number of classes,13
+YAMNet representation,1024-D
+AST representation,768-D
+Acoustic descriptors,52-D
+Temporal length,10 steps
+Final held-out evaluation,Step 46
+New inference in Step 51,No
+Training in Step 51,No

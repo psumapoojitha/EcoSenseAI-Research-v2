@@ -1,0 +1,8 @@
+analysis,models,method,result
+Primary paired comparison,Step 38 ATAF-NET v1 vs Step 46 final ATAF-NET,McNemar exact test,p = 1.0
+Paired accuracy comparison,Step 38 vs Step 46,Paired nonparametric bootstrap,"95% CI = [-0.011538, 0.011538], p = 1.0"
+Paired Macro-F1 comparison,Step 38 vs Step 46,Paired nonparametric bootstrap,"95% CI = [-0.011273, 0.011110], p = 0.818218178182"
+Final accuracy uncertainty,Step 46 final ATAF-NET,Bootstrap confidence interval,"95% CI = [0.907692, 0.965385]"
+Final Macro-F1 uncertainty,Step 46 final ATAF-NET,Bootstrap confidence interval,"95% CI = [0.905285, 0.964356]"
+Chance-level comparison,Step 46 final ATAF-NET,Exact binomial test,Chance = 1/13 = 0.076923; p = 5.73325966934e-248
+AST vs final ATAF-NET,Step 27 AST vs Step 46 final,Descriptive comparison only,No paired significance test; Step 27 did not persist per-recording AST predictions.

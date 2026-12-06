@@ -1,0 +1,62 @@
+{
+    "step": 24,
+    "project": "EcoSense-AI v2",
+    "experiment": "Log-Mel Feature Baseline Classifier",
+    "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+    "feature_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\logmel_feature_manifest.csv",
+    "output_directory": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step24_logmel_baseline",
+    "fixed_split": {
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "total": 1495
+    },
+    "classes": [
+        "chainsaw",
+        "chirping_birds",
+        "clapping",
+        "fireworks",
+        "footsteps",
+        "frog",
+        "hand_saw",
+        "helicopter",
+        "insects",
+        "rain",
+        "thunderstorm",
+        "water_drops",
+        "wind"
+    ],
+    "number_of_classes": 13,
+    "feature_dimension": 128,
+    "feature_representation": "Log-Mel features with temporal mean pooling to obtain one fixed-length recording vector",
+    "standardization": "StandardScaler fitted on training data only",
+    "classifiers": {
+        "logistic_regression": {
+            "max_iter": 2000,
+            "solver": "lbfgs",
+            "random_state": 42
+        },
+        "linear_svm": {
+            "C": 1.0,
+            "max_iter": 5000,
+            "random_state": 42
+        },
+        "rbf_svm": {
+            "C": 1.0,
+            "kernel": "rbf",
+            "random_state": 42
+        },
+        "knn": {
+            "n_neighbors": 5,
+            "weights": "uniform",
+            "metric": "euclidean"
+        }
+    },
+    "model_selection": "Highest validation Macro F1",
+    "selected_model": "rbf_svm",
+    "validation_macro_f1": 0.4476500542291832,
+    "test_evaluation": "Exactly once after model selection",
+    "test_used_for_training": false,
+    "test_used_for_model_selection": false,
+    "random_state": 42
+}

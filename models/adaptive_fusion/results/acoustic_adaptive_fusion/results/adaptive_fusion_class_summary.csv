@@ -1,0 +1,14 @@
+unified_class,n_samples,yamnet_dimension,ast_dimension,acoustic_dimension,fusion_dimension
+chainsaw,115,1024,768,52,1792
+chirping_birds,115,1024,768,52,1792
+clapping,115,1024,768,52,1792
+fireworks,115,1024,768,52,1792
+footsteps,115,1024,768,52,1792
+frog,115,1024,768,52,1792
+hand_saw,115,1024,768,52,1792
+helicopter,115,1024,768,52,1792
+insects,115,1024,768,52,1792
+rain,115,1024,768,52,1792
+thunderstorm,115,1024,768,52,1792
+water_drops,115,1024,768,52,1792
+wind,115,1024,768,52,1792

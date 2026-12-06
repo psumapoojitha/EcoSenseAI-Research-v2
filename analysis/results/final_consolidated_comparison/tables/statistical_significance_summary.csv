@@ -1,0 +1,2 @@
+comparison,same_test_recordings,both_correct,v1_correct_final_wrong,v1_wrong_final_correct,both_wrong,mcnemar_discordant_pairs,mcnemar_exact_p_value,bootstrap_accuracy_delta_mean,bootstrap_accuracy_ci_lower,bootstrap_accuracy_ci_upper,bootstrap_accuracy_p_value,bootstrap_macro_f1_delta_mean,bootstrap_macro_f1_ci_lower,bootstrap_macro_f1_ci_upper,bootstrap_macro_f1_p_value
+ATAF-NET v1 Step 38 vs ATAF-NET v2 final Step 46,260,243,1,1,15,2,1.0,0.0,-0.011538,0.011538,1.0,-0.000115,-0.011273,0.01111,0.818218

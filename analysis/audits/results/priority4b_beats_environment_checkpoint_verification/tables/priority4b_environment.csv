@@ -1,0 +1,9 @@
+component,value
+python_version,"3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]"
+platform,Windows-10-10.0.26200-SP0
+machine,AMD64
+processor,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+torch_version,2.13.0+cpu
+cuda_available,False
+cuda_version,
+cuda_device_count,0

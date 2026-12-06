@@ -1,0 +1,26 @@
+PRIORITY 4B — BEATs ENVIRONMENT & CHECKPOINT VERIFICATION
+================================================================================
+
+Purpose:
+Verify whether a reproducible BEATs implementation and local checkpoint are available before any modern pretrained baseline training or inference is attempted.
+
+Frozen EcoSense-AI v2 protocol:
+FSC22 + ESC-50 only.
+UrbanSound8K excluded.
+13 common classes.
+1495 recordings.
+988 training / 247 validation / 260 test.
+
+BEATs-related Python module detected: False
+Local BEATs checkpoint detected: False
+
+No local BEATs checkpoint was detected.
+This is not a failure of the EcoSense experiment.
+A reproducible external checkpoint/source must be identified before Priority 4C training or inference.
+
+No training was performed.
+No validation inference was performed.
+No test inference was performed.
+No model-selection decision was performed.
+
+STATUS: ENVIRONMENT/CHECKPOINT VERIFICATION COMPLETE.

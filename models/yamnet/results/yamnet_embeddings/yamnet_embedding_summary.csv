@@ -1,0 +1,2 @@
+total_recordings,train_recordings,validation_recordings,test_recordings,number_of_classes,sample_rate_hz,duration_seconds,waveform_samples,yamnet_model_url,embedding_dimension,embedding_pooling,combined_embedding_matrix_rows,combined_embedding_matrix_columns,combined_embedding_min,combined_embedding_max,combined_embedding_mean,combined_embedding_std,failed_recordings
+1495,988,247,260,13,16000,5.0,80000,https://tfhub.dev/google/yamnet/1,1024,mean,1495,1024,0.0,8.343038558959961,0.10030752420425415,0.3661636412143707,0

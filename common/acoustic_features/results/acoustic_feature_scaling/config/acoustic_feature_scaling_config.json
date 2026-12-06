@@ -1,0 +1,67 @@
+{
+  "step": 33,
+  "experiment": "Leakage-Safe Acoustic Feature Scaling",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "source": {
+    "feature_matrix": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\features\\step31_acoustic_descriptor_matrix.npy",
+    "feature_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\results\\step31_acoustic_descriptor_manifest.csv",
+    "feature_names": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\features\\step31_acoustic_descriptor_names.csv"
+  },
+  "dataset": {
+    "total_recordings": 1495,
+    "train_recordings": 988,
+    "validation_recordings": 247,
+    "test_recordings": 260,
+    "number_of_classes": 13,
+    "classes": [
+      "chainsaw",
+      "chirping_birds",
+      "clapping",
+      "fireworks",
+      "footsteps",
+      "frog",
+      "hand_saw",
+      "helicopter",
+      "insects",
+      "rain",
+      "thunderstorm",
+      "water_drops",
+      "wind"
+    ]
+  },
+  "feature_configuration": {
+    "input_dimension": 52,
+    "output_dimension": 52,
+    "dtype": "float32"
+  },
+  "scaling": {
+    "method": "standardization",
+    "formula": "(x - training_mean) / training_std",
+    "fit_split": "train",
+    "fit_samples": 988,
+    "validation_used_for_fit": false,
+    "test_used_for_fit": false,
+    "zero_variance_training_features": 0
+  },
+  "leakage_control": {
+    "model_training": false,
+    "classifier_fitting": false,
+    "feature_selection": false,
+    "scaler_fitted_on_validation": false,
+    "scaler_fitted_on_test": false,
+    "test_used_for_parameter_estimation": false,
+    "dataset_split_modified": false,
+    "source_features_modified": false,
+    "source_audio_modified": false
+  },
+  "outputs": {
+    "scaled_feature_matrix": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\features\\step33_scaled_acoustic_feature_matrix.npy",
+    "scaled_feature_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\results\\step33_scaled_acoustic_feature_manifest.csv",
+    "scaler_parameters": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\results\\step33_training_scaler_parameters.csv",
+    "split_statistics": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\results\\step33_scaled_split_statistics.csv",
+    "feature_statistics": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\results\\step33_scaled_feature_statistics.csv",
+    "class_statistics": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\results\\step33_scaled_class_statistics.csv",
+    "source_artifact_hashes": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\results\\step33_source_artifact_hashes.csv"
+  },
+  "created_at": "2026-08-28T19:07:56.094817"
+}

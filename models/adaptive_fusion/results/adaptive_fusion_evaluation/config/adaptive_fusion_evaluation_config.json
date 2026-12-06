@@ -1,0 +1,50 @@
+{
+    "step": 36,
+    "experiment": "Adaptive Fusion Evaluation",
+    "random_seed": 42,
+    "dataset": {
+        "recordings": 1495,
+        "train": 988,
+        "validation": 247,
+        "test": 260,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ]
+    },
+    "dimensions": {
+        "yamnet": 1024,
+        "ast": 768,
+        "acoustic": 52,
+        "fusion": 1792
+    },
+    "classifier": {
+        "architecture": [
+            1792,
+            512,
+            256,
+            13
+        ],
+        "description": "1792 -> 512 -> 256 -> 13"
+    },
+    "evaluation_protocol": {
+        "training": false,
+        "scaler_fitting": false,
+        "feature_selection": false,
+        "validation_model_selection": false,
+        "test_only_final_evaluation": true
+    },
+    "device": "cpu",
+    "checkpoint": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step35_adaptive_fusion_training\\models\\step35_best_adaptive_fusion_model.pt"
+}

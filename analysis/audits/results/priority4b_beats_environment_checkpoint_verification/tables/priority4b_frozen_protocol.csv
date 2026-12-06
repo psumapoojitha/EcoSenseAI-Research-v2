@@ -1,0 +1,15 @@
+parameter,value
+datasets,FSC22 + ESC-50
+excluded_dataset,UrbanSound8K
+num_classes,13
+total_recordings,1495
+train_recordings,988
+validation_recordings,247
+test_recordings,260
+test_used_for_training,False
+test_used_for_model_selection,False
+learned_preprocessing,training split only
+classifier_fitting,training split only
+model_selection,validation split only
+final_test,single held-out evaluation
+paired_predictions,required

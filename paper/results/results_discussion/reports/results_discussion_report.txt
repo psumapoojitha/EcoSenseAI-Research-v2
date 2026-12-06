@@ -1,0 +1,52 @@
+EcoSense-AI v2 - STEP 53
+RESULTS / DISCUSSION
+
+Purpose:
+Publication-ready consolidation of frozen experimental results.
+
+Operational policy:
+No training was performed.
+No new inference was performed.
+No test evaluation was recomputed.
+No parameter fitting was performed.
+No hyperparameter tuning was performed.
+No model selection was performed.
+
+Dataset: 1495 recordings
+Split: 988 train / 247 validation / 260 test
+Classes: 13
+
+Frozen held-out test results:
+YAMNet: 0.884615 accuracy / 0.885075 Macro-F1
+AST: 0.953846 accuracy / 0.953862 Macro-F1
+Static fusion: 0.946154 accuracy / 0.946051 Macro-F1
+ATAF-NET v1: 0.938462 accuracy / 0.938406 Macro-F1
+Final ATAF-NET: 0.938462 accuracy / 0.938291 Macro-F1
+
+Final ATAF-NET validation: 0.959514 accuracy / 0.959157 Macro-F1
+Step 43 validation: 0.955466 accuracy / 0.955532 Macro-F1
+Validation Macro-F1 gain of final over Step 43: 0.003625
+Parameter reduction vs Step 43: 67,072 (7.0838%)
+
+Final test result: 244/260 correct (93.8462%)
+Final test Macro-F1: 93.8291%
+
+Error analysis:
+Footsteps errors = 4
+Wind errors = 3
+Top transition = footsteps -> fireworks (3 errors)
+
+Modality gates:
+YAMNet mean gate = 0.706425
+AST mean gate = 0.946918
+
+Statistics:
+McNemar exact p = 1.000000
+Paired accuracy bootstrap p = 1.000000
+Paired Macro-F1 bootstrap p = 0.818218178182
+
+Important interpretation:
+AST remains the strongest frozen held-out baseline. ATAF-NET is not claimed to outperform AST on the present test protocol.
+AST versus ATAF-NET statistical significance is descriptive only because Step 27 did not retain paired per-recording AST predictions.
+
+Step 53 documentation generated from frozen artifacts only.

@@ -1,0 +1,2 @@
+dataset_protocol,urban_sound8k_used,total_recordings,train_recordings,validation_recordings,test_recordings,num_classes,test_isolated_until_final_evaluation
+FSC22 + ESC-50,False,1495,988,247,260,13,True

@@ -1,0 +1,121 @@
+================================================================================
+PRIORITY 4B
+BEATs ENVIRONMENT & CHECKPOINT VERIFICATION
+================================================================================
+
+Project root: C:\Users\sumap\Desktop\EcoSense-AI_Research
+Analysis root: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis
+Output directory: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification
+
+PASS: Project root exists.
+PASS: Analysis root exists.
+
+================================================================================
+PYTHON / PLATFORM ENVIRONMENT
+================================================================================
+
+python_version: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]
+platform: Windows-10-10.0.26200-SP0
+machine: AMD64
+processor: Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+torch_version: 2.13.0+cpu
+cuda_available: False
+cuda_version: None
+cuda_device_count: 0
+PASS: Environment information saved.
+
+================================================================================
+DEPENDENCY AVAILABILITY
+================================================================================
+
+PASS: torch is importable.
+  version: 2.13.0+cpu
+WARNING: torchaudio is not importable.
+PASS: transformers is importable.
+  version: 5.16.1
+PASS: soundfile is importable.
+  version: 0.13.1
+PASS: librosa is importable.
+  version: 0.11.0
+PASS: numpy is importable.
+  version: 1.26.3
+PASS: pandas is importable.
+  version: 2.3.3
+PASS: Dependency availability table saved.
+
+================================================================================
+BEATs IMPLEMENTATION DISCOVERY
+================================================================================
+
+Not importable: beats
+Not importable: BEATs
+Not importable: fairseq
+
+================================================================================
+LOCAL BEATs FILE DISCOVERY
+================================================================================
+
+Potential BEATs-related files found: 4
+C:\Users\sumap\Desktop\EcoSense-AI_Research\code\dataset_analysis\beats_environment_checkpoint_verification.py
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_beats_module_availability.csv
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_dependency_availability.csv
+C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_environment.csv
+
+================================================================================
+LOCAL BEATs CHECKPOINT DISCOVERY
+================================================================================
+
+Potential local BEATs checkpoints found: 0
+
+================================================================================
+FROZEN ECO-SENSE PROTOCOL
+================================================================================
+
+PASS: Frozen experimental protocol saved.
+
+================================================================================
+BEATs INPUT REQUIREMENTS TO VERIFY BEFORE TRAINING
+================================================================================
+
+PASS: BEATs input verification requirements saved.
+
+================================================================================
+FAIR COMPARISON DESIGN
+================================================================================
+
+PASS: Fair-comparison design saved.
+PASS: Priority 4B configuration saved.
+
+================================================================================
+PRIORITY 4B COMPLETE
+================================================================================
+
+BEATs implementation detected: False
+Local BEATs checkpoint detected: False
+
+No training was performed.
+No validation inference was performed.
+No test inference was performed.
+No model-selection decision was performed.
+
+Output directory: C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification
+
+Key outputs:
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_environment.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_dependency_availability.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_beats_module_availability.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_beats_file_discovery.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_beats_checkpoint_inventory.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_frozen_protocol.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_beats_input_requirements.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_fair_comparison_design.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\tables\priority4b_audit_status.csv
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\config\priority4b_beats_environment_checkpoint_verification_config.json
+  C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\analysis\priority4b_beats_environment_checkpoint_verification\reports\priority4b_beats_environment_checkpoint_verification_report.txt
+
+STOP HERE AFTER RUNNING THIS AUDIT.
+Do not train or evaluate BEATs yet.
+
+================================================================================
+DONE
+================================================================================

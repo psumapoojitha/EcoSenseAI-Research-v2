@@ -1,0 +1,2 @@
+metric,ast_metric,ataf_metric,delta_ataf_minus_ast,ci_lower_95,ci_upper_95,paired_bootstrap_p_value,bootstrap_iterations
+macro_f1,0.9538620737385953,0.9382909397809699,-0.015571133957625438,-0.039015821000042535,0.00551792582019052,0.4948505149485051,10000

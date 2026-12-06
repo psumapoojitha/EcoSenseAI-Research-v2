@@ -1,0 +1,61 @@
+{
+  "step": 31,
+  "experiment": "Acoustic Descriptor Extraction",
+  "project_root": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research",
+  "dataset": {
+    "total_recordings": 1495,
+    "train_recordings": 988,
+    "validation_recordings": 247,
+    "test_recordings": 260,
+    "number_of_classes": 13,
+    "classes": [
+      "chainsaw",
+      "chirping_birds",
+      "clapping",
+      "fireworks",
+      "footsteps",
+      "frog",
+      "hand_saw",
+      "helicopter",
+      "insects",
+      "rain",
+      "thunderstorm",
+      "water_drops",
+      "wind"
+    ]
+  },
+  "audio_protocol": {
+    "sample_rate_hz": 16000,
+    "duration_seconds": 5.0,
+    "waveform_samples": 80000
+  },
+  "feature_extraction": {
+    "descriptor_dimension": 52,
+    "mfcc_coefficients": 13,
+    "mfcc_features": 26,
+    "spectral_descriptor_features": 12,
+    "spectral_contrast_bands": 7,
+    "spectral_contrast_features": 14,
+    "n_fft": 1024,
+    "hop_length": 160,
+    "win_length": 400
+  },
+  "leakage_protocol": {
+    "model_training": false,
+    "classifier_fitting": false,
+    "test_set_used_for_fitting": false,
+    "test_set_used_for_selection": false,
+    "dataset_split_modified": false,
+    "source_audio_modified": false
+  },
+  "outputs": {
+    "feature_matrix": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\features\\step31_acoustic_descriptor_matrix.npy",
+    "feature_manifest": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\results\\step31_acoustic_descriptor_manifest.csv",
+    "descriptor_names": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\features\\step31_acoustic_descriptor_names.csv",
+    "descriptor_statistics": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\results\\step31_acoustic_descriptor_statistics.csv",
+    "split_statistics": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\results\\step31_split_descriptor_statistics.csv",
+    "class_statistics": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\results\\step31_class_descriptor_statistics.csv",
+    "artifact_hashes": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step31_acoustic_descriptors\\results\\step31_artifact_hashes.csv"
+  },
+  "created_at": "2026-08-28T14:45:35.390006"
+}

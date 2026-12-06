@@ -1,0 +1,34 @@
+metric,value
+experiment,ATAF-NET Final Test Evaluation
+step,38
+total_recordings,1495
+training_recordings,988
+validation_recordings,247
+test_recordings,260
+num_classes,13
+classes,"['chainsaw', 'chirping_birds', 'clapping', 'fireworks', 'footsteps', 'frog', 'hand_saw', 'helicopter', 'insects', 'rain', 'thunderstorm', 'water_drops', 'wind']"
+yamnet_dimension,1024
+ast_dimension,768
+acoustic_dimension,52
+fusion_dimension,1792
+temporal_length,10
+step37_best_epoch,23
+step37_best_validation_accuracy,0.9595141700404858
+step37_best_validation_loss,0.1357853654847454
+test_loss,0.2178281252200787
+test_accuracy,0.9384615384615385
+test_balanced_accuracy,0.9384615384615385
+test_macro_precision,0.9415263988490534
+test_macro_recall,0.9384615384615385
+test_macro_f1,0.9384057093141259
+test_weighted_precision,0.9415263988490533
+test_weighted_recall,0.9384615384615385
+test_weighted_f1,0.9384057093141258
+correct_predictions,244
+incorrect_predictions,16
+checkpoint_frozen,True
+parameter_fitting_performed,False
+model_selection_performed,False
+test_evaluation_performed,True
+seed,42
+device,cpu

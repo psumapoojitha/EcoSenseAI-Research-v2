@@ -1,0 +1,79 @@
+{
+    "step": 34,
+    "experiment": "Acoustic-Descriptor Adaptive Fusion Implementation",
+    "training_performed": false,
+    "classifier_fitting_performed": false,
+    "validation_model_selection_performed": false,
+    "test_evaluation_performed": false,
+    "dataset": {
+        "recordings": 1495,
+        "classes": [
+            "chainsaw",
+            "chirping_birds",
+            "clapping",
+            "fireworks",
+            "footsteps",
+            "frog",
+            "hand_saw",
+            "helicopter",
+            "insects",
+            "rain",
+            "thunderstorm",
+            "water_drops",
+            "wind"
+        ],
+        "class_count": 13,
+        "split": {
+            "train": 988,
+            "validation": 247,
+            "test": 260
+        }
+    },
+    "source_manifests": {
+        "yamnet": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step22_yamnet_embeddings\\yamnet_embedding_manifest.csv",
+        "ast": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step27_ast_baseline\\results\\step27_ast_feature_manifest.csv",
+        "static_fusion": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step29_static_fusion\\results\\step29_static_fusion_manifest.csv",
+        "acoustic": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step33_acoustic_feature_scaling\\results\\step33_scaled_acoustic_feature_manifest.csv"
+    },
+    "feature_dimensions": {
+        "yamnet": 1024,
+        "ast": 768,
+        "acoustic": 52,
+        "static_concatenation": 1792
+    },
+    "architecture": {
+        "acoustic_encoder": {
+            "input_dimension": 52,
+            "hidden_dimension": 128,
+            "activation": "ReLU"
+        },
+        "yamnet_gate": {
+            "hidden_dimension": 128,
+            "output_dimension": 1,
+            "activation": "Sigmoid"
+        },
+        "ast_gate": {
+            "hidden_dimension": 128,
+            "output_dimension": 1,
+            "activation": "Sigmoid"
+        },
+        "fusion": {
+            "method": "acoustic-aware gated concatenation",
+            "output_dimension": 1792
+        }
+    },
+    "leakage_control": {
+        "acoustic_scaler": "already fitted exclusively on training data in Step 33",
+        "step34_scaler_fitting": false,
+        "test_used_for_fitting": false,
+        "validation_used_for_fitting": false
+    },
+    "source_steps": {
+        "yamnet": 22,
+        "ast": 27,
+        "static_fusion_reference": 29,
+        "acoustic_descriptors": 31,
+        "acoustic_verification": 32,
+        "acoustic_scaling": 33
+    }
+}

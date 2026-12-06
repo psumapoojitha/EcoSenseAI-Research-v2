@@ -1,0 +1,10 @@
+test,actual,expected,passed
+sample_audio,C:\Users\sumap\Desktop\EcoSense-AI_Research\datasets\ESC50\audio\1-100032-A-0.wav,selected,True
+original_sample_rate,44100,16000,True
+verification_sample_rate,16000,16000,True
+ast_input_tensor_shape,"(1, 1024, 128)","[1,1024,128]",True
+ast_input_finite,True,True,True
+ast_logits_shape,"(1, 527)","[1,num_audioset_classes]",True
+ast_logits_finite,True,True,True
+ast_hidden_representation_shape,"(1, 1214, 768)",valid 3-D representation,True
+ast_hidden_representation_finite,True,True,True

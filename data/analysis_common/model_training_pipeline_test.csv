@@ -1,0 +1,20 @@
+test,status
+Feature manifest loading,PASS
+1495 recordings verified,PASS
+13-class label mapping,PASS
+Train split loading,PASS
+Validation split loading,PASS
+Test split loading,PASS
+DataLoader batch,PASS
+Input feature shape,PASS
+Input numerical validity,PASS
+CNN model construction,PASS
+Forward pass,PASS
+13-class output,PASS
+Class probability calculation,PASS
+Cross-entropy loss,PASS
+Backpropagation,PASS
+Gradient numerical validity,PASS
+Optimizer update,PASS
+Post-update forward pass,PASS
+Prediction validity,PASS

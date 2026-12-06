@@ -1,0 +1,13 @@
+control,rule,status
+Dataset restriction,Only FSC22 + ESC-50,PASS
+UrbanSound8K restriction,UrbanSound8K excluded,PASS
+Fixed recording universe,1495 recordings,PASS
+Split isolation,988 train / 247 validation / 260 test,PASS
+Recording overlap,No recording crosses train/validation/test,PASS
+Learned preprocessing,Fit using training data only where applicable,PASS
+Test fitting,Test data excluded from learned preprocessing fitting,PASS
+Model training,Test data excluded,PASS
+Hyperparameter selection,Validation data only,PASS
+Early stopping,Validation-driven,PASS
+Final held-out test,Performed only after model decisions were frozen,PASS
+New Step 52 inference,No new inference,PASS

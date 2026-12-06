@@ -1,0 +1,14 @@
+check,expected,observed,status
+step22_row_count,1495,1495,PASS
+step22_unique_recording_ids,1495,1495,PASS
+step22_class_count,13,13,PASS
+step22_train_count,988,988,PASS
+step22_validation_count,247,247,PASS
+step22_test_count,260,260,PASS
+fsc22_root_exists,True,True,PASS
+esc50_root_exists,True,True,PASS
+resolved_plus_unresolved_plus_ambiguous,1495,1495,PASS
+complete_source_attribution,1495,1495,PASS
+cross_dataset_identical_sha256,0,0,PASS
+cross_dataset_filename_collisions,0,0,PASS
+step27_identity_population,True,not checked,NOT_AVAILABLE

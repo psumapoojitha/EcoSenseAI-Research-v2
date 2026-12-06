@@ -1,0 +1,46 @@
+{
+    "step": 47,
+    "experiment": "Statistical Significance and Confidence Analysis",
+    "seed": 42,
+    "bootstrap_replicates": 10000,
+    "alpha": 0.05,
+    "test_recordings": 260,
+    "primary_comparison": {
+        "model_a": "Step 38 ATAF-NET v1",
+        "model_b": "Step 46 final ATAF-NET",
+        "paired_test": "McNemar exact test",
+        "macro_f1_test": "paired nonparametric bootstrap",
+        "accuracy_test": "paired nonparametric bootstrap"
+    },
+    "final_model": {
+        "test_accuracy": 0.9384615384615385,
+        "test_macro_f1": 0.9382909397809699,
+        "accuracy_bootstrap_ci95": [
+            0.9076923076923077,
+            0.9653846153846154
+        ],
+        "macro_f1_bootstrap_ci95": [
+            0.9052853429284095,
+            0.9643558974316382
+        ]
+    },
+    "chance_test": {
+        "classes": 13,
+        "chance_accuracy": 0.07692307692307693,
+        "exact_binomial_p": 5.73325966934043e-248
+    },
+    "test_policy": {
+        "new_inference": false,
+        "retraining": false,
+        "tuning": false,
+        "model_selection": false
+    },
+    "artifacts": {
+        "paired_results": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step47_statistical_significance\\results\\step47_paired_model_significance.csv",
+        "bootstrap_results": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step47_statistical_significance\\results\\step47_bootstrap_confidence_intervals.csv",
+        "final_confidence": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step47_statistical_significance\\results\\step47_final_model_confidence.csv",
+        "ast_reference": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step47_statistical_significance\\results\\step47_ast_reference_metrics.csv",
+        "alignment": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step47_statistical_significance\\results\\step47_test_prediction_alignment.csv",
+        "report": "C:\\Users\\sumap\\Desktop\\EcoSense-AI_Research\\datasets\\analysis\\step47_statistical_significance\\results\\step47_statistical_significance_report.txt"
+    }
+}

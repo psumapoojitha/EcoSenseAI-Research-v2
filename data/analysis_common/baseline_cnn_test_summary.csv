@@ -1,0 +1,15 @@
+metric,value
+test_recordings,260
+test_accuracy,0.6653846153846154
+test_accuracy_percent,66.53846153846153
+macro_precision,0.7328868462610416
+macro_recall,0.6653846153846155
+macro_f1,0.6659965527340386
+weighted_f1,0.6659965527340387
+model_parameters,102221
+num_classes,13
+n_mels,128
+time_frames,313
+batch_size,8
+random_seed,42
+checkpoint,C:\Users\sumap\Desktop\EcoSense-AI_Research\models\step19_baseline_cnn_best.pt

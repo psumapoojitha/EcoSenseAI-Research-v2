@@ -1,0 +1,13 @@
+property,value
+model_name,MIT/ast-finetuned-audioset-10-10-0.4593
+parameter_count,86594063
+trainable_parameter_count,86594063
+hidden_size,768
+num_hidden_layers,12
+num_attention_heads,12
+patch_size,16
+frequency_stride,10
+time_stride,10
+num_mel_bins,128
+max_length,1024
+verification_mode,pretrained_inference_only
